@@ -1,18 +1,18 @@
 {
   "FD-509-C2KG": {
     "domesticSource": "深圳",
-    "confirmedAt": "2026-07-20T07:48:05.209Z",
-    "maxPrice": 40
+    "confirmedAt": "2026-11-19T09:26:43.604Z",
+    "maxPrice": 11.79
   },
   "FD-504-682": {
     "domesticSource": "东莞",
-    "confirmedAt": "2026-07-20T07:48:05.209Z",
-    "maxPrice": 11.45
+    "confirmedAt": "2026-11-24T09:48:30.647Z",
+    "maxPrice": 3.19
   },
   "FD-509-C1KG": {
-    "maxPrice": 20,
+    "maxPrice": 5.89,
     "domesticSource": "深圳",
-    "confirmedAt": "2026-07-20T07:48:05.209Z"
+    "confirmedAt": "2026-11-19T09:26:43.604Z"
   },
   "FD-506-682X": {
     "domesticSource": "深圳",
@@ -20,32 +20,577 @@
   },
   "FUK-511-RM1M1": {
     "domesticSource": "沧州",
-    "confirmedAt": "2026-07-20T09:07:02.812Z"
+    "confirmedAt": "2026-11-18T08:20:00.517Z"
   },
   "FUK-507-610H": {
     "domesticSource": "中山",
-    "confirmedAt": "2026-07-20T09:07:02.812Z"
+    "confirmedAt": "2026-08-14T02:56:02.763Z"
   },
   "FUK-602-GY505": {
     "domesticSource": "广州",
-    "confirmedAt": "2026-07-20T09:07:02.812Z"
+    "confirmedAt": "2026-11-18T08:20:00.517Z"
   },
   "FUK-512-C2KG": {
     "maxPrice": 4.54,
     "domesticSource": "深圳",
-    "confirmedAt": "2026-07-20T09:07:02.812Z"
+    "confirmedAt": "2026-10-13T09:41:05.530Z"
   },
   "FUK-509-37353": {
     "maxPrice": 4.54,
     "domesticSource": "东莞",
-    "confirmedAt": "2026-07-20T09:07:02.812Z"
+    "confirmedAt": "2026-07-24T06:40:31.390Z"
   },
   "FUK-507-85W": {
     "domesticSource": "中山",
-    "confirmedAt": "2026-07-20T09:07:02.812Z"
+    "confirmedAt": "2026-07-24T06:40:31.390Z"
   },
   "FUK-506-TCM": {
     "domesticSource": "东莞",
-    "confirmedAt": "2026-07-20T09:07:02.812Z"
+    "confirmedAt": "2026-07-24T06:40:31.390Z"
+  },
+  "FY-Flat rubber pad": {
+    "confirmedAt": "2026-07-24T06:46:33.576Z"
+  },
+  "FY-carpet": {
+    "confirmedAt": "2026-07-24T06:46:33.576Z"
+  },
+  "FY-insect screen": {
+    "confirmedAt": "2026-07-24T06:46:33.576Z"
+  },
+  "FY-Hose": {
+    "confirmedAt": "2026-07-24T06:46:33.576Z"
+  },
+  "FY-Soundproofing mat": {
+    "confirmedAt": "2026-07-24T06:46:33.576Z"
+  },
+  "SWK603-DZ112": {
+    "maxPrice": 2.3,
+    "domesticSource": "沧州",
+    "confirmedAt": "2026-10-16T03:24:50.610Z"
+  },
+  "SWK603-3004153J": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-08-28T08:33:50.625Z"
+  },
+  "SWK601-8H5": {
+    "domesticSource": "中山",
+    "confirmedAt": "2026-07-24T07:13:09.024Z"
+  },
+  "SWK601-8W5": {
+    "domesticSource": "中山",
+    "confirmedAt": "2026-07-30T09:13:20.903Z"
+  },
+  "SWK601-5Y5": {
+    "domesticSource": "中山",
+    "confirmedAt": "2026-07-24T07:16:31.023Z"
+  },
+  "SWK603-3004152J": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-09-04T07:38:08.668Z"
+  },
+  "NY-60Z152MK-03K": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-11-10T09:22:30.750Z"
+  },
+  "NY-BWM37507-12K": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-11-03T03:45:33.585Z"
+  },
+  "NY-CCJ2035- O1K": {
+    "confirmedAt": "2026-10-21T07:51:37.313Z",
+    "supplier": "深圳"
+  },
+  "NY-HM1610280-07K": {
+    "confirmedAt": "2026-09-29T01:44:29.757Z",
+    "maxPrice": 15.58,
+    "domesticSource": "邢台",
+    "supplier": "邢台"
+  },
+  "NY-BJ152-505K": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-07-28T01:59:33.131Z"
+  },
+  "NY-150695-505K": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-10-16T10:05:49.477Z"
+  },
+  "FUK-502-4INB": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-11-18T08:20:00.517Z"
+  },
+  "FD-506-685X": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-11-11T09:45:11.824Z"
+  },
+  "SWK606-PMM405": {
+    "maxPrice": 7.65,
+    "domesticSource": "广州",
+    "confirmedAt": "2026-11-13T01:40:31.217Z"
+  },
+  "SWK603-3004152": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-07-30T09:13:20.903Z"
+  },
+  "SWK603-3004153": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-07-30T09:13:20.903Z"
+  },
+  "SWFD-508-3082": {
+    "domesticSource": "沧州",
+    "confirmedAt": "2026-07-31T02:43:00.308Z"
+  },
+  "NY-150692-12A505K": {
+    "domesticSource": "邢台",
+    "confirmedAt": "2026-09-15T08:58:39.167Z"
+  },
+  "NY-AVC315-03FD": {
+    "domesticSource": "5.41",
+    "confirmedAt": "2026-10-21T08:26:51.933Z",
+    "maxPrice": 0
+  },
+  "NY-HM16K10M-06FD": {
+    "domesticSource": "邢台",
+    "confirmedAt": "2026-11-24T09:29:46.151Z",
+    "maxPrice": 34.93
+  },
+  "NY-703M-07FD": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-11-19T09:53:14.441Z",
+    "maxPrice": 6.1
+  },
+  "NY-705M-07FD": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-11-19T09:53:14.441Z",
+    "maxPrice": 15.63
+  },
+  "NY-150695-07FD": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-08-18T09:43:32.343Z"
+  },
+  "NY-2X6915-07DE": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-08-18T09:43:32.343Z"
+  },
+  "FUK-705-P206": {
+    "domesticSource": "沧州",
+    "confirmedAt": "2026-08-19T09:09:16.768Z"
+  },
+  "NY-HM25C25-08D": {
+    "confirmedAt": "2026-08-18T09:39:06.331Z"
+  },
+  "NY-H1MA-08D": {
+    "confirmedAt": "2026-11-19T09:53:14.441Z",
+    "maxPrice": 6.51,
+    "domesticSource": "东莞"
+  },
+  "NY-PM2M-11503FD": {
+    "domesticSource": "沧州",
+    "confirmedAt": "2026-09-08T08:26:59.853Z"
+  },
+  "NY-H1MAJ-08D": {
+    "confirmedAt": "2026-11-24T09:29:46.151Z",
+    "maxPrice": 6.84,
+    "supplier": "东莞",
+    "domesticSource": "东莞"
+  },
+  "NY-60Z151K-03D": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-11-19T09:53:14.441Z"
+  },
+  "NY-KLM125-03DE": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-11-04T09:45:50.244Z"
+  },
+  "NY-WF3M15-505K": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-08-19T07:41:58.004Z"
+  },
+  "NY-CCJ3030- 01K": {
+    "confirmedAt": "2026-11-10T09:22:30.750Z",
+    "maxPrice": 5.41,
+    "supplier": "5.41",
+    "domesticSource": "深圳"
+  },
+  "SWK606-HM9010": {
+    "maxPrice": 16.22,
+    "domesticSource": "邢台",
+    "confirmedAt": "2026-11-18T08:43:48.272Z"
+  },
+  "SWK606-PMM2410": {
+    "maxPrice": 15.34,
+    "domesticSource": "广州",
+    "confirmedAt": "2026-11-13T01:40:31.217Z"
+  },
+  "SWK606-HM2530M": {
+    "maxPrice": 39.5,
+    "domesticSource": "邢台",
+    "confirmedAt": "2026-11-13T01:40:31.217Z"
+  },
+  "SWK606-HM905M": {
+    "maxPrice": 8.11,
+    "domesticSource": "邢台",
+    "confirmedAt": "2026-11-18T08:43:48.272Z"
+  },
+  "SWK-373510-400": {
+    "maxPrice": 13.27,
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-11-18T08:43:48.272Z"
+  },
+  "FUK-507-610W": {
+    "domesticSource": "中山乐坤",
+    "confirmedAt": "2026-08-21T06:42:55.381Z"
+  },
+  "SWD-601-80G152": {
+    "maxPrice": 3.61,
+    "confirmedAt": "2026-10-10T09:22:11.452Z"
+  },
+  "SWFD-508-3084": {
+    "domesticSource": "沧州",
+    "confirmedAt": "2026-08-21T08:48:13.507Z"
+  },
+  "FD-507-63W": {
+    "confirmedAt": "2026-08-26T09:23:42.458Z"
+  },
+  "FD-507-63H": {
+    "confirmedAt": "2026-08-26T09:23:42.458Z"
+  },
+  "FUK-504-69452": {
+    "maxPrice": 16.22,
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-08-28T09:35:25.364Z"
+  },
+  "NY-6CY5-08FD": {
+    "confirmedAt": "2026-08-27T09:51:47.958Z"
+  },
+  "NY-JFM165100-03DE": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-09-08T08:26:59.853Z"
+  },
+  "NY-AVC23J-03D": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-11-24T09:29:46.151Z"
+  },
+  "NY-6CY3-08FD": {
+    "confirmedAt": "2026-08-27T09:51:47.958Z"
+  },
+  "NY-HM165280-03FD": {
+    "domesticSource": "邢台",
+    "confirmedAt": "2026-11-24T09:29:46.151Z"
+  },
+  "NY-4CY5-08FD": {
+    "confirmedAt": "2026-09-01T09:33:46.362Z"
+  },
+  "FUK-506-682X": {
+    "maxPrice": 3.38,
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-09-03T09:25:28.291Z"
+  },
+  "NY-PMM104-08FD": {
+    "confirmedAt": "2026-11-19T09:53:14.441Z",
+    "maxPrice": 7.65,
+    "domesticSource": "广州"
+  },
+  "NY-HM162280-03D": {
+    "maxPrice": 3.91,
+    "domesticSource": "邢台",
+    "confirmedAt": "2026-11-24T09:29:46.151Z"
+  },
+  "NY-PMM103-08FD": {
+    "confirmedAt": "2026-11-19T09:53:14.441Z",
+    "maxPrice": 12.09,
+    "domesticSource": "广州"
+  },
+  "FD-506-5375": {
+    "maxPrice": 7.96,
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-11-24T09:48:30.647Z"
+  },
+  "FD-504-GZ516": {
+    "maxPrice": 3.3,
+    "domesticSource": "深圳",
+    "confirmedAt": "2026-11-24T09:48:30.647Z"
+  },
+  "SWFD-512-165": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-09-10T03:06:43.358Z"
+  },
+  "SWD603-DZ11": {
+    "domesticSource": "沧州",
+    "confirmedAt": "2026-11-12T09:07:11.095Z"
+  },
+  "FUK-506-53710": {
+    "maxPrice": 3.61,
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-09-11T02:51:17.049Z"
+  },
+  "NY-705M-07K": {
+    "supplier": "东莞",
+    "confirmedAt": "2026-09-11T08:50:32.238Z"
+  },
+  "NY-703M-07K": {
+    "supplier": "东莞",
+    "confirmedAt": "2026-11-18T09:28:06.803Z",
+    "maxPrice": 3.83,
+    "domesticSource": "东莞"
+  },
+  "NY-HM25C25-08FD": {
+    "confirmedAt": "2026-09-15T01:41:25.697Z"
+  },
+  "NY-JFM1610100-03DE": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-09-30T11:43:37.886Z"
+  },
+  "NY-KLM125-03UK": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-11-10T09:22:30.750Z"
+  },
+  "NY-HM25C25-08K": {
+    "confirmedAt": "2026-09-15T08:58:39.167Z"
+  },
+  "SWK-37353": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-10-16T03:24:50.610Z"
+  },
+  "NY-41310P-01K": {
+    "domesticSource": "深圳",
+    "confirmedAt": "2026-09-29T01:44:29.757Z"
+  },
+  "NY-AVC22J-03D": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-09-24T01:50:19.198Z"
+  },
+  "NY-69452-07K": {
+    "supplier": "东莞",
+    "confirmedAt": "2026-09-29T01:44:29.757Z"
+  },
+  "NY-PH2510-08K": {
+    "confirmedAt": "2026-10-10T01:44:25.011Z"
+  },
+  "NY-PH205-08K": {
+    "confirmedAt": "2026-10-10T01:44:25.011Z"
+  },
+  "NY-PH385-08FD": {
+    "confirmedAt": "2026-10-10T08:24:41.874Z"
+  },
+  "NY-YTNC4M3-09FD": {
+    "confirmedAt": "2026-10-10T08:24:41.874Z"
+  },
+  "NY-PH2510-08FD": {
+    "confirmedAt": "2026-10-10T08:24:41.874Z"
+  },
+  "NY-YTNC4M5-09FD": {
+    "confirmedAt": "2026-10-10T08:24:41.874Z"
+  },
+  "NY-PH1910-08FD": {
+    "confirmedAt": "2026-10-10T08:24:41.874Z"
+  },
+  "SWK602-CS4010": {
+    "domesticSource": "宁波",
+    "confirmedAt": "2026-11-03T09:37:43.064Z"
+  },
+  "SWK609-387G": {
+    "confirmedAt": "2026-10-16T08:23:48.824Z",
+    "maxPrice": 6.71,
+    "domesticSource": "潍坊"
+  },
+  "SWK609-327G": {
+    "confirmedAt": "2026-10-16T08:23:48.824Z",
+    "maxPrice": 5.37,
+    "domesticSource": "潍坊"
+  },
+  "SWK609-2510G": {
+    "confirmedAt": "2026-10-16T08:23:48.824Z"
+  },
+  "NY-4158P-01K": {
+    "domesticSource": "深圳",
+    "confirmedAt": "2026-10-16T10:05:49.477Z"
+  },
+  "JJUK-69-44B": {
+    "confirmedAt": "2026-10-19T09:11:51.374Z",
+    "maxPrice": 11.32,
+    "domesticSource": "德州"
+  },
+  "JJUK-69-22B": {
+    "confirmedAt": "2026-10-19T08:20:46.579Z"
+  },
+  "JJUK-69-45B": {
+    "confirmedAt": "2026-10-19T08:20:46.579Z"
+  },
+  "JJUK-69-225120": {
+    "confirmedAt": "2026-10-19T09:11:51.374Z",
+    "domesticSource": "邢台"
+  },
+  "JJUK-68-PM104": {
+    "confirmedAt": "2026-10-19T09:11:51.374Z",
+    "maxPrice": 15.63,
+    "domesticSource": "广州"
+  },
+  "JJUK-69-385G": {
+    "confirmedAt": "2026-10-19T09:11:51.374Z",
+    "maxPrice": 4.79,
+    "domesticSource": "潍坊"
+  },
+  "JJUK-69-1910G": {
+    "confirmedAt": "2026-10-19T09:11:51.374Z",
+    "maxPrice": 5.9,
+    "domesticSource": "潍坊"
+  },
+  "JJUK-69-43B": {
+    "confirmedAt": "2026-10-19T08:20:46.579Z"
+  },
+  "JJUK-69-256G": {
+    "confirmedAt": "2026-10-19T09:11:51.374Z",
+    "maxPrice": 3.91,
+    "domesticSource": "潍坊"
+  },
+  "JJUK-68-PM103": {
+    "confirmedAt": "2026-10-19T09:11:51.374Z",
+    "maxPrice": 12.09,
+    "domesticSource": "广州"
+  },
+  "JJUK-69-325G": {
+    "confirmedAt": "2026-10-19T09:11:51.374Z",
+    "maxPrice": 3.83,
+    "domesticSource": "潍坊"
+  },
+  "FUK-510-PP19": {
+    "confirmedAt": "2026-10-20T08:20:18.785Z"
+  },
+  "SWK609-46810ZJ": {
+    "maxPrice": 6.1,
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-10-28T05:57:04.220Z"
+  },
+  "FD-510-PP30": {
+    "confirmedAt": "2026-10-29T01:45:48.565Z"
+  },
+  "FD-510-PP05": {
+    "confirmedAt": "2026-10-29T01:45:48.565Z"
+  },
+  "NY-KLM2000-09FD": {
+    "maxPrice": 34,
+    "confirmedAt": "2026-10-30T10:17:43.291Z"
+  },
+  "FUK-510-PP30": {
+    "confirmedAt": "2026-11-03T09:09:08.851Z"
+  },
+  "FUK-510-PP05": {
+    "confirmedAt": "2026-11-03T09:09:08.851Z"
+  },
+  "NY-BWM37507-10FD": {
+    "confirmedAt": "2026-11-04T09:45:50.244Z"
+  },
+  "FUK-610-HM4LB": {
+    "confirmedAt": "2026-11-10T08:53:52.306Z"
+  },
+  "FUK-510-MKAN5": {
+    "confirmedAt": "2026-11-10T08:53:52.306Z"
+  },
+  "NY-12FT818-08K": {
+    "domesticSource": "邢台",
+    "confirmedAt": "2026-11-10T09:22:30.750Z"
+  },
+  "NY-8CH10-07K": {
+    "domesticSource": "中山",
+    "confirmedAt": "2026-11-10T09:22:30.750Z"
+  },
+  "FD-105-HM4LB": {
+    "confirmedAt": "2026-11-11T09:45:11.824Z"
+  },
+  "FD-510-MKAN5": {
+    "confirmedAt": "2026-11-11T09:45:11.824Z"
+  },
+  "NY-PH2506-08FD": {
+    "domesticSource": "潍坊",
+    "confirmedAt": "2026-11-12T08:42:23.794Z"
+  },
+  "FUK-705-P22": {
+    "maxPrice": 7.26,
+    "domesticSource": "沧州",
+    "confirmedAt": "2026-11-26T09:16:46.913Z"
+  },
+  "NY-H1MA-08K": {
+    "maxPrice": 4.42,
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-11-18T09:28:06.803Z"
+  },
+  "NY-6CH6M-07K": {
+    "maxPrice": 6.51,
+    "domesticSource": "肇庆",
+    "confirmedAt": "2026-11-18T09:28:06.803Z"
+  },
+  "JJUK-2LB610": {
+    "confirmedAt": "2026-11-26T09:31:40.921Z",
+    "domesticSource": "南通"
+  },
+  "JJUK-10215MA": {
+    "confirmedAt": "2026-11-20T09:09:48.145Z"
+  },
+  "JJUK-1025MA": {
+    "confirmedAt": "2026-11-20T09:09:48.145Z"
+  },
+  "JJKU-610-223M800": {
+    "domesticSource": "东莞",
+    "confirmedAt": "2026-11-26T09:31:40.921Z"
+  },
+  "JJUK-08102": {
+    "confirmedAt": "2026-11-20T09:09:48.145Z"
+  },
+  "JJUK-1029MA": {
+    "confirmedAt": "2026-11-20T09:09:48.145Z"
+  },
+  "JJUK-110FCB": {
+    "confirmedAt": "2026-11-20T09:09:48.145Z"
+  },
+  "JJUK-1103": {
+    "confirmedAt": "2026-11-20T09:09:48.145Z"
+  },
+  "JJUK-81062": {
+    "confirmedAt": "2026-11-20T09:09:48.145Z"
+  },
+  "SWD610-M500": {
+    "confirmedAt": "2026-11-21T01:28:43.494Z"
+  },
+  "SWD611-3X1010": {
+    "confirmedAt": "2026-11-21T01:28:43.494Z"
+  },
+  "SWD610-223B": {
+    "confirmedAt": "2026-11-21T01:28:43.494Z"
+  },
+  "SWD611-2X0810": {
+    "confirmedAt": "2026-11-21T01:28:43.494Z"
+  },
+  "D11-110FCB": {
+    "confirmedAt": "2026-11-24T09:12:08.807Z"
+  },
+  "D11-1025MA": {
+    "confirmedAt": "2026-11-24T09:12:08.807Z"
+  },
+  "D11-2LB610": {
+    "confirmedAt": "2026-11-24T09:12:08.807Z"
+  },
+  "D11-408LT": {
+    "confirmedAt": "2026-11-24T09:12:08.807Z"
+  },
+  "D11-500KM": {
+    "confirmedAt": "2026-11-24T09:12:08.807Z"
+  },
+  "FY-memory foam": {
+    "confirmedAt": "2026-11-26T09:10:37.291Z"
+  },
+  "FY-jute cloth": {
+    "confirmedAt": "2026-11-26T09:10:37.291Z"
+  },
+  "FY-Polyester fiber cotton": {
+    "confirmedAt": "2026-11-26T09:10:37.291Z"
+  },
+  "FY-Weed Mat": {
+    "confirmedAt": "2026-11-26T09:10:37.291Z"
+  },
+  "FY-humidity control sheet": {
+    "confirmedAt": "2026-11-26T09:10:37.291Z"
+  },
+  "FY-tire": {
+    "confirmedAt": "2026-11-26T09:10:37.291Z"
   }
 }

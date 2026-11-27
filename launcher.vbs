@@ -1,13 +1,25 @@
-Set WshShell = CreateObject("WScript.Shell")
+' =============================================
+'  报关辅助系统 Customs App v2.0 后台启动器
+'  双击此文件在后台启动服务器并打开浏览器
+' =============================================
 
-' 设置环境变量，确保能找到 node
-Dim env
-Set env = WshShell.Environment("PROCESS")
-env("PATH") = "C:\Program Files\nodejs;" & env("PATH")
+Dim WshShell : Set WshShell = CreateObject("WScript.Shell")
 
+' 设置工作目录
 WshShell.CurrentDirectory = "C:\Users\LY\customs-app"
 
-' 使用完整路径启动，并将日志写入文件方便排查
-Dim cmd
-cmd = """C:\Program Files\nodejs\node.exe"" ""C:\Users\LY\customs-app\server.js"""
-WshShell.Run "cmd /c " & cmd & " > ""C:\Users\LY\customs-app\startup.log"" 2>&1", 0, False
+' 检查 node.exe 是否存在
+Dim fso : Set fso = CreateObject("Scripting.FileSystemObject")
+If Not fso.FileExists("C:\Program Files\nodejs\node.exe") Then
+    MsgBox "错误：找不到 Node.js！" & vbCrLf & vbCrLf & _
+           "预期路径：C:\Program Files\nodejs\node.exe" & vbCrLf & vbCrLf & _
+           "请确认 Node.js 已正确安装。", 16, "报关辅助系统 - 启动失败"
+    WScript.Quit 1
+End If
+
+' 方式1：调用 start.bat 启动（更可靠）
+Dim batPath : batPath = "C:\Users\LY\customs-app\start.bat"
+If fso.FileExists(batPath) Then
+    ' 使用 cmd /c 运行 bat，隐藏窗口，不等待
+    WshShell.Run "cmd /c """ & batPath & """", 0, False
+End If

@@ -6,3 +6,5 @@ uploads/
 output/
 tmp/
 *.bak
+*.bak_*
+data/backup_*/

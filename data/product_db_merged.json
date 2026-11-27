@@ -1,9 +1,9 @@
 {
   "SWK-373510-400": [
     {
-      "price": 0,
+      "price": 48.6,
       "supplier": "",
-      "description": "保温棉 400gsm  370mm x 35mm   长10米",
+      "description": "保温棉400g\n370mm x35mm *10米",
       "date": null
     }
   ],
@@ -11,66 +11,67 @@
     {
       "price": 13,
       "supplier": "",
-      "description": "保温棉 400gsm克重  370mm x 35mm   长3米\n包装尺寸33*20*8cm"
-    },
-    {
-      "price": 13,
-      "supplier": "",
-      "description": "保温棉 400gsm克重  370mm x 35mm   长3米\n包装尺寸33*20*8cm"
+      "description": "保温棉400g\n370mm x35mm *3米",
+      "date": 46081
     }
   ],
   "SWK-510-80G152": [
     {
-      "price": 12.24,
+      "price": 10.1,
       "supplier": "",
-      "description": "家纺棉80gsm 1.5m x 2m *1cm"
+      "description": "填充棉80g\n1.5m x 2m",
+      "date": ""
+    },
+    {
+      "price": 0,
+      "supplier": "东莞市越馨实业有限公司",
+      "description": "填充棉80g\n1.5m x 2m",
+      "date": 46119
     },
     {
       "price": 12.24,
-      "supplier": "",
-      "description": "家纺棉80gsm 1.5m x 2m *1cm"
+      "supplier": "东莞市越馨实业有限公司",
+      "description": "填充棉80g\n1.5m x 2m",
+      "date": 46154
     },
     {
       "price": 12.24,
-      "supplier": "",
-      "description": "家纺棉80gsm 1.5m x 2m *1cm"
+      "supplier": "东莞市越馨实业有限公司",
+      "description": "填充棉80g\n1.5m x 2m",
+      "date": ""
     }
   ],
   "SWK-510-80G155": [
     {
       "price": 30,
-      "supplier": "",
-      "description": "家纺棉80gsm 1.5m x 5m *1cm"
-    },
-    {
-      "price": 32.4,
-      "supplier": "",
-      "description": "家纺棉80gsm 1.5m x 5m *1cm"
+      "supplier": "东莞市越馨实业有限公司",
+      "description": "填充棉80g\n1.5m x 5m",
+      "date": 46154
     }
   ],
   "SWK-5415": [
     {
       "price": 60,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "纯铝箔菱形压花 5米 * 0.4米  *1.5MM 卷装 配大号滚轴",
+      "description": "隔音垫 1.5MM\n 配滚轴",
       "date": 46111
     },
     {
       "price": 66,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "纯铝箔菱形压花 5米 * 0.4米  *1.5MM 卷装 配大号滚轴",
+      "description": "隔音垫 1.5MM\n 配滚轴",
       "date": 46128
     },
     {
       "price": 66,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "纯铝箔菱形压花 5米 * 0.4米  *1.5MM 卷装 配大号滚轴",
+      "description": "隔音垫 1.5MM\n 配滚轴",
       "date": 46155
     },
     {
       "price": 66,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "纯铝箔菱形压花减震胶 5米 * 0.4米  *1.5MM 卷装 配大号滚轴",
+      "description": "隔音垫 1.5MM\n 配滚轴",
       "date": 46167
     }
   ],
@@ -78,25 +79,25 @@
     {
       "price": 10.8,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 4寸银色 5米",
+      "description": "银色烟管4寸5m",
       "date": 46034
     },
     {
       "price": 10.8,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 4寸银色 5米",
+      "description": "银色烟管4寸5m",
       "date": 46111
     },
     {
       "price": 10.8,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 4寸银色 5米",
+      "description": "银色烟管4寸5m",
       "date": 46119
     },
     {
       "price": 10.8,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 4寸银色 5米",
+      "description": "银色烟管4寸5m",
       "date": 46128
     }
   ],
@@ -104,19 +105,19 @@
     {
       "price": 20.2,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 4寸银色 10米",
+      "description": "银色烟管4寸10m",
       "date": 46034
     },
     {
       "price": 20.2,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 4寸银色 10米",
+      "description": "银色烟管4寸10m",
       "date": 46140
     },
     {
       "price": 20.2,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 4寸银色 10米",
+      "description": "银色烟管4寸10m",
       "date": ""
     }
   ],
@@ -124,89 +125,77 @@
     {
       "price": 9.6,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 5寸银色 3米",
+      "description": "银色烟管5寸3m",
       "date": 46034
     },
     {
       "price": 9.6,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 5寸银色 3米",
+      "description": "银色烟管5寸3m",
       "date": 46119
     },
     {
       "price": 9.6,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 5寸银色 3米",
+      "description": "银色烟管5寸3m",
       "date": 46147
     },
     {
       "price": 9.6,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 5寸银色 3米",
+      "description": "银色烟管5寸3m",
       "date": 46154
     },
     {
       "price": 9.374,
       "supplier": "乐坤",
-      "description": "双层铝箔管不包边烟管配2个卡箍 5寸银色 3米",
+      "description": "银色烟管5寸3m",
       "date": 46210
-    },
-    {
-      "price": 10.368,
-      "supplier": "凌风",
-      "description": "双层铝箔管不包边烟管配2个卡箍 5寸银色 3米",
-      "date": 46217
     }
   ],
   "SWK601-5Y5": [
     {
       "price": 12.9,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 5寸银色 5米",
+      "description": "银色烟管5寸5m",
       "date": 46034
     },
     {
       "price": 12.9,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 5寸银色 5米",
+      "description": "银色烟管5寸5m",
       "date": 46154
     },
     {
       "price": 12.9,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 5寸银色 5米",
+      "description": "银色烟管5寸5m",
       "date": 46202
-    },
-    {
-      "price": 13.932,
-      "supplier": "凌风",
-      "description": "双层铝箔管不包边烟管配2个卡箍 5寸银色 5米",
-      "date": 46217
     }
   ],
   "SWK601-5Y10": [
     {
       "price": 21.3,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 5寸银色 10米",
+      "description": "银色烟管5寸10m",
       "date": 46034
     },
     {
       "price": 21.3,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 5寸银色 10米",
+      "description": "银色烟管5寸10m",
       "date": 46111
     },
     {
       "price": 21.3,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 5寸银色 10米",
+      "description": "银色烟管5寸10m",
       "date": 46195
     },
     {
       "price": 21.3,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 5寸银色 10米",
+      "description": "银色烟管5寸10m",
       "date": 46202
     }
   ],
@@ -214,13 +203,13 @@
     {
       "price": 24.5,
       "supplier": "中山市凌风管业有限公司",
-      "description": "pvc铝箔复合软管不包边烟管配2个卡箍 8寸白色 5米",
+      "description": "烟管白8寸5m",
       "date": 46034
     },
     {
       "price": 29.43,
       "supplier": "乐坤",
-      "description": "pvc铝箔复合软管不包边烟管配2个卡箍 8寸白色 5米",
+      "description": "烟管白8寸5m",
       "date": 46210
     }
   ],
@@ -228,27 +217,21 @@
     {
       "price": 24.5,
       "supplier": "中山市凌风管业有限公司",
-      "description": "pvc铝箔复合软管不包边烟管配2个卡箍 8寸黑色 5米",
+      "description": "烟管黑8寸5m",
       "date": 46034
-    },
-    {
-      "price": 29.43,
-      "supplier": "乐坤",
-      "description": "pvc铝箔复合软管不包边烟管配2个卡箍 8寸黑色 5米",
-      "date": 46217
     }
   ],
   "SWK602-CS4010": [
     {
       "price": 6.5,
       "supplier": "",
-      "description": "白色铝合金窗户把手方轴40mm（2个螺丝，1个钥匙，两个塑料盖）10套装",
+      "description": "窗户锁10",
       "date": ""
     },
     {
       "price": 65,
       "supplier": "龙云五金",
-      "description": "白色铝合金窗户把手方轴40mm（2个螺丝，1个钥匙，两个塑料盖）10套装",
+      "description": "窗户锁10",
       "date": 46190
     }
   ],
@@ -256,13 +239,13 @@
     {
       "price": 12,
       "supplier": "",
-      "description": "60目的防虫网20g重 10*2M（扎带15 ，地钉+钉子*6）为一套",
+      "description": "防虫网2*10米\n扎带15根 地钉6套",
       "date": 46080
     },
     {
       "price": 12,
       "supplier": "东莞市越馨实业有限公司",
-      "description": "60目的防虫网20g重 10*2M（扎带15 ，地钉+钉子*6）为一套",
+      "description": "防虫网2*10米\n扎带15根 地钉6套",
       "date": ""
     }
   ],
@@ -270,7 +253,7 @@
     {
       "price": 37.35,
       "supplier": "",
-      "description": "300克重起绒毛毡 4MM厚度带背胶黑色 1.5宽 2米长 阻燃GB8410内衬无纺布",
+      "description": "300克重  黑色\n 带背胶 1.5宽 2米长",
       "date": 46128
     }
   ],
@@ -278,7 +261,7 @@
     {
       "price": 56.02,
       "supplier": "",
-      "description": "300克重起绒毛毡 4MM厚度带背胶黑色 1.5宽 3米长 阻燃GB8410内衬无纺布",
+      "description": "300克重 黑色\n 带背胶 1.5宽 3米长",
       "date": 46128
     }
   ],
@@ -286,7 +269,7 @@
     {
       "price": 23.85,
       "supplier": "",
-      "description": "300克重起绒毛毡 4MM厚度 不带背胶黑色 1.5宽 2米长 阻燃GB8410内衬无纺布",
+      "description": "300克重 黑色\n不带背胶 1.5宽 2米长",
       "date": 46128
     }
   ],
@@ -294,7 +277,7 @@
     {
       "price": 35.78,
       "supplier": "",
-      "description": "300克重起绒毛毡 4MM厚度 不带背胶黑色 1.5宽 3米长 阻燃GB8410内衬无纺布",
+      "description": "300克重  黑色\n 不带背胶 1.5宽 3米长",
       "date": 46128
     }
   ],
@@ -302,21 +285,21 @@
     {
       "price": 0,
       "supplier": "",
-      "description": "黑色平面橡胶垫2MM厚度 1M*1M 可折叠款",
+      "description": "平面橡胶垫1*1米",
       "date": 46126
     },
     {
       "price": 9.6,
       "supplier": "沧州启航橡胶制品有限公司",
-      "description": "黑色平面橡胶垫2MM厚度 1M*1M 可折叠款",
+      "description": "平面橡胶垫1*1米",
       "date": 46202
     }
   ],
   "SWK603-DZ112": [
     {
-      "price": 0,
+      "price": 13.32,
       "supplier": "",
-      "description": "黑色平面橡胶垫2MM厚度 1M*1.2M 可折叠款",
+      "description": "平面橡胶垫1*1.2米",
       "date": 46126
     }
   ],
@@ -372,7 +355,7 @@
     {
       "price": 16.08,
       "supplier": "浙江纳朵日用品有限公司",
-      "description": "防尘罩挂衣袋 EVA全黑拉链银色拉链头  规格: 60*120cm 六个装",
+      "description": "120cm衣服防尘罩*6",
       "date": 46043
     }
   ],
@@ -380,7 +363,7 @@
     {
       "price": 11.2,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "50g干燥剂 16包",
+      "description": "干燥剂50g*16",
       "date": 46043
     }
   ],
@@ -388,31 +371,31 @@
     {
       "price": 19.2,
       "supplier": "",
-      "description": "40*60 308款假草 4个一包 40根扎带",
+      "description": "树篱面板4个\n（30根扎带）",
       "date": 46119
     },
     {
       "price": 19.2,
       "supplier": "",
-      "description": "40*60 308款假草 4个一包 40根扎带",
+      "description": "树篱面板4个\n（30根扎带）",
       "date": 46133
     },
     {
       "price": 19.2,
       "supplier": "",
-      "description": "40*60 308款假草 4个一包 40根扎带",
+      "description": "树篱面板4个\n（30根扎带）",
       "date": 46154
     },
     {
       "price": 19.2,
       "supplier": "",
-      "description": "40*60 308款假草 4个一包 40根扎带",
+      "description": "树篱面板4个\n（30根扎带）",
       "date": 46171
     },
     {
       "price": 19.2,
       "supplier": "=DISPIMG(\"ID_70303B72A4D64BE0AE51A3D149ED60AB\",1)",
-      "description": "40*60 308款假草 4个一包 40根扎带",
+      "description": "树篱面板4个\n（30根扎带）",
       "date": 46183
     }
   ],
@@ -420,13 +403,13 @@
     {
       "price": 9.6,
       "supplier": "",
-      "description": "40*60 308款假草 2个一包 20根扎带",
+      "description": "树篱面板2个\n（20根扎带）",
       "date": 46097
     },
     {
       "price": 9.6,
       "supplier": "",
-      "description": "40*60 308款假草 2个一包 20根扎带",
+      "description": "树篱面板2个\n（20根扎带）",
       "date": 46105
     }
   ],
@@ -434,37 +417,37 @@
     {
       "price": 9.6,
       "supplier": "南京卓昶金属制品制造有限公司",
-      "description": "推拉杆【长1.6米】",
+      "description": "推拉杆148cm",
       "date": 46043
     },
     {
       "price": 9.6,
       "supplier": "南京昊冉金属制品制造有限公司",
-      "description": "推拉杆【长1.6米】",
+      "description": "推拉杆148cm",
       "date": 46081
     },
     {
       "price": 9.6,
       "supplier": "南京昊冉金属制品制造有限公司",
-      "description": "推拉杆【长1.6米】",
+      "description": "推拉杆148cm",
       "date": 46105
     },
     {
       "price": 9.6,
       "supplier": "南京昊冉金属制品制造有限公司",
-      "description": "推拉杆【长1.6米】",
+      "description": "推拉杆148cm",
       "date": 46154
     },
     {
       "price": 9.6,
       "supplier": "南京昊冉金属制品制造有限公司",
-      "description": "推拉杆【长1.6米】",
+      "description": "推拉杆148cm",
       "date": 46181
     },
     {
       "price": 9.6,
       "supplier": "南京昊冉金属制品制造有限公司",
-      "description": "推拉杆【长1.6米】",
+      "description": "推拉杆148cm",
       "date": 46210
     }
   ],
@@ -472,7 +455,7 @@
     {
       "price": 13.28,
       "supplier": "新泰市龙廷镇彩星毛刷加工厂",
-      "description": "高档9寸黄条无死角刷头 + 支架 + 6节杆190cm",
+      "description": "滚刷190cm",
       "date": 46043
     }
   ],
@@ -480,58 +463,49 @@
     {
       "price": 20.64,
       "supplier": "",
-      "description": "保温棉 160CM 3米长，100G重 1cm厚度"
+      "description": "填充棉100g\n160cm*3m",
+      "date": 46097
+    },
+    {
+      "price": 19.2,
+      "supplier": "",
+      "description": "填充棉100g\n160cm*3m",
+      "date": ""
     },
     {
       "price": 20.64,
-      "supplier": "",
-      "description": "保温棉 160CM 3米长，100G重 1cm厚度"
-    },
-    {
-      "price": 20.64,
-      "supplier": "",
-      "description": "保温棉 160CM 3米长，100G重 1cm厚度"
-    },
-    {
-      "price": 22.2912,
-      "supplier": "",
-      "description": "保温棉 160CM 3米长，100G重 1cm厚度"
+      "supplier": "东莞市越馨实业有限公司",
+      "description": "填充棉100g\n160cm*3m",
+      "date": 46154
     }
   ],
   "SWFD-512-165": [
     {
-      "price": 33,
+      "price": 30.4,
       "supplier": "",
-      "description": "保温棉 160CM 5米长，100G重 1cm厚度"
-    },
-    {
-      "price": 33,
-      "supplier": "",
-      "description": "保温棉 160CM 5米长，100G重 1cm厚度"
-    },
-    {
-      "price": 33,
-      "supplier": "",
-      "description": "保温棉 160CM 5米长，100G重 1cm厚度"
+      "description": "填充棉100g\n160cm*5m",
+      "date": 46127
     }
   ],
   "SWFD-512-1610": [
     {
-      "price": 65,
+      "price": 56.65,
       "supplier": "",
-      "description": "保温棉 160CM 10米长，100G重 1cm厚度"
+      "description": "填充棉100g\n160cm*10m",
+      "date": ""
     },
     {
-      "price": 65,
+      "price": 56,
       "supplier": "",
-      "description": "保温棉 160CM 10米长，100G重 1cm厚度"
+      "description": "填充棉100g\n160cm*10m",
+      "date": 46127
     }
   ],
   "SWFD-5415": [
     {
       "price": 60,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "纯铝箔菱形压花 5米 * 0.4米  *1.5MM 卷装 配大号滚轴",
+      "description": "隔音垫 1.5mm \n配滚轴",
       "date": 46111
     }
   ],
@@ -539,13 +513,13 @@
     {
       "price": 0,
       "supplier": "东莞市越馨实业有限公司",
-      "description": "家纺棉80gsm 1.5m x 2m *1cm",
+      "description": "填充棉 80g\n 1.5*2m",
       "date": 46119
     },
     {
       "price": 0,
       "supplier": "东莞市越馨实业有限公司",
-      "description": "家纺棉80gsm 1.5m x 2m *1cm",
+      "description": "填充棉 80g\n 1.5*2m",
       "date": 46147
     }
   ],
@@ -553,7 +527,7 @@
     {
       "price": 9.6,
       "supplier": "",
-      "description": "黑色平面橡胶垫2MM厚度 1M*1M 可折叠款",
+      "description": "平面橡胶垫1*1米",
       "date": 46126
     }
   ],
@@ -561,13 +535,13 @@
     {
       "price": 12,
       "supplier": "",
-      "description": "黑色平面橡胶垫2MM厚度 1M*1.2M 可折叠款",
+      "description": "平面橡胶垫1*1.2米",
       "date": 46126
     },
     {
       "price": 12,
       "supplier": "沧州启航橡胶制品有限公司",
-      "description": "黑色平面橡胶垫2MM厚度 1M*1.2M 可折叠款",
+      "description": "平面橡胶垫1*1.2米",
       "date": 46195
     }
   ],
@@ -583,51 +557,45 @@
     {
       "price": 4.8,
       "supplier": "中山运盛塑料制品有限公司",
-      "description": "反射器铝箔双气泡反光隔热铝箔膜 0.6*1.2米(配1片胶贴/60颗粒)",
+      "description": "铝箔膜 0.6*1.2米\n(配1片胶贴/60颗粒)",
       "date": 46031
     },
     {
       "price": 4.8,
       "supplier": "中山运盛塑料制品有限公司",
-      "description": "反射器铝箔双气泡反光隔热铝箔膜 0.6*1.2米(配1片胶贴/60颗粒)",
+      "description": "铝箔膜 0.6*1.2米\n(配1片胶贴/60颗粒)",
       "date": 46043
     },
     {
       "price": 4.8,
       "supplier": "中山运盛塑料制品有限公司",
-      "description": "反射器铝箔双气泡反光隔热铝箔膜 0.6*1.2米(配1片胶贴/60颗粒)",
+      "description": "铝箔膜 0.6*1.2米\n(配1片胶贴/60颗粒)",
       "date": 46174
     },
     {
-      "price": 9.6,
+      "price": 4.8,
       "supplier": "中山运盛塑料制品有限公司",
-      "description": "反射器铝箔双气泡反光隔热铝箔膜 0.6*1.2米(配1片胶贴/60颗粒)",
+      "description": "铝箔膜 0.6*1.2米\n(配1片胶贴/60颗粒)",
       "date": 46202
-    },
-    {
-      "price": 9.6,
-      "supplier": "",
-      "description": "反射器铝箔双气泡反光隔热铝箔膜 0.6*1.2米(配1片胶贴/60颗粒)",
-      "date": 46217
     }
   ],
   "FUK-505-3086": [
     {
       "price": 28.8,
       "supplier": "任丘市千鑫仿真植物厂",
-      "description": "40*60 308款假草 6个一包 60根扎带",
+      "description": "40*60 308款假草\n 6个一包 50根扎带",
       "date": 46031
     },
     {
       "price": 28.8,
       "supplier": "",
-      "description": "40*60 308款假草 6个一包 60根扎带",
+      "description": "40*60 308款假草\n 6个一包 50根扎带",
       "date": 46097
     }
   ],
   "FUK-504-GZ516": [
     {
-      "price": 0,
+      "price": 12.48,
       "supplier": "",
       "description": "黄色干燥剂\n 50g 16包装",
       "date": null
@@ -637,25 +605,25 @@
     {
       "price": 6,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "20g干燥剂 20包",
+      "description": "干燥剂\n20g 20包装",
       "date": 46031
     },
     {
       "price": 6,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "20g干燥剂 20包",
+      "description": "干燥剂\n20g 20包装",
       "date": 46043
     },
     {
       "price": 6,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "20g干燥剂 20包",
+      "description": "干燥剂\n20g 20包装",
       "date": 46053
     }
   ],
   "FUK-509-C3016": [
     {
-      "price": 0,
+      "price": 8.8,
       "supplier": "",
       "description": "黄色干燥剂 \n30g 16包装",
       "date": null
@@ -665,7 +633,7 @@
     {
       "price": 14.5,
       "supplier": "衢州现代炭业有限公司",
-      "description": "300g硅胶干燥剂带防滑垫+显示窗 2包一套",
+      "description": "硅胶干燥剂\n（2袋干燥剂*2个胶片）",
       "date": 46029
     }
   ],
@@ -673,19 +641,19 @@
     {
       "price": 14,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "50G干燥剂 20小包",
+      "description": "干燥剂\n50g 20包装",
       "date": 46029
     },
     {
       "price": 14,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "50G干燥剂 20小包",
+      "description": "干燥剂\n50g 20包装",
       "date": 46043
     },
     {
       "price": 14,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "50G干燥剂 20小包",
+      "description": "干燥剂\n50g 20包装",
       "date": 46130
     }
   ],
@@ -693,13 +661,13 @@
     {
       "price": 8.4,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "30G干燥剂 20小包",
+      "description": "干燥剂 \n30g  20包装",
       "date": 46031
     },
     {
       "price": 8.4,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "30G干燥剂 20小包",
+      "description": "干燥剂 \n30g  20包装",
       "date": 46053
     }
   ],
@@ -707,108 +675,103 @@
     {
       "price": 20,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "桶装1KG 纯黄色干燥剂 吸水后变绿色",
+      "description": "桶装1KG 纯黄色干燥剂",
       "date": 46148
     }
   ],
   "FUK-506-5373": [
     {
-      "price": 20,
-      "supplier": "",
-      "description": "保温棉 厚度50mm  克重800gsm 宽度 370mm x 长度3米\n包装尺寸40*25*7cm"
+      "price": 19.44,
+      "supplier": "东莞市越馨实业有限公司",
+      "description": "保温棉800g 厚度50mm  \n 宽 370mm x 长3米",
+      "date": 46031
+    },
+    {
+      "price": 19.44,
+      "supplier": "东莞市越馨实业有限公司",
+      "description": "保温棉800g 厚度50mm  \n 宽 370mm x 长3米",
+      "date": 46043
+    },
+    {
+      "price": 19.44,
+      "supplier": "东莞市越馨实业有限公司",
+      "description": "保温棉800g 厚度50mm  \n 宽 370mm x 长3米",
+      "date": 46169
+    },
+    {
+      "price": 19.44,
+      "supplier": "东莞市越馨实业有限公司",
+      "description": "保温棉800g 厚度50mm  \n 宽 370mm x 长3米",
+      "date": 46188
     }
   ],
   "FUK-506-53710": [
     {
-      "price": 0,
+      "price": 59.49,
       "supplier": "",
-      "description": "保温棉 厚度50mm  克重800gsm 宽度 370mm x 长度10米\n包装尺寸40*30*25cm",
+      "description": "保温棉 800g  厚度50mm  \n 宽370mm x 长10米",
       "date": null
     }
   ],
   "FUK-506-5375": [
     {
-      "price": 27,
-      "supplier": "",
-      "description": "保温棉 厚度50mm  克重800gsm 宽度 370mm x 长度5米\n包装尺寸40*32*10cm"
-    },
-    {
-      "price": 27,
-      "supplier": "",
-      "description": "保温棉 厚度50mm  克重800gsm 宽度 370mm x 长度5米\n包装尺寸40*32*10cm"
-    },
-    {
-      "price": 27,
-      "supplier": "",
-      "description": "保温棉 厚度50mm  克重800gsm 宽度 370mm x 长度5米\n包装尺寸40*32*10cm"
-    },
-    {
       "price": 29.16,
+      "supplier": "东莞市越馨实业有限公司",
+      "description": "保温棉 800g 厚度50mm  \n宽 370mm x 长5米",
+      "date": 46043
+    },
+    {
+      "price": 27,
       "supplier": "",
-      "description": "保温棉 厚度50mm  克重800gsm 宽度 370mm x 长度5米\n包装尺寸40*32*10cm"
+      "description": "保温棉 800g 厚度50mm  \n宽 370mm x 长5米",
+      "date": 46081
+    },
+    {
+      "price": 27,
+      "supplier": "东莞市越馨实业有限公司",
+      "description": "保温棉 800g 厚度50mm  \n宽 370mm x 长5米",
+      "date": 46147
     }
   ],
   "FUK-506-5372": [
     {
       "price": 15.12,
       "supplier": "",
-      "description": "保温棉 厚度50mm  克重800gsm 宽度 370mm x 长度2米\n包装尺寸40*25*6cm"
-    },
-    {
-      "price": 15.12,
-      "supplier": "",
-      "description": "保温棉 厚度50mm  克重800gsm 宽度 370mm x 长度2米\n包装尺寸40*25*6cm"
+      "description": "保温棉  800g厚度50mm  \n宽 370mm x 长2米",
+      "date": 46090
     }
   ],
   "FUK-506-TCM": [
     {
-      "price": 22,
+      "price": 20.5,
       "supplier": "",
-      "description": "填充物填充棉 1KG 抽真空\n尺寸37*25*10"
+      "description": "填充物填充棉 1KG",
+      "date": 46081
     },
     {
-      "price": 22,
-      "supplier": "",
-      "description": "填充物填充棉 1KG 抽真空\n尺寸37*25*10"
-    },
-    {
-      "price": 22,
-      "supplier": "",
-      "description": "填充物填充棉 1KG 抽真空\n尺寸37*25*10"
-    },
-    {
-      "price": 22,
-      "supplier": "",
-      "description": "填充物填充棉 1KG 抽真空\n尺寸37*25*10"
-    },
-    {
-      "price": 23.76,
-      "supplier": "",
-      "description": "填充物填充棉 1KG 抽真空\n尺寸37*25*10"
-    },
-    {
-      "price": 23.76,
-      "supplier": "",
-      "description": "填充物填充棉 1KG 抽真空\n尺寸37*25*10"
+      "price": 20.5,
+      "supplier": "东莞市越馨实业有限公司",
+      "description": "填充物填充棉 1KG",
+      "date": 46147
     }
   ],
   "FUK-506-1352X": [
     {
       "price": 18,
       "supplier": "东莞市越馨实业有限公司",
-      "description": "家纺棉170g 白色1.35*2M*15mm\n真空后过2个月需要回弹到15MM\n真空后尺寸40*18*6cm内",
+      "description": "鱼缸棉170g\n 1.35*2M*15mm",
       "date": 46043
     },
     {
       "price": 18,
       "supplier": "东莞市越馨实业有限公司",
-      "description": "家纺棉170g 白色1.35*2M*15mm\n真空后过2个月需要回弹到15MM\n真空后尺寸40*18*6cm内",
+      "description": "鱼缸棉170g\n 1.35*2M*15mm",
       "date": 46119
     },
     {
       "price": 18,
       "supplier": "东莞市越馨实业有限公司",
-      "description": "家纺棉170g 白色1.35*2M*15mm\n真空后过2个月需要回弹到15MM\n真空后尺寸40*18*6cm内",
+      "description": "鱼缸棉170g\n 1.35*2M*15mm",
       "date": 46119
     }
   ],
@@ -816,19 +779,19 @@
     {
       "price": 11.2,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "50g干燥剂 16包",
+      "description": "干燥剂\n50g 16包装",
       "date": 46031
     },
     {
       "price": 11.2,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "50g干燥剂 16包",
+      "description": "干燥剂\n50g 16包装",
       "date": 46043
     },
     {
       "price": 11.2,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "50g干燥剂 16包",
+      "description": "干燥剂\n50g 16包装",
       "date": 46053
     }
   ],
@@ -852,7 +815,7 @@
     {
       "price": 0,
       "supplier": "",
-      "description": "70CM宽 1米长 50MM厚 700克重 保温棉",
+      "description": "保温棉 700克\n70CM宽 1米长 50MM厚",
       "date": null
     }
   ],
@@ -860,7 +823,7 @@
     {
       "price": 32.34,
       "supplier": "",
-      "description": "70CM宽 2米长 50MM厚 700克重 保温棉",
+      "description": "保温棉700克\n70CM宽 2米长 50MM厚",
       "date": ""
     }
   ],
@@ -868,7 +831,7 @@
     {
       "price": 0,
       "supplier": "",
-      "description": "70CM宽 3米长 50MM厚 700克重 保温棉",
+      "description": "保温棉 700克\n70CM宽 3米长 50MM厚",
       "date": null
     }
   ],
@@ -876,27 +839,27 @@
     {
       "price": 45,
       "supplier": "东莞市越馨实业有限公司",
-      "description": "保温棉 400gsm克重  370mm x 35mm   长10米",
+      "description": "保温棉 400g  \n370mm * 35mm *10米",
       "date": 46119
     },
     {
       "price": 45,
       "supplier": "东莞市越馨实业有限公司",
-      "description": "保温棉 400gsm克重  370mm x 35mm   长10米",
+      "description": "保温棉 400g  \n370mm * 35mm *10米",
       "date": 46154
     },
     {
       "price": 45,
       "supplier": "东莞市越馨实业有限公司",
-      "description": "保温棉 400gsm克重  370mm x 35mm   长10米",
+      "description": "保温棉 400g  \n370mm * 35mm *10米",
       "date": 46188
     }
   ],
   "FUK-509-37353": [
     {
-      "price": 0,
+      "price": 14.04,
       "supplier": "",
-      "description": "保温棉 400gsm克重  370mm x 35mm   长3米",
+      "description": "保温棉 400g克\n 370mm x 35mm *3米",
       "date": null
     }
   ],
@@ -904,13 +867,13 @@
     {
       "price": 9,
       "supplier": "",
-      "description": "12条一包 长2.3米",
+      "description": "24PCs一包 长2.3米",
       "date": 46105
     },
     {
       "price": 9,
       "supplier": "",
-      "description": "12条一包 长2.3米",
+      "description": "24PCs一包 长2.3米",
       "date": 46140
     }
   ],
@@ -926,57 +889,51 @@
     {
       "price": 15.6,
       "supplier": "3-9送货",
-      "description": "4寸烟管 5米配2个卡箍 白色",
+      "description": "P108  4寸烟管 5米白色\n配2个卡箍",
       "date": 46081
     },
     {
       "price": 15.6,
       "supplier": "中山市凌风管业有限公司",
-      "description": "4寸烟管 5米配2个卡箍 白色",
+      "description": "P108  4寸烟管 5米白色\n配2个卡箍",
       "date": 46111
     },
     {
       "price": 15.6,
       "supplier": "中山市凌风管业有限公司",
-      "description": "4寸烟管 5米配2个卡箍 白色",
+      "description": "P108  4寸烟管 5米白色\n配2个卡箍",
       "date": 46119
     },
     {
       "price": 15.6,
       "supplier": "中山市凌风管业有限公司",
-      "description": "4寸烟管 5米配2个卡箍 白色",
+      "description": "P108  4寸烟管 5米白色\n配2个卡箍",
       "date": 46140
     },
     {
       "price": 15.6,
       "supplier": "中山市凌风管业有限公司",
-      "description": "4寸烟管 5米配2个卡箍 白色",
+      "description": "P108  4寸烟管 5米白色\n配2个卡箍",
       "date": ""
     },
     {
       "price": 14.6,
       "supplier": "中山市凌风管业有限公司",
-      "description": "4寸烟管 5米配2个卡箍 白色",
+      "description": "P108  4寸烟管 5米白色\n配2个卡箍",
       "date": 46169
     },
     {
       "price": 13.625,
       "supplier": "乐坤",
-      "description": "4寸烟管 5米配2个卡箍 白色",
+      "description": "P108  4寸烟管 5米白色\n配2个卡箍",
       "date": 46210
-    },
-    {
-      "price": 13.625,
-      "supplier": "乐坤",
-      "description": "4寸烟管 5米配2个卡箍 白色",
-      "date": 46213
     }
   ],
   "FUK-502-4INH": [
     {
       "price": 15.6,
       "supplier": "中山市凌风管业有限公司",
-      "description": "4寸烟管 5米配2个卡箍 黑色",
+      "description": "P108  4寸烟管 5米 黑色\n配2个卡箍",
       "date": 46043
     }
   ],
@@ -984,31 +941,31 @@
     {
       "price": 24.5,
       "supplier": "中山市凌风管业有限公司",
-      "description": "4寸PVC烟管 10米白色配2个卡箍",
+      "description": "P108 4寸烟管 10米白色\n配2个卡箍",
       "date": 46031
     },
     {
       "price": 28.2,
       "supplier": "",
-      "description": "4寸PVC烟管 10米白色配2个卡箍",
+      "description": "P108 4寸烟管 10米白色\n配2个卡箍",
       "date": 46081
     },
     {
       "price": 28.2,
       "supplier": "中山市凌风管业有限公司",
-      "description": "4寸PVC烟管 10米白色配2个卡箍",
+      "description": "P108 4寸烟管 10米白色\n配2个卡箍",
       "date": 46090
     },
     {
       "price": 27.2,
       "supplier": "中山市凌风管业有限公司",
-      "description": "4寸PVC烟管 10米白色配2个卡箍",
+      "description": "P108 4寸烟管 10米白色\n配2个卡箍",
       "date": 46122
     },
     {
       "price": 27.2,
       "supplier": "中山市凌风管业有限公司",
-      "description": "4寸PVC烟管 10米白色配2个卡箍",
+      "description": "P108 4寸烟管 10米白色\n配2个卡箍",
       "date": 46198
     }
   ],
@@ -1016,69 +973,63 @@
     {
       "price": 28.2,
       "supplier": "中山市凌风管业有限公司",
-      "description": "4寸PVC108烟管 10米黑色配2个卡箍",
+      "description": "P108 4寸烟管 10米黑色\n配2个卡箍",
       "date": 46043
     },
     {
       "price": 28.2,
       "supplier": "",
-      "description": "4寸PVC108烟管 10米黑色配2个卡箍",
+      "description": "P108 4寸烟管 10米黑色\n配2个卡箍",
       "date": 46081
     },
     {
       "price": 28.2,
       "supplier": "",
-      "description": "4寸PVC108烟管 10米黑色配2个卡箍",
+      "description": "P108 4寸烟管 10米黑色\n配2个卡箍",
       "date": 46090
     },
     {
       "price": 27.2,
       "supplier": "中山市凌风管业有限公司",
-      "description": "4寸PVC108烟管 10米黑色配2个卡箍",
+      "description": "P108 4寸烟管 10米黑色\n配2个卡箍",
       "date": 46122
     },
     {
       "price": 27.2,
       "supplier": "中山市凌风管业有限公司",
-      "description": "4寸PVC108烟管 10米黑色配2个卡箍",
+      "description": "P108 4寸烟管 10米黑色\n配2个卡箍",
       "date": 46198
     },
     {
       "price": 27.2,
       "supplier": "中山市凌风管业有限公司",
-      "description": "4寸PVC108烟管 10米黑色配2个卡箍",
+      "description": "P108 4寸烟管 10米黑色\n配2个卡箍",
       "date": 46202
     },
     {
       "price": 26.16,
       "supplier": "乐坤",
-      "description": "4寸PVC108烟管 10米黑色配2个卡箍",
+      "description": "P108 4寸烟管 10米黑色\n配2个卡箍",
       "date": 46210
-    },
-    {
-      "price": 26.16,
-      "supplier": "乐坤",
-      "description": "4寸PVC108烟管 10米黑色配2个卡箍",
-      "date": 46213
     }
   ],
   "FUK-507-65H": [
     {
       "price": 19,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P150 5米黑色 6寸",
+      "description": "P150   6寸烟管 5米  黑色\n 配2个卡箍",
       "date": 46122
     },
     {
       "price": 19,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P150 5米黑色 6寸",
+      "description": "P150   6寸烟管 5米  黑色\n 配2个卡箍",
       "date": 46169
     },
     {
       "price": 19,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P150 5米黑色 6寸",
+      "description": "P150   6寸烟管 5米  黑色\n 配2个卡箍",
       "date": 46198
     }
   ],
@@ -1086,85 +1037,67 @@
     {
       "price": 19,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P150 5米白色 6寸",
+      "description": "P150 6寸烟管 5米 白色\n 配2个卡箍",
       "date": 46169
-    },
-    {
-      "price": 21.255,
-      "supplier": "乐坤",
-      "description": "不包边复合PVC烟管2个卡箍P150 5米白色 6寸",
-      "date": 46213
     }
   ],
   "FUK-507-610H": [
     {
       "price": 36,
       "supplier": "",
-      "description": "不包边复合PVC烟管2个卡箍P150 10米黑色 6寸",
+      "description": "P150  6寸烟管  10米黑色\n配 2个卡箍",
       "date": 46081
     },
     {
       "price": 35,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P150 10米黑色 6寸",
+      "description": "P150  6寸烟管  10米黑色\n配 2个卡箍",
       "date": 46169
     },
     {
       "price": 35,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P150 10米黑色 6寸",
+      "description": "P150  6寸烟管  10米黑色\n配 2个卡箍",
       "date": 46198
-    },
-    {
-      "price": 40.33,
-      "supplier": "乐坤",
-      "description": "不包边复合PVC烟管2个卡箍P150 10米黑色 6寸",
-      "date": 46213
     }
   ],
   "FUK-507-610W": [
     {
       "price": 36,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P150 10米白色 6寸",
+      "description": "P150 6寸烟管  10米白色\n配 2个卡箍",
       "date": 46031
     },
     {
       "price": 35,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P150 10米白色 6寸",
+      "description": "P150 6寸烟管  10米白色\n配 2个卡箍",
       "date": 46169
     },
     {
       "price": 40.33,
       "supplier": "乐坤",
-      "description": "不包边复合PVC烟管2个卡箍P150 10米白色 6寸",
+      "description": "P150 6寸烟管  10米白色\n配 2个卡箍",
       "date": 46210
-    },
-    {
-      "price": 40.33,
-      "supplier": "乐坤",
-      "description": "不包边复合PVC烟管2个卡箍P150 10米白色 6寸",
-      "date": 46213
     }
   ],
   "FUK-507-55H": [
     {
       "price": 16.4,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P125 5米黑色 5寸",
+      "description": "P125 5寸烟管  5米黑色 \n 配 2个卡箍",
       "date": 46169
     },
     {
       "price": 16.4,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P125 5米黑色 5寸",
+      "description": "P125 5寸烟管  5米黑色 \n 配 2个卡箍",
       "date": 46195
     },
     {
       "price": 16.4,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P125 5米黑色 5寸",
+      "description": "P125 5寸烟管  5米黑色 \n 配 2个卡箍",
       "date": 46198
     }
   ],
@@ -1172,57 +1105,51 @@
     {
       "price": 17.2,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P125 5米白色 5寸",
+      "description": "P125 5寸烟管  5米白色\n 配 2个卡箍",
       "date": 46154
     },
     {
       "price": 16.4,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P125 5米白色 5寸",
+      "description": "P125 5寸烟管  5米白色\n 配 2个卡箍",
       "date": 46169
-    },
-    {
-      "price": 14.715,
-      "supplier": "乐坤",
-      "description": "不包边复合PVC烟管2个卡箍P125 5米白色 5寸",
-      "date": 46213
     }
   ],
   "FUK-507-85H": [
     {
       "price": 24.5,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P200 5米黑色 8寸",
+      "description": "P200   8寸烟管 5米黑色\n  配 2个卡箍",
       "date": 46029
     },
     {
       "price": 24.5,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P200 5米黑色 8寸",
+      "description": "P200   8寸烟管 5米黑色\n  配 2个卡箍",
       "date": 46043
     },
     {
       "price": 24.5,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P200 5米黑色 8寸",
+      "description": "P200   8寸烟管 5米黑色\n  配 2个卡箍",
       "date": 46132
     },
     {
       "price": 24.5,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P200 5米黑色 8寸",
+      "description": "P200   8寸烟管 5米黑色\n  配 2个卡箍",
       "date": 46136
     },
     {
       "price": 23.5,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P200 5米黑色 8寸",
+      "description": "P200   8寸烟管 5米黑色\n  配 2个卡箍",
       "date": 46169
     },
     {
       "price": 23.5,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P200 5米黑色 8寸",
+      "description": "P200   8寸烟管 5米黑色\n  配 2个卡箍",
       "date": 46198
     }
   ],
@@ -1230,45 +1157,39 @@
     {
       "price": 24.5,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P200 5米白色 8寸",
+      "description": "P200    8寸烟管 5米白色\n 配 2个卡箍",
       "date": 46029
     },
     {
       "price": 24.5,
       "supplier": "",
-      "description": "不包边复合PVC烟管2个卡箍P200 5米白色 8寸",
+      "description": "P200    8寸烟管 5米白色\n 配 2个卡箍",
       "date": 46081
     },
     {
       "price": 24.5,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P200 5米白色 8寸",
+      "description": "P200    8寸烟管 5米白色\n 配 2个卡箍",
       "date": 46122
     },
     {
       "price": 23.5,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P200 5米白色 8寸",
+      "description": "P200    8寸烟管 5米白色\n 配 2个卡箍",
       "date": 46169
     },
     {
       "price": 23.5,
       "supplier": "中山市凌风管业有限公司",
-      "description": "不包边复合PVC烟管2个卡箍P200 5米白色 8寸",
+      "description": "P200    8寸烟管 5米白色\n 配 2个卡箍",
       "date": 46198
-    },
-    {
-      "price": 29.43,
-      "supplier": "乐坤",
-      "description": "不包边复合PVC烟管2个卡箍P200 5米白色 8寸",
-      "date": 46213
     }
   ],
   "FUK-508-37112": [
     {
       "price": 0,
       "supplier": "",
-      "description": "保温棉 370mm x 200mm x 110mm厚 2000gsm克重",
+      "description": "保温棉 2000g  厚110mm\n370mm*800mm*2米",
       "date": null
     }
   ],
@@ -1300,31 +1221,31 @@
     {
       "price": 31,
       "supplier": "",
-      "description": "375*250*1.5MM 隔音丁基胶减震降噪静音吸音垫自粘隔音材料 10片装",
+      "description": "基隔音垫10\n配滚轴",
       "date": 46031
     },
     {
       "price": 30,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "375*250*1.5MM 隔音丁基胶减震降噪静音吸音垫自粘隔音材料 10片装 配大号滚轴",
+      "description": "基隔音垫10\n配滚轴",
       "date": 46055
     },
     {
       "price": 33,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "375*250*1.5MM 隔音丁基胶减震降噪静音吸音垫自粘隔音材料 10片装 配大号滚轴",
+      "description": "基隔音垫10\n配滚轴",
       "date": 46126
     },
     {
       "price": 33,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "375*250*1.5MM 隔音丁基胶减震降噪静音吸音垫自粘隔音材料 10片装 配大号滚轴",
+      "description": "基隔音垫10\n配滚轴",
       "date": 46155
     },
     {
       "price": 33,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "375*250*1.5MM 隔音丁基胶减震降噪静音吸音垫自粘隔音材料 10片装 配大号滚轴",
+      "description": "基隔音垫10\n配滚轴",
       "date": 46189
     }
   ],
@@ -1332,37 +1253,37 @@
     {
       "price": 63,
       "supplier": "",
-      "description": "375*250*1.5MM 隔音丁基胶减震降噪静音吸音垫自粘隔音材料 20片装",
+      "description": "基隔音垫20\n配滚轴",
       "date": 46031
     },
     {
       "price": 62,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "375*250*1.5MM 隔音丁基胶减震降噪静音吸音垫自粘隔音材料 20片装 配大号滚轴",
+      "description": "基隔音垫20\n配滚轴",
       "date": 46055
     },
     {
       "price": 62,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "375*250*1.5MM 隔音丁基胶减震降噪静音吸音垫自粘隔音材料 20片装 配大号滚轴",
+      "description": "基隔音垫20\n配滚轴",
       "date": 46105
     },
     {
       "price": 68,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "375*250*1.5MM 隔音丁基胶减震降噪静音吸音垫自粘隔音材料 20片装 配大号滚轴",
+      "description": "基隔音垫20\n配滚轴",
       "date": 46126
     },
     {
       "price": 68,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "375*250*1.5MM 隔音丁基胶减震降噪静音吸音垫自粘隔音材料 20片装 配大号滚轴",
+      "description": "基隔音垫20\n配滚轴",
       "date": 46155
     },
     {
       "price": 68,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "375*250*1.5MM 隔音丁基胶减震降噪静音吸音垫自粘隔音材料 20片装 配大号滚轴",
+      "description": "基隔音垫20\n配滚轴",
       "date": 46189
     }
   ],
@@ -1370,19 +1291,19 @@
     {
       "price": 10.8,
       "supplier": "东莞市越馨实业有限公司",
-      "description": "过滤棉家纺棉170g 0.68m*2m*15mm\n真空后过2个月需要回弹到15MM\n真空后尺寸32*22*5cm内",
+      "description": "过滤棉 0.68m*2m*15mm",
       "date": 46029
     },
     {
       "price": 10.6,
       "supplier": "东莞市越馨实业有限公司",
-      "description": "过滤棉家纺棉170g 0.68m*2m*15mm\n真空后过2个月需要回弹到15MM\n真空后尺寸32*22*5cm内",
+      "description": "过滤棉 0.68m*2m*15mm",
       "date": 46154
     }
   ],
   "FUK-506-682X": [
     {
-      "price": 0,
+      "price": 11.45,
       "supplier": "",
       "description": "过滤棉 0.68m*2m*15mm",
       "date": null
@@ -1392,19 +1313,19 @@
     {
       "price": 14.5,
       "supplier": "东莞市越馨实业有限公司",
-      "description": "家纺棉170g 白色1.35*2M*15mm\n真空后过2个月需要回弹到15MM\n真空后尺寸40*18*6cm内",
+      "description": "过滤棉 1.35m*2m*15mm",
       "date": 46043
     },
     {
       "price": 18,
       "supplier": "东莞市越馨实业有限公司",
-      "description": "家纺棉170g 白色1.35*2M*15mm\n真空后过2个月需要回弹到15MM\n真空后尺寸40*18*6cm内",
+      "description": "过滤棉 1.35m*2m*15mm",
       "date": 46119
     },
     {
       "price": 18,
       "supplier": "东莞市越馨实业有限公司",
-      "description": "家纺棉170g 白色1.35*2M*15mm\n真空后过2个月需要回弹到15MM\n真空后尺寸40*18*6cm内",
+      "description": "过滤棉 1.35m*2m*15mm",
       "date": 46147
     }
   ],
@@ -1412,7 +1333,7 @@
     {
       "price": 21,
       "supplier": "东莞市越馨实业有限公司",
-      "description": "家纺棉170G  0.68m*5m*15mm",
+      "description": "过滤棉 0.68m*5m*15mm",
       "date": 46043
     }
   ],
@@ -1420,15 +1341,15 @@
     {
       "price": 38.89,
       "supplier": "东莞市越馨实业有限公司",
-      "description": "1.35m*5m*15mm 家纺棉170g\n真空后过2个月需要回弹到15MM\n包装尺寸44*33*23",
+      "description": "过滤棉 1.35m*5m*15mm",
       "date": 46188
     }
   ],
   "FUK-506-685X": [
     {
-      "price": 0,
+      "price": 22.68,
       "supplier": "",
-      "description": "过滤棉 0.68m*5m*15mm 家纺棉170g\n真空后过2个月需要回弹到15MM\n包装尺寸30*22*8",
+      "description": "过滤棉 0.68m*5m*15mm",
       "date": null
     }
   ],
@@ -1436,37 +1357,37 @@
     {
       "price": 64.8,
       "supplier": "任丘市千鑫仿真植物厂",
-      "description": "混花假草墙 40*60 一张配6根扎带 6张",
+      "description": "混花假草墙-6个装 40*60  \n配50根扎带",
       "date": 46090
     },
     {
       "price": 64.8,
       "supplier": "",
-      "description": "混花假草墙 40*60 一张配6根扎带 6张",
+      "description": "混花假草墙-6个装 40*60  \n配50根扎带",
       "date": 46105
     },
     {
       "price": 64.8,
       "supplier": "",
-      "description": "混花假草墙 40*60 一张配6根扎带 6张",
+      "description": "混花假草墙-6个装 40*60  \n配50根扎带",
       "date": 46105
     },
     {
       "price": 64.8,
       "supplier": "",
-      "description": "混花假草墙 40*60 一张配6根扎带 6张",
+      "description": "混花假草墙-6个装 40*60  \n配50根扎带",
       "date": 46133
     },
     {
       "price": 64.8,
       "supplier": "",
-      "description": "混花假草墙 40*60 一张配6根扎带 6张",
+      "description": "混花假草墙-6个装 40*60  \n配50根扎带",
       "date": 46154
     },
     {
       "price": 64.8,
       "supplier": "",
-      "description": "混花假草墙 40*60 一张配6根扎带 6张",
+      "description": "混花假草墙-6个装 40*60  \n配50根扎带",
       "date": 46171
     }
   ],
@@ -1474,13 +1395,13 @@
     {
       "price": 78,
       "supplier": "",
-      "description": "水草 6PCs一包配扎带",
+      "description": "水草6",
       "date": 46097
     },
     {
       "price": 78,
       "supplier": "",
-      "description": "水草 6PCs一包配扎带",
+      "description": "水草6",
       "date": 46154
     }
   ],
@@ -1488,37 +1409,37 @@
     {
       "price": 39.5,
       "supplier": "泰州市展正金属制品有限公司",
-      "description": "不锈钢PVC电缆线包胶钢丝绳 套餐26（35米+配件）包塑3mm",
+      "description": "钢丝绳",
       "date": 46111
     },
     {
       "price": 39.5,
       "supplier": "泰州市展正金属制品有限公司",
-      "description": "不锈钢PVC电缆线包胶钢丝绳 套餐26（35米+配件）包塑3mm",
+      "description": "钢丝绳",
       "date": 46119
     },
     {
       "price": 39.5,
       "supplier": "泰州市展正金属制品有限公司",
-      "description": "不锈钢PVC电缆线包胶钢丝绳 套餐26（35米+配件）包塑3mm",
+      "description": "钢丝绳",
       "date": 46136
     },
     {
       "price": 39.5,
       "supplier": "泰州市展正金属制品有限公司",
-      "description": "不锈钢PVC电缆线包胶钢丝绳 套餐26（35米+配件）包塑3mm",
+      "description": "钢丝绳",
       "date": ""
     },
     {
       "price": 39.5,
       "supplier": "泰州市展正金属制品有限公司",
-      "description": "不锈钢PVC电缆线包胶钢丝绳 套餐26（35米+配件）包塑3mm",
+      "description": "钢丝绳",
       "date": 46188
     },
     {
       "price": 39.5,
       "supplier": "泰州市展正金属制品有限公司",
-      "description": "不锈钢PVC电缆线包胶钢丝绳 套餐26（35米+配件）包塑3mm",
+      "description": "钢丝绳",
       "date": 46210
     }
   ],
@@ -1542,7 +1463,7 @@
     {
       "price": 29,
       "supplier": "",
-      "description": "300g硅胶干燥剂带防滑垫+显示窗 4包一套",
+      "description": "硅胶干燥剂300g-4",
       "date": ""
     }
   ],
@@ -1550,25 +1471,25 @@
     {
       "price": 16,
       "supplier": "",
-      "description": "黑色柳叶橡胶垫3MM厚度 1*1米",
+      "description": "橡胶垫11",
       "date": 46090
     },
     {
       "price": 22.5,
       "supplier": "5113066682908374326",
-      "description": "黑色柳叶橡胶垫3MM厚度 1*1米",
+      "description": "橡胶垫11",
       "date": 46140
     },
     {
       "price": 22.5,
       "supplier": "沧州启航橡胶制品有限公司",
-      "description": "黑色柳叶橡胶垫3MM厚度 1*1米",
+      "description": "橡胶垫11",
       "date": 46163
     },
     {
       "price": 22.5,
       "supplier": "沧州启航橡胶制品有限公司",
-      "description": "黑色柳叶橡胶垫3MM厚度 1*1米",
+      "description": "橡胶垫11",
       "date": 46182
     }
   ],
@@ -1576,43 +1497,43 @@
     {
       "price": 25.85,
       "supplier": "",
-      "description": "黑色柳叶橡胶垫3MM厚度 1*1.5米",
+      "description": "橡胶垫115",
       "date": 46090
     },
     {
       "price": 34.5,
       "supplier": "",
-      "description": "黑色柳叶橡胶垫3MM厚度 1*1.5米",
+      "description": "橡胶垫115",
       "date": 46140
     },
     {
       "price": 34.5,
       "supplier": "沧州启航橡胶制品有限公司",
-      "description": "黑色柳叶橡胶垫3MM厚度 1*1.5米",
+      "description": "橡胶垫115",
       "date": 46163
     },
     {
       "price": 34.5,
       "supplier": "沧州启航橡胶制品有限公司",
-      "description": "黑色柳叶橡胶垫3MM厚度 1*1.5米",
+      "description": "橡胶垫115",
       "date": 46182
     },
     {
       "price": 34.5,
       "supplier": "沧州启航橡胶制品有限公司",
-      "description": "黑色柳叶橡胶垫3MM厚度 1*1.5米",
+      "description": "橡胶垫115",
       "date": 46188
     },
     {
       "price": 34.5,
       "supplier": "沧州启航橡胶制品有限公司",
-      "description": "黑色柳叶橡胶垫3MM厚度 1*1.5米",
+      "description": "橡胶垫115",
       "date": 46202
     }
   ],
   "FUK-512-C2KG": [
     {
-      "price": 0,
+      "price": 40,
       "supplier": "",
       "description": "彩色干燥剂2kg",
       "date": null
@@ -1620,7 +1541,7 @@
   ],
   "FUK-512-C3KG": [
     {
-      "price": 0,
+      "price": 60,
       "supplier": "",
       "description": "彩色干燥剂3kg",
       "date": null
@@ -1638,19 +1559,19 @@
     {
       "price": 28,
       "supplier": "",
-      "description": "屋顶杆天窗开窗器管径2CM 5节 1.86M黑色",
+      "description": "屋顶杆 5节-黑",
       "date": 46041
     },
     {
       "price": 28,
       "supplier": "惠州市高鸿鑫精密部件有限公司",
-      "description": "屋顶杆天窗开窗器管径2CM 5节 1.86M黑色",
+      "description": "屋顶杆 5节-黑",
       "date": 46119
     },
     {
       "price": 28,
       "supplier": "惠州市高鸿鑫精密部件有限公司",
-      "description": "屋顶杆天窗开窗器管径2CM 5节 1.86M黑色",
+      "description": "屋顶杆 5节-黑",
       "date": 46136
     }
   ],
@@ -1658,25 +1579,25 @@
     {
       "price": 12.4,
       "supplier": "",
-      "description": "卷帘门拉杆高空钩管径25MM 5节 1.83M白色",
+      "description": "屋顶杆 5节-白",
       "date": 46041
     },
     {
       "price": 12.4,
       "supplier": "南京昊冉金属制品制造有限公司",
-      "description": "卷帘门拉杆高空钩管径25MM 5节 1.83M白色",
+      "description": "屋顶杆 5节-白",
       "date": 46119
     },
     {
       "price": 12.4,
       "supplier": "南京昊冉金属制品制造有限公司",
-      "description": "卷帘门拉杆高空钩管径25MM 5节 1.83M白色",
+      "description": "屋顶杆 5节-白",
       "date": 46195
     },
     {
       "price": 12.4,
       "supplier": "5121279831592000340",
-      "description": "卷帘门拉杆高空钩管径25MM 5节 1.83M白色",
+      "description": "屋顶杆 5节-白",
       "date": 46198
     }
   ],
@@ -1684,37 +1605,37 @@
     {
       "price": 68,
       "supplier": "",
-      "description": "隔音棉 5mm厚度 0.4M*10M",
+      "description": "隔音棉\n5MM 10米*40CM",
       "date": ""
     },
     {
       "price": 75,
       "supplier": "=DISPIMG(\"ID_122EDDA9704246AFB0C5AAC61658F9D3\",1)",
-      "description": "隔音棉 5mm厚度 0.4M*10M",
+      "description": "隔音棉\n5MM 10米*40CM",
       "date": 46147
     },
     {
       "price": 75,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "隔音棉 5mm厚度 0.4M*10M",
+      "description": "隔音棉\n5MM 10米*40CM",
       "date": 46157
     },
     {
       "price": 75,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "隔音棉 5mm厚度 0.4M*10M",
+      "description": "隔音棉\n5MM 10米*40CM",
       "date": 46163
     },
     {
       "price": 75,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "隔音棉 5mm厚度 0.4M*10M",
+      "description": "隔音棉\n5MM 10米*40CM",
       "date": 46188
     },
     {
       "price": 82.5,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "隔音棉 5mm厚度 0.4M*10M",
+      "description": "隔音棉\n5MM 10米*40CM",
       "date": 46205
     }
   ],
@@ -1722,25 +1643,25 @@
     {
       "price": 34,
       "supplier": "",
-      "description": "隔音棉 5mm厚度 0.4M*5M",
+      "description": "隔音棉\n5MM 5米*40CM",
       "date": ""
     },
     {
       "price": 37,
       "supplier": "=DISPIMG(\"ID_122EDDA9704246AFB0C5AAC61658F9D3\",1)",
-      "description": "隔音棉 5mm厚度 0.4M*5M",
+      "description": "隔音棉\n5MM 5米*40CM",
       "date": 46147
     },
     {
       "price": 37,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "隔音棉 5mm厚度 0.4M*5M",
+      "description": "隔音棉\n5MM 5米*40CM",
       "date": 46157
     },
     {
       "price": 37,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "隔音棉 5mm厚度 0.4M*5M",
+      "description": "隔音棉\n5MM 5米*40CM",
       "date": 46163
     }
   ],
@@ -1748,7 +1669,7 @@
     {
       "price": 0,
       "supplier": "",
-      "description": "家纺棉400克重 45MM 2米 0.69CM\n包装尺寸35*24*6",
+      "description": "棉卷69452",
       "date": null
     }
   ],
@@ -1756,7 +1677,7 @@
     {
       "price": 80,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "纯铝箔菱形压花减震胶 5米 * 0.4米  *2MM 卷装配大号滚轴",
+      "description": "5米*0.4米 厚度是2.0MM   加滚轴",
       "date": ""
     }
   ],
@@ -1794,7 +1715,7 @@
   ],
   "FD-509-C1KG": [
     {
-      "price": 0,
+      "price": 20,
       "supplier": "",
       "description": "桶装1KG 纯黄色干燥剂",
       "date": null
@@ -1804,13 +1725,13 @@
     {
       "price": 21,
       "supplier": "清河县金来橡塑制品厂",
-      "description": "弹性体墙条不干胶  2.2MM*6米（5个酒精棉+英文说明书）",
+      "description": "装饰条 2.2MM*6米\n（5个酒精棉+英文说明书）",
       "date": 46031
     },
     {
       "price": 21,
       "supplier": "清河县金来橡塑制品厂",
-      "description": "弹性体墙条不干胶  2.2MM*6米（5个酒精棉+英文说明书）",
+      "description": "装饰条 2.2MM*6米\n（5个酒精棉+英文说明书）",
       "date": 46048
     }
   ],
@@ -1818,7 +1739,7 @@
     {
       "price": 33,
       "supplier": "清河县金来橡塑制品厂",
-      "description": "弹性体墙条不干胶  4MM*6米（5个酒精棉+英文说明书）",
+      "description": "装饰条 4MM*6米\n（5个酒精棉+英文说明书）",
       "date": 46048
     }
   ],
@@ -1858,13 +1779,13 @@
     {
       "price": 15.6,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "透明掺黄色（20%）干燥剂 吸水后变绿色 50g 20包装",
+      "description": "彩色干燥剂\n50g-20包",
       "date": 46090
     },
     {
       "price": 15.6,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "透明掺黄色（20%）干燥剂 吸水后变绿色 50g 20包装",
+      "description": "彩色干燥剂\n50g-20包",
       "date": 46130
     }
   ],
@@ -1872,112 +1793,78 @@
     {
       "price": 22.14,
       "supplier": "东莞市越馨实业有限公司",
-      "description": "填充物填充棉 1KG 抽真空\n尺寸37*25*10",
+      "description": "填充棉1kg",
       "date": 46029
     },
     {
       "price": 22.14,
       "supplier": "东莞市越馨实业有限公司",
-      "description": "填充物填充棉 1KG 抽真空\n尺寸37*25*10",
+      "description": "填充棉1kg",
       "date": 46043
     },
     {
       "price": 22,
       "supplier": "东莞市越馨实业有限公司",
-      "description": "填充物填充棉 1KG 抽真空\n尺寸37*25*10",
+      "description": "填充棉1kg",
       "date": 46154
     }
   ],
   "FD-506-682X": [
     {
-      "price": 10.6,
-      "supplier": "",
-      "description": "过滤棉家纺棉170g 0.68m*2m*15mm\n真空后过2个月需要回弹到15MM\n真空后尺寸32*22*5cm内"
+      "price": 10.8,
+      "supplier": "东莞市越馨实业有限公司",
+      "description": "过滤棉 0.68m*2m*15mm",
+      "date": 46043
     },
     {
-      "price": 10.6,
-      "supplier": "",
-      "description": "家纺棉170g 0.68m*2m*15mm\n真空后过2个月需要回弹到15MM\n真空后尺寸32*22*5cm内"
-    },
-    {
-      "price": 10.6,
-      "supplier": "",
-      "description": "家纺棉170g 0.68m*2m*15mm\n真空后过2个月需要回弹到15MM\n真空后尺寸32*22*5cm内"
-    },
-    {
-      "price": 10.6,
-      "supplier": "",
-      "description": "家纺棉170g 0.68m*2m*15mm\n真空后过2个月需要回弹到15MM\n真空后尺寸32*22*5cm内"
-    },
-    {
-      "price": 11.448,
-      "supplier": "",
-      "description": "过滤棉家纺棉170g 0.68m*2m*15mm\n真空后过2个月需要回弹到15MM\n真空后尺寸32*22*5cm内"
+      "price": 10.8,
+      "supplier": "东莞市越馨实业有限公司",
+      "description": "过滤棉 0.68m*2m*15mm",
+      "date": 46147
     }
   ],
   "FD-506-1352X": [
     {
-      "price": 19.5,
-      "supplier": "",
-      "description": "鱼缸棉家纺棉170g 白色1.35*2M*15mm\n真空后过2个月需要回弹到15MM\n真空后尺寸40*18*6cm内"
+      "price": 18,
+      "supplier": "东莞市越馨实业有限公司",
+      "description": "过滤棉 1.35m*2m*15mm",
+      "date": 46119
     },
     {
       "price": 19.5,
-      "supplier": "",
-      "description": "鱼缸棉家纺棉170g 白色1.35*2M*15mm\n真空后过2个月需要回弹到15MM\n真空后尺寸40*18*6cm内"
-    },
-    {
-      "price": 19.5,
-      "supplier": "",
-      "description": "鱼缸棉家纺棉170g 白色1.35*2M*15mm\n真空后过2个月需要回弹到15MM\n真空后尺寸40*18*6cm内"
-    },
-    {
-      "price": 19.5,
-      "supplier": "",
-      "description": "鱼缸棉家纺棉170g 白色1.35*2M*15mm\n真空后过2个月需要回弹到15MM\n真空后尺寸40*18*6cm内"
-    },
-    {
-      "price": 19.5,
-      "supplier": "",
-      "description": "鱼缸棉家纺棉170g 白色1.35*2M*15mm\n真空后过2个月需要回弹到15MM\n真空后尺寸40*18*6cm内"
-    },
-    {
-      "price": 19.5,
-      "supplier": "",
-      "description": "鱼缸棉家纺棉170g 白色1.35*2M*15mm\n真空后过2个月需要回弹到15MM\n真空后尺寸40*18*6cm内"
+      "supplier": "东莞市越馨实业有限公司",
+      "description": "过滤棉 1.35m*2m*15mm",
+      "date": 46154
     }
   ],
   "FD-506-685X": [
     {
       "price": 21,
       "supplier": "",
-      "description": "过滤棉 0.68m*5m*15mm 家纺棉170g\n真空后过2个月需要回弹到15MM\n包装尺寸30*22*8"
+      "description": "过滤棉 0.68m*5m*15mm"
     }
   ],
   "FD-506-1355X": [
     {
       "price": 38.89,
-      "supplier": "",
-      "description": "过滤棉 1.35m*5m*15mm 家纺棉170g\n真空后过2个月需要回弹到15MM\n包装尺寸44*33*12"
+      "supplier": "东莞市越馨实业有限公司",
+      "description": "过滤棉 1.35m*5m*15mm",
+      "date": ""
     }
   ],
   "FD-506-5373": [
     {
-      "price": 20,
-      "supplier": "",
-      "description": "保温棉 厚度50mm  克重800gsm 宽度 370mm x 长度3米\n包装尺寸40*25*7cm"
-    },
-    {
-      "price": 21.6,
-      "supplier": "",
-      "description": "保温棉 厚度50mm  克重800gsm 宽度 370mm x 长度3米\n包装尺寸40*25*7cm"
+      "price": 19.44,
+      "supplier": "东莞市越馨实业有限公司",
+      "description": "保温棉 800g 厚度50mm   \n 宽370mm x 长3米",
+      "date": ""
     }
   ],
   "FD-504-682": [
     {
-      "price": 0,
+      "price": 11.45,
       "supplier": "",
-      "description": "过滤棉家纺棉170g 0.68m*2m*15mm\n真空后过2个月需要回弹到15MM\n真空后尺寸32*22*5cm内",
+      "description": "过滤棉 0.68m*2m*15mm",
       "date": null
     }
   ],
@@ -1985,25 +1872,25 @@
     {
       "price": 52,
       "supplier": "",
-      "description": "水草 4PCs一包配扎带",
+      "description": "水草4",
       "date": 46097
     },
     {
       "price": 52,
       "supplier": "",
-      "description": "水草 4PCs一包配扎带",
+      "description": "水草4",
       "date": 46154
     },
     {
       "price": 52,
       "supplier": "",
-      "description": "水草 4PCs一包配扎带",
+      "description": "水草4",
       "date": ""
     },
     {
       "price": 52,
       "supplier": "",
-      "description": "水草 4PCs一包配扎带",
+      "description": "水草4",
       "date": ""
     }
   ],
@@ -2019,25 +1906,25 @@
     {
       "price": 9,
       "supplier": "任丘市千鑫仿真植物厂",
-      "description": "12条一包 长2.3米",
+      "description": "藤曼12PCS一包\n  长2.3米",
       "date": 46031
     },
     {
       "price": 9,
       "supplier": "任丘市千鑫仿真植物厂",
-      "description": "12条一包 长2.3米",
+      "description": "藤曼12PCS一包\n  长2.3米",
       "date": 46090
     },
     {
       "price": 9,
       "supplier": "",
-      "description": "12条一包 长2.3米",
+      "description": "藤曼12PCS一包\n  长2.3米",
       "date": 46105
     }
   ],
   "FD-504-GZ516": [
     {
-      "price": 0,
+      "price": 12.48,
       "supplier": "",
       "description": "彩色干燥剂\n50g-16包",
       "date": null
@@ -2047,7 +1934,7 @@
     {
       "price": 18,
       "supplier": "东莞市越馨实业有限公司",
-      "description": "鱼缸棉12-15mm厚度 白色1.35*2M抽真空",
+      "description": "过滤棉 1.35m*2m*15mm",
       "date": 46119
     }
   ],
@@ -2055,7 +1942,7 @@
     {
       "price": 0,
       "supplier": "",
-      "description": "保温棉 160CM 3米长，150G重 1.5cm厚度",
+      "description": "填充棉150G  \n160CM*3米",
       "date": null
     }
   ],
@@ -2063,7 +1950,7 @@
     {
       "price": 0,
       "supplier": "",
-      "description": "保温棉 160CM 5米长，150G重 1.5cm厚度",
+      "description": "填充棉165\n160CM*5米",
       "date": null
     }
   ],
@@ -2071,13 +1958,13 @@
     {
       "price": 16,
       "supplier": "",
-      "description": "黑色柳叶橡胶垫3MM厚度 1*1米",
+      "description": "橡胶垫11",
       "date": 46090
     },
     {
       "price": 22.5,
       "supplier": "沧州启航橡胶制品有限公司",
-      "description": "黑色柳叶橡胶垫3MM厚度 1*1米",
+      "description": "橡胶垫11",
       "date": 46202
     }
   ],
@@ -2085,13 +1972,13 @@
     {
       "price": 25.85,
       "supplier": "",
-      "description": "黑色柳叶橡胶垫3MM厚度 1*1.5米",
+      "description": "橡胶垫115",
       "date": 46090
     },
     {
       "price": 25.85,
       "supplier": "沧州启航橡胶制品有限公司",
-      "description": "黑色柳叶橡胶垫3MM厚度 1*1.5米",
+      "description": "橡胶垫115",
       "date": 46188
     }
   ],
@@ -2099,7 +1986,7 @@
     {
       "price": 10.5,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "20G 透明硅胶干燥剂 35包",
+      "description": "白色干燥剂\n20G-35包",
       "date": 46041
     }
   ],
@@ -2107,13 +1994,13 @@
     {
       "price": 10.5,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "30G 透明硅胶干燥剂 25包",
+      "description": "白色干燥剂\n30G-25包",
       "date": 46041
     },
     {
       "price": 10.08,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "30G 透明硅胶干燥剂 25包",
+      "description": "白色干燥剂\n30G-25包",
       "date": 46045
     }
   ],
@@ -2121,7 +2008,7 @@
     {
       "price": 11.2,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "50G 透明硅胶干燥剂 16包",
+      "description": "白色干燥剂\n50G-16包",
       "date": 46041
     }
   ],
@@ -2129,7 +2016,7 @@
     {
       "price": 14,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "50G 透明硅胶干燥剂 20包",
+      "description": "白色干燥剂\n50G-20包",
       "date": 46041
     }
   ],
@@ -2137,13 +2024,13 @@
     {
       "price": 28,
       "supplier": "惠州市高鸿鑫精密部件有限公司",
-      "description": "屋顶杆天窗开窗器管径2CM 5节 1.86M黑色",
+      "description": "屋顶杆5节-黑",
       "date": 46041
     },
     {
       "price": 28,
       "supplier": "惠州市高鸿鑫精密部件有限公司",
-      "description": "屋顶杆天窗开窗器管径2CM 5节 1.86M黑色",
+      "description": "屋顶杆5节-黑",
       "date": 46210
     }
   ],
@@ -2151,7 +2038,7 @@
     {
       "price": 12.4,
       "supplier": "南京昊冉金属制品制造有限公司",
-      "description": "卷帘门拉杆高空钩管径25MM 5节 1.83M白色",
+      "description": "屋顶杆5节-白",
       "date": 46041
     }
   ],
@@ -2159,13 +2046,13 @@
     {
       "price": 68,
       "supplier": "",
-      "description": "隔音棉 5mm厚度 0.4M*10M",
+      "description": "隔音棉\n5MM 10米*40CM",
       "date": 46078
     },
     {
       "price": 68,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "隔音棉 5mm厚度 0.4M*10M",
+      "description": "隔音棉\n5MM 10米*40CM",
       "date": 46188
     }
   ],
@@ -2173,31 +2060,31 @@
     {
       "price": 34,
       "supplier": "",
-      "description": "隔音棉 5mm厚度 0.4M*5M",
+      "description": "隔音棉\n5MM 5米*40CM",
       "date": 46078
     },
     {
       "price": 34,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "隔音棉 5mm厚度 0.4M*5M",
+      "description": "隔音棉\n5MM 5米*40CM",
       "date": 46188
     },
     {
       "price": 40.7,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "隔音棉 5mm厚度 0.4M*5M",
+      "description": "隔音棉\n5MM 5米*40CM",
       "date": 46195
     },
     {
       "price": 40.7,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "隔音棉 5mm厚度 0.4M*5M",
+      "description": "隔音棉\n5MM 5米*40CM",
       "date": 46205
     }
   ],
   "FD-509-C2KG": [
     {
-      "price": 0,
+      "price": 40,
       "supplier": "",
       "description": "彩色干燥剂2kg",
       "date": null
@@ -2207,19 +2094,19 @@
     {
       "price": 80,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "纯铝箔菱形压花 5米 * 0.4米  *2MM 卷装配大号滚轴",
+      "description": "丁基隔音垫2.0MM \n配滚轴",
       "date": 46126
     },
     {
       "price": 80,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "纯铝箔菱形压花减震胶 5米 * 0.4米  *2MM 卷装配大号滚轴",
+      "description": "丁基隔音垫2.0MM \n配滚轴",
       "date": ""
     }
   ],
   "FD-506-5375": [
     {
-      "price": 0,
+      "price": 29.16,
       "supplier": "",
       "description": "保温棉 800g 厚度50mm   \n 宽370mm x 长5米",
       "date": null
@@ -2229,19 +2116,19 @@
     {
       "price": 33.936,
       "supplier": "佛山市汇彩无纺科技有限公司",
-      "description": "车用四向拉伸露营车内衬地毯无烟煤色 2米*2米起绒毛毡 4平方 300GSM 4MM厚 阻燃材质",
+      "description": "汽车地毯 无背胶\n2*2米   烟灰色",
       "date": 46091
     },
     {
       "price": 31.8,
       "supplier": "东莞市福盛汽车零部件有限公司",
-      "description": "车用四向拉伸露营车内衬地毯无烟煤色 2米*2米起绒毛毡 4平方 300GSM 4MM厚GB8410阻燃材质",
+      "description": "汽车地毯 无背胶\n2*2米   烟灰色",
       "date": 46104
     },
     {
       "price": 33.936,
-      "supplier": "",
-      "description": "车用四向拉伸露营车内衬地毯无烟煤色 2米*2米起绒毛毡 4平方 300GSM 4MM厚 阻燃材质",
+      "supplier": "佛山市汇彩无纺科技有限公司",
+      "description": "汽车地毯 无背胶\n2*2米   烟灰色",
       "date": 46210
     }
   ],
@@ -2249,19 +2136,19 @@
     {
       "price": 50.904,
       "supplier": "佛山市汇彩无纺科技有限公司",
-      "description": "车用四向拉伸露营车内衬地毯无烟煤色 2米*3米起绒毛毡  6平方 300GSM 4MM厚 阻燃材质",
+      "description": "汽车地毯 无背胶\n2*3米   烟灰色",
       "date": 46091
     },
     {
       "price": 47.7,
       "supplier": "东莞市福盛汽车零部件有限公司",
-      "description": "车用四向拉伸露营车内衬地毯无烟煤色 2米*3米起绒毛毡  6平方 300GSM 4MM厚GB8410阻燃材质",
+      "description": "汽车地毯 无背胶\n2*3米   烟灰色",
       "date": 46104
     },
     {
       "price": 50.904,
-      "supplier": "",
-      "description": "车用四向拉伸露营车内衬地毯无烟煤色 2米*3米起绒毛毡  6平方 300GSM 4MM厚 阻燃材质",
+      "supplier": "佛山市汇彩无纺科技有限公司",
+      "description": "汽车地毯 无背胶\n2*3米   烟灰色",
       "date": 46210
     }
   ],
@@ -2269,19 +2156,19 @@
     {
       "price": 36.36,
       "supplier": "佛山市汇彩无纺科技有限公司",
-      "description": "车用四向拉伸露营车内衬地毯无烟煤色 2米*1.5米起绒毛毡  3平方 300GSM 4MM厚 带背胶 阻燃材质",
+      "description": "汽车地毯 带背胶\n1.5*2米  烟灰色",
       "date": 46091
     },
     {
       "price": 37.35,
       "supplier": "东莞市福盛汽车零部件有限公司",
-      "description": "车用四向拉伸露营车内衬地毯无烟煤色 2米*1.5米起绒毛毡  3平方 300GSM 4MM厚 带背胶GB8410阻燃材质",
+      "description": "汽车地毯 带背胶\n1.5*2米  烟灰色",
       "date": 46104
     },
     {
       "price": 37.35,
       "supplier": "东莞市福盛汽车零部件有限公司",
-      "description": "车用四向拉伸露营车内衬无纺布地毯无烟煤色 2米*1.5米起绒毛毡  3平方 300GSM 4MM厚 带背胶GB8410阻燃材质",
+      "description": "汽车地毯 带背胶\n1.5*2米  烟灰色",
       "date": 46122
     }
   ],
@@ -2289,7 +2176,7 @@
     {
       "price": 56.02,
       "supplier": "",
-      "description": "车用四向拉伸露营车内衬无纺布地毯无烟煤色 3米*1.5米起绒毛毡  4.5平方 300GSM 4MM厚 带背胶GB8410阻燃材质",
+      "description": "汽车地毯 带背胶\n1.5*3   烟灰色",
       "date": ""
     }
   ],
@@ -2297,36 +2184,27 @@
     {
       "price": 46,
       "supplier": "",
-      "description": "保温棉 700G重 7M x 370mm x 50mm\n包装尺寸40*30*22CM"
-    },
-    {
-      "price": 46,
-      "supplier": "",
-      "description": "保温棉 700G重 7M x 370mm x 50mm\n包装尺寸40*30*22CM"
-    },
-    {
-      "price": 49.68,
-      "supplier": "",
-      "description": "保温棉 700G重 7M x 370mm x 50mm\n包装尺寸40*30*22CM"
+      "description": "保温棉700g 7米\n37CM-50mm厚",
+      "date": 46139
     }
   ],
   "NY-8100X-12K-1": [
     {
       "price": 9.6,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "100g 透明硅胶干燥剂  8包",
+      "description": "干燥剂8包100G",
       "date": 46083
     },
     {
       "price": 9.6,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "100g 透明硅胶干燥剂  8包",
+      "description": "干燥剂8包100G",
       "date": 46098
     },
     {
       "price": 9.6,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "100g 透明硅胶干燥剂  8包",
+      "description": "干燥剂8包100G",
       "date": 46104
     }
   ],
@@ -2334,13 +2212,13 @@
     {
       "price": 14.4,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "100g 硅胶干燥剂掺10%黄色  8包",
+      "description": "彩色干燥剂8包100G",
       "date": 46090
     },
     {
       "price": 14.4,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "100g 硅胶干燥剂掺10%黄色  8包",
+      "description": "彩色干燥剂8包100G",
       "date": 46130
     }
   ],
@@ -2348,37 +2226,37 @@
     {
       "price": 19.9,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 8寸银色 5米  烟管",
+      "description": "烟管 8寸银色 5米",
       "date": 46034
     },
     {
       "price": 19.9,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 8寸银色 5米  烟管",
+      "description": "烟管 8寸银色 5米",
       "date": 46122
     },
     {
       "price": 19.9,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 8寸银色 5米  烟管",
+      "description": "烟管 8寸银色 5米",
       "date": 46154
     },
     {
       "price": 19.9,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 8寸银色 5米  烟管",
+      "description": "烟管 8寸银色 5米",
       "date": 46169
     },
     {
       "price": 19.9,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 8寸银色 5米  烟管",
+      "description": "烟管 8寸银色 5米",
       "date": 46184
     },
     {
       "price": 19.9,
       "supplier": "",
-      "description": "双层铝箔管不包边烟管配2个卡箍 8寸银色 5米  烟管",
+      "description": "烟管 8寸银色 5米",
       "date": ""
     }
   ],
@@ -2386,133 +2264,115 @@
     {
       "price": 23.8,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 6寸银色 10米  烟管",
+      "description": "烟管 6寸银色 10米",
       "date": 46034
     },
     {
       "price": 23.8,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 6寸银色 10米  烟管",
+      "description": "烟管 6寸银色 10米",
       "date": 46104
     },
     {
       "price": 23.8,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 6寸银色 10米  烟管",
+      "description": "烟管 6寸银色 10米",
       "date": 46169
-    },
-    {
-      "price": 25.704,
-      "supplier": "凌风",
-      "description": "双层铝箔管不包边烟管配2个卡箍 6寸银色 10米  烟管",
-      "date": 46217
     }
   ],
   "NY-6CY3-01K": [
     {
       "price": 10.6,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 6寸银色 3米  烟管",
+      "description": "烟管 6寸银色 3米",
       "date": 46034
     },
     {
       "price": 10.6,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 6寸银色 3米  烟管",
+      "description": "烟管 6寸银色 3米",
       "date": 46122
     },
     {
       "price": 10.6,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 6寸银色 3米  烟管",
+      "description": "烟管 6寸银色 3米",
       "date": 46154
     },
     {
       "price": 10.6,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 6寸银色 3米  烟管",
+      "description": "烟管 6寸银色 3米",
       "date": 46169
-    },
-    {
-      "price": 11.448,
-      "supplier": "凌风",
-      "description": "双层铝箔管不包边烟管配2个卡箍 6寸银色 3米  烟管",
-      "date": 46217
     }
   ],
   "NY-6CY5-01K": [
     {
       "price": 14.6,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 6寸银色 5米  烟管",
+      "description": "烟管 6寸银色 5米",
       "date": 46034
     },
     {
       "price": 14.6,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 6寸银色 5米  烟管",
+      "description": "烟管 6寸银色 5米",
       "date": 46122
     },
     {
       "price": 14.6,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 6寸银色 5米  烟管",
+      "description": "烟管 6寸银色 5米",
       "date": 46147
     },
     {
       "price": 14.6,
       "supplier": "中山市凌风管业有限公司",
-      "description": "双层铝箔管不包边烟管配2个卡箍 6寸银色 5米  烟管",
+      "description": "烟管 6寸银色 5米",
       "date": 46154
-    },
-    {
-      "price": 15.768,
-      "supplier": "凌风",
-      "description": "双层铝箔管不包边烟管配2个卡箍 6寸银色 5米  烟管",
-      "date": 46217
     }
   ],
   "NY-HM161280-01K": [
     {
       "price": 7.1,
       "supplier": "河北鼎诚麻纺有限公司",
-      "description": "工艺麻布 黄麻163CM宽 1.03米长（260的克重）",
+      "description": "黄麻160CM宽 1米长 280GSM（260的克重）",
       "date": 46035
     },
     {
       "price": 7.45,
       "supplier": "河北鼎诚麻纺有限公司",
-      "description": "工艺麻布 黄麻163CM宽 1.03米长（260的克重）",
+      "description": "黄麻160CM宽 1米长 280GSM（260的克重）",
       "date": 46104
     },
     {
       "price": 7.45,
       "supplier": "河北鼎诚麻纺有限公司",
-      "description": "工艺麻布 黄麻163CM宽 1.03米长（260的克重）",
+      "description": "黄麻160CM宽 1米长 280GSM（260的克重）",
       "date": 46127
     },
     {
       "price": 7.45,
       "supplier": "河北鼎诚麻纺有限公司",
-      "description": "工艺麻布 黄麻163CM宽 1.03米长（260的克重）",
+      "description": "黄麻160CM宽 1米长 280GSM（260的克重）",
       "date": 46132
     },
     {
       "price": 7.65,
       "supplier": "",
-      "description": "工艺麻布 黄麻163CM宽 1.03米长（260的克重）",
+      "description": "黄麻160CM宽 1米长 280GSM（260的克重）",
       "date": 46169
     },
     {
       "price": 7.65,
       "supplier": "",
-      "description": "工艺麻布 黄麻163CM宽 1.03米长（260的克重）",
+      "description": "黄麻160CM宽 1米长 280GSM（260的克重）",
       "date": 46170
     },
     {
       "price": 7.65,
       "supplier": "河北鼎诚麻纺有限公司",
-      "description": "工艺麻布 黄麻163CM宽 1.03米长（260的克重）",
+      "description": "黄麻160CM宽 1米长 280GSM（260的克重）",
       "date": 46189
     }
   ],
@@ -2520,119 +2380,107 @@
     {
       "price": 14.2,
       "supplier": "河北鼎诚麻纺有限公司",
-      "description": "工艺麻布 黄麻163CM宽 2.03米长（260的克重）",
+      "description": "黄麻160CM宽 2米长 280GSM（260的克重）",
       "date": 46035
     },
     {
       "price": 15.5,
       "supplier": "河北鼎诚麻纺有限公司",
-      "description": "工艺麻布 黄麻163CM宽 2.03米长（260的克重）",
+      "description": "黄麻160CM宽 2米长 280GSM（260的克重）",
       "date": 46107
     },
     {
       "price": 15.5,
       "supplier": "河北鼎诚麻纺有限公司",
-      "description": "工艺麻布 黄麻163CM宽 2.03米长（260的克重）",
+      "description": "黄麻160CM宽 2米长 280GSM（260的克重）",
       "date": 46127
     },
     {
       "price": 15.5,
       "supplier": "河北鼎诚麻纺有限公司",
-      "description": "工艺麻布 黄麻163CM宽 2.03米长（260的克重）",
+      "description": "黄麻160CM宽 2米长 280GSM（260的克重）",
       "date": 46132
     },
     {
       "price": 15.9,
       "supplier": "",
-      "description": "工艺麻布 黄麻163CM宽 2.03米长（260的克重）",
+      "description": "黄麻160CM宽 2米长 280GSM（260的克重）",
       "date": 46169
     },
     {
       "price": 15.9,
       "supplier": "",
-      "description": "工艺麻布 黄麻163CM宽 2.03米长（260的克重）",
+      "description": "黄麻160CM宽 2米长 280GSM（260的克重）",
       "date": 46170
     },
     {
       "price": 15.9,
       "supplier": "河北鼎诚麻纺有限公司",
-      "description": "工艺麻布 黄麻163CM宽 2.03米长（260的克重）",
+      "description": "黄麻160CM宽 2米长 280GSM（260的克重）",
       "date": 46184
     },
     {
       "price": 15.9,
       "supplier": "河北鼎诚麻纺有限公司",
-      "description": "工艺麻布 黄麻163CM宽 2.03米长（260的克重）",
+      "description": "黄麻160CM宽 2米长 280GSM（260的克重）",
       "date": 46202
-    },
-    {
-      "price": 17.172,
-      "supplier": "河北鼎诚麻纺有限公司",
-      "description": "工艺麻布 黄麻163CM宽 2.03米长（260的克重）",
-      "date": 46217
     }
   ],
   "NY-HM165280-1K": [
     {
       "price": 35.5,
       "supplier": "河北鼎诚麻纺有限公司",
-      "description": "工艺麻布 黄麻163CM宽 5.03米长（260的克重）",
+      "description": "黄麻160CM宽 5米长 280GSM（260的克重）",
       "date": 46035
     },
     {
       "price": 36.5,
       "supplier": "河北鼎诚麻纺有限公司",
-      "description": "工艺麻布 黄麻163CM宽 5.03米长（260的克重）",
+      "description": "黄麻160CM宽 5米长 280GSM（260的克重）",
       "date": 46104
     },
     {
       "price": 36.5,
       "supplier": "河北鼎诚麻纺有限公司",
-      "description": "工艺麻布 黄麻163CM宽 5.03米长（260的克重）",
+      "description": "黄麻160CM宽 5米长 280GSM（260的克重）",
       "date": 46127
     },
     {
       "price": 36.5,
       "supplier": "河北鼎诚麻纺有限公司",
-      "description": "工艺麻布 黄麻163CM宽 5.03米长（260的克重）",
+      "description": "黄麻160CM宽 5米长 280GSM（260的克重）",
       "date": 46132
     },
     {
       "price": 37.5,
       "supplier": "",
-      "description": "工艺麻布 黄麻163CM宽 5.03米长（260的克重）",
+      "description": "黄麻160CM宽 5米长 280GSM（260的克重）",
       "date": 46169
     },
     {
       "price": 37.5,
       "supplier": "",
-      "description": "工艺麻布 黄麻163CM宽 5.03米长（260的克重）",
+      "description": "黄麻160CM宽 5米长 280GSM（260的克重）",
       "date": 46170
     },
     {
       "price": 37.5,
       "supplier": "河北鼎诚麻纺有限公司",
-      "description": "工艺麻布 黄麻163CM宽 5.03米长（260的克重）",
+      "description": "黄麻160CM宽 5米长 280GSM（260的克重）",
       "date": 46184
     },
     {
       "price": 40.5,
       "supplier": "河北鼎诚麻纺有限公司",
-      "description": "工艺麻布 黄麻163CM宽 5.03米长（260的克重）",
+      "description": "黄麻160CM宽 5米长 280GSM（260的克重）",
       "date": 46205
-    },
-    {
-      "price": 40.5,
-      "supplier": "河北鼎诚麻纺有限公司",
-      "description": "工艺麻布 黄麻163CM宽 5.03米长（260的克重）",
-      "date": 46217
     }
   ],
   "NY-4158P-01K": [
     {
       "price": 10.4,
       "supplier": "",
-      "description": "100G透明干燥剂 100G X 4包,50G X 8包",
+      "description": "白色干燥剂\n100G-4包  50G-8包",
       "date": ""
     }
   ],
@@ -2640,7 +2488,7 @@
     {
       "price": 9,
       "supplier": "",
-      "description": "100G透明干燥剂 100G X 4包,30G X 10包",
+      "description": "白色干燥剂\n100G-4包  30G-10包",
       "date": ""
     }
   ],
@@ -2648,19 +2496,19 @@
     {
       "price": 27,
       "supplier": "",
-      "description": "60目的防虫网20g重 15*3M（扎带15 ，地钉+钉子*10）为一套",
+      "description": "防虫网 3*15M    \n扎带15根 地钉10套",
       "date": 46080
     },
     {
       "price": 27,
       "supplier": "",
-      "description": "60目的防虫网20g重 15*3M（扎带15 ，地钉+钉子*10）为一套",
+      "description": "防虫网 3*15M    \n扎带15根 地钉10套",
       "date": 46132
     },
     {
       "price": 27,
       "supplier": "",
-      "description": "60目的防虫网20g重 15*3M（扎带15 ，地钉+钉子*10）为一套",
+      "description": "防虫网 3*15M    \n扎带15根 地钉10套",
       "date": 46147
     }
   ],
@@ -2668,7 +2516,7 @@
     {
       "price": 11.5,
       "supplier": "东莞市越馨实业有限公司",
-      "description": "家纺棉 150CM*1M   6oz (205gsm) 厚度18 to 25mm",
+      "description": "205G重 1米 150CM宽\n18-25MM厚",
       "date": 46184
     }
   ],
@@ -2676,14 +2524,15 @@
     {
       "price": 23,
       "supplier": "",
-      "description": "家纺棉 150CM*2M 6oz (205gsm) 厚度18 to 25mm"
+      "description": "205G重 2米 150CM宽 \n18-25MM厚",
+      "date": 46111
     }
   ],
   "NY-KLM125-03UK": [
     {
       "price": 26.5,
       "supplier": "",
-      "description": "1.25KG 颗粒棉填充棉",
+      "description": "1.25KG颗粒棉",
       "date": ""
     }
   ],
@@ -2691,31 +2540,31 @@
     {
       "price": 15,
       "supplier": "",
-      "description": "黑色平面橡胶垫2MM厚度 1M*1.5M 可折叠款",
+      "description": "平面橡胶垫\n1米 X 1.5米",
       "date": ""
     },
     {
       "price": 15,
       "supplier": "",
-      "description": "黑色平面橡胶垫2MM厚度 1M*1.5M 可折叠款",
+      "description": "平面橡胶垫\n1米 X 1.5米",
       "date": ""
     },
     {
       "price": 15,
       "supplier": "沧州启航橡胶制品有限公司",
-      "description": "黑色平面橡胶垫2MM厚度 1M*1.5M 可折叠款",
+      "description": "平面橡胶垫\n1米 X 1.5米",
       "date": 46184
     },
     {
       "price": 15,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "黑色平面橡胶垫2MM厚度 1M*1.5M 可折叠款",
+      "description": "平面橡胶垫\n1米 X 1.5米",
       "date": 46190
     },
     {
       "price": 15,
       "supplier": "沧州启航橡胶制品有限公司",
-      "description": "黑色平面橡胶垫2MM厚度 1M*1.5M 可折叠款",
+      "description": "平面橡胶垫\n1米 X 1.5米",
       "date": 46202
     }
   ],
@@ -2723,13 +2572,13 @@
     {
       "price": 11.93,
       "supplier": "东莞市福盛汽车零部件有限公司",
-      "description": "300克重起绒毛毡无烟煤色 4MM厚度 不带背胶 1.5宽 1米长 阻燃GB8410内衬无纺布",
+      "description": "汽车地毯 不带背胶 \n 1.5宽 1米长  烟灰色",
       "date": 46122
     },
     {
       "price": 11.93,
       "supplier": "",
-      "description": "300克重起绒毛毡无烟煤色 4MM厚度 不带背胶 1.5宽 1米长 阻燃GB8410",
+      "description": "汽车地毯 不带背胶 \n 1.5宽 1米长  烟灰色",
       "date": 46147
     }
   ],
@@ -2737,35 +2586,23 @@
     {
       "price": 23.85,
       "supplier": "东莞市福盛汽车零部件有限公司",
-      "description": "300克重起绒毛毡无烟煤色 4MM厚度 不带背胶 1.5宽 2米长 阻燃GB8410内衬无纺布",
+      "description": "汽车地毯 不带背胶 \n1.5宽 2米长 烟灰色",
       "date": 46122
-    },
-    {
-      "price": 23.85,
-      "supplier": "东莞市福盛汽车零部件有限公司",
-      "description": "300克重起绒毛毡 4MM厚度 不带背胶无烟煤色 1.5宽 2米长 阻燃GB8410",
-      "date": 46216
     }
   ],
   "NY-AVC315-03K": [
     {
       "price": 35.78,
       "supplier": "东莞市福盛汽车零部件有限公司",
-      "description": "300克重起绒毛毡无烟煤色 4MM厚度 不带背胶 1.5宽 3米长 阻燃GB8410内衬无纺布",
+      "description": "汽车地毯 不带背胶 \n1.5宽 3米长  烟灰色",
       "date": 46122
-    },
-    {
-      "price": 35.78,
-      "supplier": "东莞市福盛汽车零部件有限公司",
-      "description": "300克重起绒毛毡 4MM厚度 不带背胶无烟煤色 1.5宽 3米长 阻燃GB8410",
-      "date": 46216
     }
   ],
   "NY-HMH091-03K": [
     {
       "price": 7.9,
       "supplier": "河北鼎诚麻纺有限公司",
-      "description": "锁宽不锁长黑色黄麻不掉色 50*50密度 0.9*1米折叠款",
+      "description": "0.9的宽度\n1米50*50密度 1米长",
       "date": 46126
     }
   ],
@@ -2773,7 +2610,7 @@
     {
       "price": 15.8,
       "supplier": "河北鼎诚麻纺有限公司",
-      "description": "锁宽不锁长黑色黄麻不掉色 50*50密度 0.9*2米折叠款",
+      "description": "0.9的宽度\n1米50*50密度 2米长",
       "date": 46126
     }
   ],
@@ -2781,7 +2618,7 @@
     {
       "price": 44.5,
       "supplier": "河北鼎诚麻纺有限公司",
-      "description": "锁宽不锁长黑色黄麻不掉色 50*50密度 0.9*5米折叠款",
+      "description": "0.9的宽度1米50*50密度 5米长",
       "date": 46126
     }
   ],
@@ -2789,7 +2626,7 @@
     {
       "price": 37.35,
       "supplier": "",
-      "description": "300克重起绒毛毡 4MM厚度带背胶黑色 1.5宽 2米长 阻燃GB8410内衬无纺布",
+      "description": "汽车地毯 带背胶\n 1.5宽 2米长  黑色",
       "date": ""
     }
   ],
@@ -2797,13 +2634,13 @@
     {
       "price": 56.02,
       "supplier": "",
-      "description": "300克重起绒毛毡 4MM厚度带背胶黑色 1.5宽 3米长 阻燃GB8410内衬无纺布",
+      "description": "汽车地毯 带背胶\n 1.5宽 3米长   黑色",
       "date": ""
     },
     {
       "price": 56.02,
       "supplier": "",
-      "description": "300克重起绒毛毡 4MM厚度带背胶无烟煤色 1.5宽 3米长 阻燃GB8410",
+      "description": "汽车地毯 带背胶\n 1.5宽 3米长   黑色",
       "date": 46162
     }
   ],
@@ -2811,13 +2648,13 @@
     {
       "price": 23.85,
       "supplier": "",
-      "description": "300克重起绒毛毡 4MM厚度 不带背胶黑色 1.5宽 2米长 阻燃GB8410内衬无纺布",
+      "description": "汽车地毯 不带背胶\n  1.5宽 2米长  黑色",
       "date": ""
     },
     {
       "price": 23.85,
       "supplier": "",
-      "description": "300克重起绒毛毡 4MM厚度 不带背胶无烟煤色 1.5宽 2米长 阻燃GB8410",
+      "description": "汽车地毯 不带背胶\n  1.5宽 2米长  黑色",
       "date": 46162
     }
   ],
@@ -2825,7 +2662,7 @@
     {
       "price": 35.78,
       "supplier": "",
-      "description": "300克重起绒毛毡 4MM厚度 不带背胶黑色 1.5宽 3米长 阻燃GB8410内衬无纺布",
+      "description": "汽车地毯 不带背胶\n1.5宽 3米长  黑色",
       "date": ""
     }
   ],
@@ -2833,7 +2670,7 @@
     {
       "price": 18.98,
       "supplier": "",
-      "description": "16mm2 200℃ 600V SILICONE RUBBER 有UL　CE认证　１米红色",
+      "description": "硅胶线１米红色",
       "date": ""
     }
   ],
@@ -2841,7 +2678,7 @@
     {
       "price": 37.96,
       "supplier": "",
-      "description": "16mm2 200℃ 600V SILICONE RUBBER 有UL　CE认证　2米红色",
+      "description": "硅胶线2米红色",
       "date": ""
     }
   ],
@@ -2849,7 +2686,7 @@
     {
       "price": 56.94,
       "supplier": "",
-      "description": "16mm2 200℃ 600V SILICONE RUBBER 有UL　CE认证　3米红色",
+      "description": "硅胶线3米红色",
       "date": ""
     }
   ],
@@ -2857,7 +2694,7 @@
     {
       "price": 18.98,
       "supplier": "",
-      "description": "16mm2 200℃ 600V SILICONE RUBBER 有UL　CE认证　１米黑色",
+      "description": "硅胶线１米黑色",
       "date": ""
     }
   ],
@@ -2865,7 +2702,7 @@
     {
       "price": 37.96,
       "supplier": "",
-      "description": "16mm2 200℃ 600V SILICONE RUBBER 有UL　CE认证　2米黑色",
+      "description": "硅胶线2米黑色",
       "date": ""
     }
   ],
@@ -2873,7 +2710,7 @@
     {
       "price": 56.94,
       "supplier": "",
-      "description": "16mm2 200℃ 600V SILICONE RUBBER 有UL　CE认证　3米黑色",
+      "description": "硅胶线3米黑色",
       "date": ""
     }
   ],
@@ -2881,27 +2718,27 @@
     {
       "price": 21,
       "supplier": "",
-      "description": "150G过滤棉 69cm x 5m 12-15mm"
+      "description": "过滤棉150g*5米\n69cm x ５m 12-15mm"
     }
   ],
   "NY-150692-12A505K": [
     {
       "price": 9,
       "supplier": "",
-      "description": "150G过滤棉 69cm x 2m 12-15mm"
+      "description": "过滤棉150g*2米\n69cm x 2m 12-15mm"
     }
   ],
   "NY-8100X-12FD": [
     {
       "price": 9.6,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "白色透明干燥剂 8包100G",
+      "description": "白色透明100G-8包",
       "date": 46105
     },
     {
       "price": 9.6,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "白色透明干燥剂 8包100G",
+      "description": "白色透明100G-8包",
       "date": 46130
     }
   ],
@@ -2909,7 +2746,7 @@
     {
       "price": 14.4,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "透明掺黄色硅胶干燥剂 8包100G",
+      "description": "彩色干燥剂100G-8包",
       "date": 46105
     }
   ],
@@ -2917,7 +2754,7 @@
     {
       "price": 16.5,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "30G 透明硅胶干燥剂掺10%黄色 30包",
+      "description": "彩色干燥剂30G- 30包",
       "date": 46105
     }
   ],
@@ -2925,13 +2762,13 @@
     {
       "price": 11.2,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "20G 透明硅胶干燥剂掺10%黄色 35包",
+      "description": "彩色干燥剂20G -35包",
       "date": 46105
     },
     {
       "price": 11.2,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "20G 透明硅胶干燥剂掺10%黄色 35包",
+      "description": "彩色干燥剂20G -35包",
       "date": 46130
     }
   ],
@@ -2939,7 +2776,7 @@
     {
       "price": 10.4,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "100G透明干燥剂 100G X 4包,50G X 8包",
+      "description": "白色透明 \n100G-4包  50G- 8包",
       "date": 46105
     }
   ],
@@ -2947,7 +2784,7 @@
     {
       "price": 9,
       "supplier": "深圳市春旺新材料股份有限公司",
-      "description": "100G透明干燥剂 100G X 4包,30G X 10包",
+      "description": "白色透明\n100G- 4包  30G 10包",
       "date": 46105
     }
   ],
@@ -2955,7 +2792,7 @@
     {
       "price": 33,
       "supplier": "",
-      "description": "家纺棉 160CM 5米长 10MM厚度，100G重",
+      "description": "填充棉100G重\n160CM 5米长",
       "date": ""
     }
   ],
@@ -2963,7 +2800,7 @@
     {
       "price": 65,
       "supplier": "",
-      "description": "家纺棉 160CM 10米长 10MM厚度，100G重",
+      "description": "填充棉100G重 \n160CM 10米长",
       "date": ""
     }
   ],
@@ -2971,17 +2808,19 @@
     {
       "price": 26.5,
       "supplier": "",
-      "description": "1.25KG 颗粒棉填充棉"
+      "description": "1.25KG颗粒棉",
+      "date": ""
     },
     {
-      "price": 28.62,
+      "price": 26.5,
       "supplier": "",
-      "description": "1.25KG 颗粒棉填充棉"
+      "description": "1.25KG颗粒棉",
+      "date": 46190
     }
   ],
   "NY-FC315-03D": [
     {
-      "price": 0,
+      "price": 27,
       "supplier": "",
       "description": "防虫网3*15M \n扎带15根 地钉10套",
       "date": null
@@ -2991,13 +2830,13 @@
     {
       "price": 23,
       "supplier": "东莞市越馨实业有限公司",
-      "description": "家纺棉 150CM*2M 6oz (205gsm) 厚度18 to 25mm",
+      "description": "205G重 2米\n150CM宽 18-25MM厚",
       "date": 46184
     },
     {
       "price": 23,
       "supplier": "",
-      "description": "家纺棉 150CM*2M 6oz (205gsm) 厚度18 to 25mm",
+      "description": "205G重 2米\n150CM宽 18-25MM厚",
       "date": ""
     }
   ],
@@ -3005,7 +2844,7 @@
     {
       "price": 11.5,
       "supplier": "",
-      "description": "家纺棉 150CM*1M   6oz (205gsm) 厚度18 to 25mm",
+      "description": "205G重 1米\n150CM宽 18-25MM厚",
       "date": ""
     }
   ],
@@ -3013,13 +2852,13 @@
     {
       "price": 15,
       "supplier": "",
-      "description": "黑色平面橡胶垫2MM厚度 1M*1.5M 可折叠款",
+      "description": "平面橡胶垫 2MM厚\n 1米 X 1.5米",
       "date": ""
     }
   ],
   "NY-HM162280-03D": [
     {
-      "price": 0,
+      "price": 17.17,
       "supplier": "",
       "description": "黄麻160CM宽 2米长 260GSM（260的克重）",
       "date": null
@@ -3029,7 +2868,7 @@
     {
       "price": 36.5,
       "supplier": "",
-      "description": "工艺麻布 黄麻163CM宽 5.03米长（260的克重）",
+      "description": "黄麻160CM宽 5米长 260GSM（260的克重）",
       "date": ""
     }
   ],
@@ -3053,7 +2892,7 @@
     {
       "price": 37.35,
       "supplier": "",
-      "description": "车用四向拉伸露营车内衬无纺布地毯无烟煤色 2米*1.5米起绒毛毡  3平方 300GSM 4MM厚 带背胶GB8410阻燃材质",
+      "description": "背胶1.5米*2米\n烟灰色",
       "date": ""
     }
   ],
@@ -3061,7 +2900,7 @@
     {
       "price": 56.02,
       "supplier": "",
-      "description": "车用四向拉伸露营车内衬无纺布地毯无烟煤色 3米*1.5米起绒毛毡  4.5平方 300GSM 4MM厚 带背胶GB8410阻燃材质",
+      "description": "背胶1.5米*3米\n烟灰色",
       "date": ""
     }
   ],
@@ -3163,12 +3002,6 @@
       "supplier": "东莞市福盛汽车零部件有限公司",
       "description": "车用四向拉伸露营车内衬无纺布地毯无烟煤色 3米*1.5米起绒毛毡  4.5平方 300GSM 4MM厚 带背胶GB8410阻燃材质",
       "date": 46122
-    },
-    {
-      "price": 56.02,
-      "supplier": "东莞市福盛汽车零部件有限公司",
-      "description": "车用四向拉伸露营车内衬无纺布地毯无烟煤色 3米*1.5米起绒毛毡  4.5平方 300GSM 4MM厚 带背胶GB8410阻燃材质",
-      "date": 46216
     }
   ],
   "FUK-511-RM1M13": [
@@ -3255,7 +3088,8 @@
     {
       "price": 11.5,
       "supplier": "",
-      "description": "家纺棉 150CM*1M   6oz (205gsm) 厚度18 to 25mm"
+      "description": "家纺棉 150CM*1M   6oz (205gsm) 厚度18 to 25mm",
+      "date": 46111
     }
   ],
   "NY-HM165280-01FD": [
@@ -3334,7 +3168,7 @@
     {
       "price": 52,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "7MM 10米*24CM 隔音棉",
+      "description": "隔音棉\n7MM 10米*24CM",
       "date": 46183
     }
   ],
@@ -3342,7 +3176,7 @@
     {
       "price": 41.5,
       "supplier": "伟能(广东)新材料有限公司",
-      "description": "7MM 5米*40CM  隔音棉",
+      "description": "隔音棉\n7MM 5米*40CM",
       "date": 46183
     }
   ],
@@ -3478,6 +3312,830 @@
       "price": 0,
       "supplier": "",
       "description": "保温棉 3M*390MM*35MM 580G重",
+      "date": null
+    }
+  ],
+  "SWK609-46810ZJ": [
+    {
+      "price": 20.679,
+      "supplier": "",
+      "description": "展示架各2PCs\n4寸，6寸，8寸，10寸",
+      "date": null
+    }
+  ],
+  "SWK609-387G": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "水泵管+3卡喉38MM 7米",
+      "date": null
+    }
+  ],
+  "SWK609-2510G": [
+    {
+      "price": 22.1,
+      "supplier": "",
+      "description": "水泵管+3卡喉25MM 10米",
+      "date": null
+    }
+  ],
+  "SWK609-327G": [
+    {
+      "price": 18.2,
+      "supplier": "",
+      "description": "水泵管+3卡喉32MM 7米",
+      "date": null
+    }
+  ],
+  "FUK-705-P206": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "黑色平面橡胶垫\n2MM*1M* 0.6M",
+      "date": null
+    }
+  ],
+  "FUK-705-P22": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "黑色平面橡胶垫平面2MM*1M * 2M",
+      "date": null
+    }
+  ],
+  "FUK-510-PP19": [
+    {
+      "price": 25.4,
+      "supplier": "",
+      "description": "PP聚丙烯1.9kg",
+      "date": null
+    }
+  ],
+  "FUK-510-GJ58": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "弹簧工具",
+      "date": null
+    }
+  ],
+  "FD-507-63H": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "软管6寸3m黑",
+      "date": null
+    }
+  ],
+  "FD-507-65H": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "软管6寸5m黑",
+      "date": null
+    }
+  ],
+  "FD-507-63W": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "软管6寸3m白",
+      "date": null
+    }
+  ],
+  "FD-507-65W": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "软管6寸5m白",
+      "date": null
+    }
+  ],
+  "FD-705-P206": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "黑色平面橡胶垫\n2MM*1M* 0.6M",
+      "date": null
+    }
+  ],
+  "FD-705-P22": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "黑色平面橡胶垫平面2MM*1M * 2M",
+      "date": null
+    }
+  ],
+  "NY-CCJ3030- 01K": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "彩色干燥剤\n30G- 30包",
+      "date": null
+    }
+  ],
+  "NY-CCJ2035- O1K": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "彩色干燥剤\n20G -35包",
+      "date": null
+    }
+  ],
+  "NY-HM1610280-07K": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "黄麻160CM宽 10米长 280GSM（260的克重）",
+      "date": null
+    }
+  ],
+  "NY-69452-07K": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "过滤棉400GSM\n69cm x 2m 35-45mm",
+      "date": null
+    }
+  ],
+  "NY-6910-07K": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "过滤棉150GSM\n69cm x 10m 12-15mm",
+      "date": null
+    }
+  ],
+  "NY-5CH10-07K": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "5寸黑色烟管 10米",
+      "date": null
+    }
+  ],
+  "NY-5CH6-07K": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "5寸黑色烟管 6米",
+      "date": null
+    }
+  ],
+  "NY-6CH6M-07K": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "6寸黑色烟管 6米",
+      "date": null
+    }
+  ],
+  "NY-12CH5M-07K": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "12寸黑色烟管 5米",
+      "date": null
+    }
+  ],
+  "NY-8CH10-07K": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "8寸黑色烟管 10米",
+      "date": null
+    }
+  ],
+  "NY-703M-07K": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "140g \n雪毯70cm x 3m 10mm",
+      "date": null
+    }
+  ],
+  "NY-705M-07K": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "140g\n雪毯70cm x 5m 10mm",
+      "date": null
+    }
+  ],
+  "NY-H1MA-08K": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "皮革黑色1码\n137cm*91cm",
+      "date": null
+    }
+  ],
+  "NY-H1MAJ-08K": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "皮革黑色1码 带强力胶\n137cm*91cm",
+      "date": null
+    }
+  ],
+  "NY-12FT818-08K": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "密封条12FT 8CM 18MM",
+      "date": null
+    }
+  ],
+  "NY-PH2510-08K": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "水泵管+2卡裤\n 25MM *10米",
+      "date": null
+    }
+  ],
+  "NY-PH205-08K": [
+    {
+      "price": 4.42,
+      "supplier": "",
+      "description": "水泵管+2卡裤 \n25MM *2米",
+      "date": null
+    }
+  ],
+  "NY-HM25C25-08K": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "黄麻 25CM宽 长25米",
+      "date": null
+    }
+  ],
+  "NY-150695-07FD": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "过滤棉150g*5米\n69cm x ５m 12-15mm",
+      "date": null
+    }
+  ],
+  "NY-2X6915-07DE": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "过滤棉150g*2米\n69cm x 2m 12-15mm",
+      "date": null
+    }
+  ],
+  "NY-HM16K10M-06FD": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "黄麻160CM宽 10米长 260GSM（260的克重）",
+      "date": null
+    }
+  ],
+  "NY-703M-07FD": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "140g \n雪毯70cm x 3m 10mm",
+      "date": null
+    }
+  ],
+  "NY-705M-07FD": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "140g\n雪毯70cm x 5m 10mm",
+      "date": null
+    }
+  ],
+  "NY-H1MA-08D": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "皮革黑色1码 \n137cm*91cm",
+      "date": null
+    }
+  ],
+  "NY-H1MAJ-08D": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "皮革黑色1码 带强力胶137cm*91cm",
+      "date": null
+    }
+  ],
+  "NY-HM25C25-08FD": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "黄麻 \n25CM宽 长25米",
+      "date": null
+    }
+  ],
+  "NY-6CY5-08FD": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "6寸银色 5米 烟管",
+      "date": null
+    }
+  ],
+  "NY-4CY15-08FD": [
+    {
+      "price": 5.45,
+      "supplier": "",
+      "description": "4寸银色 1.5米 烟管",
+      "date": null
+    }
+  ],
+  "NY-4CY5-08FD": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "4寸银色 5米",
+      "date": null
+    }
+  ],
+  "NY-6CY3-08FD": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "6寸银色 3米  烟管",
+      "date": null
+    }
+  ],
+  "NY-PMM103-08FD": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "泡沫棉 \n3米 10MM 40CM",
+      "date": null
+    }
+  ],
+  "NY-PMM104-08FD": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "泡沫棉 \n4米 10MM 40CM",
+      "date": null
+    }
+  ],
+  "NY-YTNC2M2-09FD": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "鱼塘内衬 0.2MM厚2*2米",
+      "date": null
+    }
+  ],
+  "NY-YTNC4M3-09FD": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "鱼塘内衬 0.2MM厚4*3米",
+      "date": null
+    }
+  ],
+  "NY-YTNC4M4-09FD": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "鱼塘内衬 0.2MM厚4*4米",
+      "date": null
+    }
+  ],
+  "NY-YTNC4M5-09FD": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "鱼塘内衬 0.2MM厚4*5米",
+      "date": null
+    }
+  ],
+  "NY-PH2510-08FD": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "水泵管+3卡裤 25MM 10米",
+      "date": null
+    }
+  ],
+  "NY-PH2506-08FD": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "水泵管+3卡裤 25MM  6米",
+      "date": null
+    }
+  ],
+  "NY-PH1910-08FD": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "水泵管+3卡裤 １９MM １０米",
+      "date": null
+    }
+  ],
+  "NY-PH385-08FD": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "水泵管+3卡喉 38MM 5米",
+      "date": null
+    }
+  ],
+  "NY-KLM2000-09FD": [
+    {
+      "price": 34,
+      "supplier": "",
+      "description": "2KG颗粒棉",
+      "date": null
+    }
+  ],
+  "JJUK-68-PM103": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "泡沫棉 3米 10MM 40CM",
+      "date": null
+    }
+  ],
+  "JJUK-68-PM104": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "泡沫棉 4米 10MM 40CM",
+      "date": null
+    }
+  ],
+  "JJUK-69-2000KLM": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "2KG颗粒棉",
+      "date": null
+    }
+  ],
+  "JJUK-69-385G": [
+    {
+      "price": 16.25,
+      "supplier": "",
+      "description": "水泵管+3卡喉 38MM 5米",
+      "date": null
+    }
+  ],
+  "JJUK-69-256G": [
+    {
+      "price": 13.26,
+      "supplier": "",
+      "description": "水泵管+3卡喉 25MM 6米",
+      "date": null
+    }
+  ],
+  "JJUK-69-1910G": [
+    {
+      "price": 20,
+      "supplier": "",
+      "description": "水泵管+3卡裤=喉 19MM 10米",
+      "date": null
+    }
+  ],
+  "JJUK-69-325G": [
+    {
+      "price": 13,
+      "supplier": "",
+      "description": "水泵管+3卡喉 32MM 5米",
+      "date": null
+    }
+  ],
+  "JJUK-69-22B": [
+    {
+      "price": 9.6,
+      "supplier": "",
+      "description": "鱼塘内衬 0.2MM厚2*2米",
+      "date": null
+    }
+  ],
+  "JJUK-69-45B": [
+    {
+      "price": 48,
+      "supplier": "",
+      "description": "鱼塘内衬 0.2MM厚4*5米",
+      "date": null
+    }
+  ],
+  "JJUK-69-44B": [
+    {
+      "price": 38.4,
+      "supplier": "",
+      "description": "鱼塘内衬 0.2MM厚4*4米",
+      "date": null
+    }
+  ],
+  "JJUK-69-43B": [
+    {
+      "price": 28.8,
+      "supplier": "",
+      "description": "鱼塘内衬 0.2MM厚4*3米",
+      "date": null
+    }
+  ],
+  "JJUK-69-225120": [
+    {
+      "price": 88,
+      "supplier": "",
+      "description": "黄麻 26*26  1米*20米",
+      "date": null
+    }
+  ],
+  "JJKU-610-223M800": [
+    {
+      "price": 31.61,
+      "supplier": "",
+      "description": "棉被 2*2.3米 800G/PCS",
+      "date": null
+    }
+  ],
+  "JJUK-610-BW10": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "保温棉 39CM*35CM*10米",
+      "date": null
+    }
+  ],
+  "SWD610-M500": [
+    {
+      "price": 9.5,
+      "supplier": "",
+      "description": "填充棉0.5kg",
+      "date": null
+    }
+  ],
+  "SWD610-223B": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "棉被 2*2.3米\n 800G/PCS",
+      "date": null
+    }
+  ],
+  "SWD611-2X0810": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "防草布 2孔\n 0.8*10米",
+      "date": null
+    }
+  ],
+  "SWD611-3X1010": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "防草布 3孔 1*10米",
+      "date": null
+    }
+  ],
+  "FUK-510-PP30": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "PP聚丙烯3kg",
+      "date": null
+    }
+  ],
+  "FUK-510-PP05": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "PP聚丙烯500g",
+      "date": null
+    }
+  ],
+  "FUK-610-HM4LB": [
+    {
+      "price": 63.28,
+      "supplier": "",
+      "description": "记忆海绵2*2.25kg",
+      "date": null
+    }
+  ],
+  "FUK-510-MKAN5": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "门槛密封条５米",
+      "date": null
+    }
+  ],
+  "FD-510-PP30": [
+    {
+      "price": 38.1,
+      "supplier": "",
+      "description": "聚丙烯3kg",
+      "date": null
+    }
+  ],
+  "FD-510-PP05": [
+    {
+      "price": 6.35,
+      "supplier": "",
+      "description": "聚丙烯500g",
+      "date": null
+    }
+  ],
+  "FD-105-HM4LB": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "记忆海绵2×2.25kg",
+      "date": null
+    }
+  ],
+  "FD-510-MKAN5": [
+    {
+      "price": 47.46,
+      "supplier": "",
+      "description": "门槛密封条5米",
+      "date": null
+    }
+  ],
+  "NY-BWM37507-10FD": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "保温棉700g*7M  \n37CM-50mm厚",
+      "date": null
+    }
+  ],
+  "NY-KLM2500-11FD1": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "2.5KG颗粒棉",
+      "date": null
+    }
+  ],
+  "JJUK-2LB610": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "记忆海绵 白+蓝+少量的黄+丝棉  2LB 1包2.25KG/包",
+      "date": null
+    }
+  ],
+  "JJUK-3032425": [
+    {
+      "price": 14.351,
+      "supplier": "",
+      "description": "火砖303 x 240 x 25mm",
+      "date": null
+    }
+  ],
+  "JJUK-402425": [
+    {
+      "price": 19.775,
+      "supplier": "",
+      "description": "火砖400 x 240 x 25mm",
+      "date": null
+    }
+  ],
+  "JJUK-08102": [
+    {
+      "price": 23.73,
+      "supplier": "",
+      "description": "防草布 2孔 0.8*10米\n地钉16套",
+      "date": null
+    }
+  ],
+  "JJUK-1103": [
+    {
+      "price": 19.21,
+      "supplier": "",
+      "description": "防草布 3孔 1*10米",
+      "date": null
+    }
+  ],
+  "JJUK-110FCB": [
+    {
+      "price": 18.08,
+      "supplier": "",
+      "description": "防草布   \n1米*10米",
+      "date": null
+    }
+  ],
+  "JJUK-81062": [
+    {
+      "price": 55,
+      "supplier": "",
+      "description": "调试片 8G*10包",
+      "date": null
+    }
+  ],
+  "JJUK-1029MA": [
+    {
+      "price": 45.878,
+      "supplier": "",
+      "description": "密度 35*35 1.0*9.14米",
+      "date": null
+    }
+  ],
+  "JJUK-1025MA": [
+    {
+      "price": 25.086,
+      "supplier": "",
+      "description": "密度 35*35 1.0*5米",
+      "date": null
+    }
+  ],
+  "JJUK-10215MA": [
+    {
+      "price": 75.258,
+      "supplier": "",
+      "description": "密度 35*35 1.0*15米",
+      "date": null
+    }
+  ],
+  "JJUK-408LT": [
+    {
+      "price": 19.8,
+      "supplier": "",
+      "description": "轮胎4.00-8 \n承重200KG内外套胎",
+      "date": null
+    }
+  ],
+  "JJUK-50703": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "麻布袋3PCS 35*35密度 50*70CM双向封口",
+      "date": null
+    }
+  ],
+  "JJUK-61463": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "麻布袋3PCS 35*35密度 61*46CM双向封口",
+      "date": null
+    }
+  ],
+  "D11-1029MA": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "密度 35*35 1.0*9.14米",
+      "date": null
+    }
+  ],
+  "D11-1025MA": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "密度 35*35 \n1.0*5米",
+      "date": null
+    }
+  ],
+  "D11-10215MA": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "密度 35*35\n1.0*15米",
+      "date": null
+    }
+  ],
+  "D11-2LB610": [
+    {
+      "price": 31.64,
+      "supplier": "",
+      "description": "记忆海绵 白+蓝+少量的黄+丝棉  \n1包2.25KG/包",
+      "date": null
+    }
+  ],
+  "D11-110FCB": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "1米*10米 防草布",
+      "date": null
+    }
+  ],
+  "D11-408LT": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "轮胎4.00-8 承重200KG内外套胎",
+      "date": null
+    }
+  ],
+  "D11-500KM": [
+    {
+      "price": 0,
+      "supplier": "",
+      "description": "500G颗粒棉",
       "date": null
     }
   ]

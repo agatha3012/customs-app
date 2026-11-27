@@ -7,6 +7,7 @@ const fs = require('fs');
 const productLookup = require('./lib/product-lookup');
 const templateGen = require('./lib/template-generator');
 const supplierLookup = require('./lib/supplier-lookup');
+const productAttributes = require('./lib/product-attributes');
 
 const app = express();
 const PORT = 3000;
@@ -240,7 +241,9 @@ function parseInvoice(filePath) {
     }
 
     // 因为合并单元格，每一行都有 boxId；通过比较前一行来判断是否新箱
-    const isNewBox = boxId !== '' && boxId !== prevBoxId;
+    // ★ 兼容「凡洋德国快铁」等模板：货箱编号列(col 1)为空时，以货箱重量(col 5)非空作为新箱起点
+    const hasBoxWeight = (typeof row[5] === 'number' && row[5] > 0);
+    const isNewBox = (boxId !== '' && boxId !== prevBoxId) || (boxId === '' && hasBoxWeight);
     if (boxId !== '') prevBoxId = boxId;
 
     // 提取中文名和英文名 (cols 6-7)
@@ -311,7 +314,7 @@ function parseInvoice(filePath) {
         boxes.push(currentBox);
       }
       currentBox = {
-        id: boxId,
+        id: boxId || ('BOX' + (boxes.length + 1)),
         boxSeq: boxes.length + 1,
         length: parseFloat(row[2]) || 56,
         width: parseFloat(row[3]) || 44,
@@ -685,9 +688,10 @@ function parseFanyangUKFormat(wb) {
 
   const dataStart = headerRow + 1;
   const boxes = [];
-  const skuPrices = new Map(); // enName|hsCode → [prices]
+  const skuPrices = new Map(); // SKU → [prices]
   let currentBox = null;
   let prevBoxId = '';
+  let prevAmazonRef = ''; // ★ 用于处理 Amazon Ref 合并单元格
 
   for (let i = dataStart; i < raw.length; i++) {
     const row = raw[i];
@@ -695,9 +699,15 @@ function parseFanyangUKFormat(wb) {
 
     // col 0 = 箱号（合并单元格，仅首行有值）
     const boxId = String(row[0] || '').trim();
+    // ★ col 1 = Amazon Reference ID（即商品 SKU），可能合并单元格
+    const amazonRef = String(row[1] || '').trim();
     // col 2/3 = 品名
     const enName = String(row[2] || '').trim();
     const cnName = String(row[3] || '').trim();
+
+    // ★ 处理 Amazon Ref 合并单元格：当前行为空则沿用上一行的值
+    const effectiveAmazonRef = amazonRef || prevAmazonRef;
+    if (amazonRef) prevAmazonRef = amazonRef;
 
     // 空行判断：无箱号且无产品名 → 跳过
     const isNewBox = boxId !== '' && boxId !== prevBoxId;
@@ -762,15 +772,18 @@ function parseFanyangUKFormat(wb) {
     // 单价 (col 16)
     const unitPrice = (typeof row[16] === 'number' && row[16] > 0) ? row[16] : 0;
 
-    // 产品归并 key = 英文名|HS编码（无 SKU）
-    const mergeKey = enName + '|' + hsCode;
+    // ★ SKU = Amazon Reference ID (col 1)，仅当其为空时才用英文名兜底
+    const sku = effectiveAmazonRef || ('FY-' + (enName || 'ITEM'));
+
+    // 产品归并 key = SKU（不同 Amazon Ref 视为不同产品）
+    const mergeKey = sku;
     if (unitPrice > 0) {
       if (!skuPrices.has(mergeKey)) skuPrices.set(mergeKey, []);
       skuPrices.get(mergeKey).push(unitPrice);
     }
 
     currentBox.products.push({
-      sku: 'FY-' + (enName || 'ITEM'), // 凡洋格式无 SKU → 用英文名生成
+      sku: sku,
       nameCN: cnName, nameEN: enName,
       hsCode, material, usage,
       unit: String(row[10] || '').trim() || '个',
@@ -782,11 +795,11 @@ function parseFanyangUKFormat(wb) {
   // 最后一个箱子
   if (currentBox && currentBox.products.length > 0) boxes.push(currentBox);
 
-  // 按英文名+HS编码归并产品
+  // 按 SKU（Amazon Reference ID）归并产品
   const productMap = new Map();
   boxes.forEach(box => {
     box.products.forEach(prod => {
-      const key = prod._priceKey || (prod.nameEN + '|' + prod.hsCode);
+      const key = prod.sku;
       if (!productMap.has(key)) {
         productMap.set(key, {
           sku: prod.sku, nameCN: prod.nameCN, nameEN: prod.nameEN,
@@ -811,8 +824,6 @@ function parseFanyangUKFormat(wb) {
   });
 
   console.log('[凡洋英国格式] 解析完成: ' + products.length + ' 种产品, ' + boxes.length + ' 箱');
-  console.log('[凡洋英国格式] ⚠ 此格式不含SKU编码，产品数据库匹配将失效');
-  console.log('[凡洋英国格式] ⚠ 请在人工审查步骤手动补充进价和货源地');
 
   return { products, boxes, totalBoxes: boxes.length };
 }
@@ -1334,7 +1345,17 @@ app.get('/api/review-overrides', (req, res) => {
   try {
     const data = readReviewOverrides();
     if (data && data.overrides && Object.keys(data.overrides).length > 0) {
-      res.json({ success: true, hasOverrides: true, overrides: data.overrides, savedAt: data.savedAt });
+      // ★ 延用时剔除「随批次变化」的字段，避免把上一票货的数量/净重带到本票
+      //   quantity / netWeight 都依赖本票发票实际装箱数量，必须用当前发票重新计算；
+      //   单价、货源地、HS编码、材质/用途等产品属性才可跨票复用。
+      const overrides = {};
+      Object.entries(data.overrides).forEach(([sku, ov]) => {
+        const cleaned = { ...ov };
+        delete cleaned.quantity;
+        delete cleaned.netWeight;
+        overrides[sku] = cleaned;
+      });
+      res.json({ success: true, hasOverrides: true, overrides, savedAt: data.savedAt });
     } else {
       res.json({ success: true, hasOverrides: false });
     }
@@ -1701,13 +1722,16 @@ async function computeGenData(params) {
   const genProducts = invoiceProducts.map(invProd => {
     const found = lookupResult.found[invProd.sku];
     const conf = mergedConfirmations[invProd.sku] || {};
+    // ★ 报关属性表（总表）：规格型号/材质/用途/境内货源
+    const attr = productAttributes.lookup(invProd.sku);
 
     // 进价：用户确认 > 数据库
     let maxPrice = conf.maxPrice ? parseFloat(conf.maxPrice) : (found ? found.maxPrice : 0);
     let unitPriceUSD = (maxPrice * constant) / exchangeRate;
 
-    // 货源地
-    let domesticSource = conf.domesticSource || '';
+    // 境内货源：以「报关资料总表」为准，其次用户确认，其次供应商推断
+    let domesticSource = (attr && attr.domesticSource) ? attr.domesticSource : '';
+    if (!domesticSource) domesticSource = conf.domesticSource || '';
     if (!domesticSource && found && found.city) domesticSource = found.city;
 
     // 供应商
@@ -1720,9 +1744,10 @@ async function computeGenData(params) {
     let unit = invProd.unit || '个';
     let hsCodeMerged = invProd.hsCode;
     let nameCN = invProd.nameCN;
-    let spec = (found && found.description) ? found.description : invProd.nameCN;
-    let material = invProd.material;
-    let usage = invProd.usage;
+    // 规格型号/材质/用途：总表优先，其次数据库描述/发票
+    let spec = (attr && attr.spec) ? attr.spec : ((found && found.description) ? found.description : invProd.nameCN);
+    let material = (attr && attr.material) ? attr.material : invProd.material;
+    let usage = (attr && attr.usage) ? attr.usage : invProd.usage;
     let inspectionCode = '';  // 商检编码，默认空
 
     // ★ 应用用户人工审查的覆盖
@@ -1777,11 +1802,15 @@ async function computeGenData(params) {
     products: box.products.map(bp => {
       const found = lookupResult.found[bp.sku];
       const conf = mergedConfirmations[bp.sku] || {};
+      // ★ 报关属性表（总表）
+      const attr = productAttributes.lookup(bp.sku);
 
       let maxPrice = conf.maxPrice ? parseFloat(conf.maxPrice) : (found ? found.maxPrice : 0);
       let unitPriceUSD = (maxPrice * constant) / exchangeRate;
 
-      let domesticSource = conf.domesticSource || '';
+      // 境内货源：以「报关资料总表」为准
+      let domesticSource = (attr && attr.domesticSource) ? attr.domesticSource : '';
+      if (!domesticSource) domesticSource = conf.domesticSource || '';
       if (!domesticSource && found && found.city) domesticSource = found.city;
 
       const bNetWPerUnit = getNetWeightPerUnit(bp.sku, found ? found.description : '');
@@ -1807,8 +1836,10 @@ async function computeGenData(params) {
 
       return {
         sku: bp.sku, nameCN: bp.nameCN, nameEN: bp.nameEN,
-        spec: (found && found.description) ? found.description : bp.nameCN,
-        hsCode: bp.hsCode, material: bp.material, usage: bp.usage,
+        spec: (attr && attr.spec) ? attr.spec : ((found && found.description) ? found.description : bp.nameCN),
+        hsCode: bp.hsCode,
+        material: (attr && attr.material) ? attr.material : bp.material,
+        usage: (attr && attr.usage) ? attr.usage : bp.usage,
         quantityPerBox: qtyPerBox, quantity: qtyPerBox,
         unit: bp.unit || '个',
         unitPriceCNY: maxPrice, unitPriceUSD,
@@ -1922,10 +1953,19 @@ app.use((err, req, res, next) => {
 
 // ==================== 启动服务 ====================
 function startServer(port) {
-  const server = app.listen(port, () => {
+  const server = app.listen(port, '0.0.0.0', () => {
+    const os = require('os');
+    const nets = os.networkInterfaces();
+    const localIPs = [];
+    for (const name of Object.keys(nets)) {
+      for (const net of nets[name]) {
+        if (net.family === 'IPv4' && !net.internal) localIPs.push(net.address);
+      }
+    }
     console.log('='.repeat(50));
     console.log('  报关辅助系统 Customs App v2.0');
-    console.log('  Server running at: http://localhost:' + port);
+    console.log('  本机访问: http://localhost:' + port);
+    localIPs.forEach(ip => console.log('  局域网访问: http://' + ip + ':' + port));
     console.log('='.repeat(50));
 
     // 服务器就绪后自动打开浏览器

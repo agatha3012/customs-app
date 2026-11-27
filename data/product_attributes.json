@@ -1,0 +1,1850 @@
+{
+  "FD-506-TCM": {
+    "hsCode": 5601229000,
+    "nameCN": "聚脂钎维填充物",
+    "spec": "颗粒棉 1KG 尺寸37*25*10",
+    "material": "涤纶纤维",
+    "usage": "家纺",
+    "domesticSource": "东莞"
+  },
+  "FD-506-682X": {
+    "hsCode": 5601229000,
+    "nameCN": "聚脂钎维填充物",
+    "spec": "过滤棉家纺棉170g 0.68m*2m*15mm",
+    "material": "涤纶纤维",
+    "usage": "过滤",
+    "domesticSource": "东莞"
+  },
+  "FD-509-C1KG": {
+    "hsCode": 3824999999,
+    "nameCN": "硅胶干燥剂",
+    "spec": "桶装1KG 纯黄色干燥剂",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "FD-509-C2KG": {
+    "hsCode": 3824999999,
+    "nameCN": "硅胶干燥剂",
+    "spec": "桶装2KG 纯黄色干燥剂",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "FD-602-GY505": {
+    "hsCode": 4008110000,
+    "nameCN": "隔音棉",
+    "spec": "隔音棉5MM 5米*40CM",
+    "material": "外观：片，材质：橡胶，无硫化",
+    "usage": "隔音",
+    "domesticSource": "广州"
+  },
+  "FD-602-GY510": {
+    "hsCode": 4008110000,
+    "nameCN": "隔音棉",
+    "spec": "隔音棉 10米*40CM",
+    "material": "外观：片，材质：橡胶，无硫化",
+    "usage": "膈应",
+    "domesticSource": "广州"
+  },
+  "FD-511-RM1M15": {
+    "hsCode": 4008210000,
+    "nameCN": "橡胶垫",
+    "spec": "黑色柳叶橡胶垫3MM厚度 1*1.5米",
+    "material": "材质：橡胶 外观：片硫化",
+    "usage": "汽配",
+    "domesticSource": "沧州"
+  },
+  "FD-506-682": {
+    "hsCode": 5601229000,
+    "nameCN": "聚脂钎维填充物",
+    "spec": "过滤棉家纺棉170g 0.68m*2m*15mm",
+    "material": "涤纶纤维",
+    "usage": "过滤",
+    "domesticSource": "东莞"
+  },
+  "FD-504-GZ516": {
+    "hsCode": 3824999999,
+    "nameCN": "硅胶干燥剂",
+    "spec": "透明掺黄色（20%）干燥剂 50g 16包装",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "FD-504-682": {
+    "hsCode": 5601229000,
+    "nameCN": "聚脂钎维填充物",
+    "spec": "过滤棉家纺棉170g 0.68m*2m*15mm",
+    "material": "涤纶纤维",
+    "usage": "过滤",
+    "domesticSource": "东莞"
+  },
+  "FD-601-FCDA": {
+    "hsCode": 8302490000,
+    "nameCN": "推拉杆",
+    "spec": "屋顶杆天窗开窗器管径2CM5节1.86M黑色",
+    "material": "不锈钢",
+    "usage": "家具",
+    "domesticSource": "惠州"
+  },
+  "NY-41310P-01K": {
+    "hsCode": 3824999999,
+    "nameCN": "硅胶干燥剂",
+    "spec": "白色干燥剂 100G-4包 30G-10包",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "NY-8CY5-01K": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "双层铝箔管不包边烟管配2个卡箍 8寸银色 5米 烟管",
+    "material": "PVC",
+    "usage": "排烟",
+    "domesticSource": "中山"
+  },
+  "NY-HM162280-01K": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻",
+    "spec": "黄麻163CM宽 2.03米长（260的克重）",
+    "material": "植物纤维",
+    "usage": "工艺，未纺织",
+    "domesticSource": "邢台"
+  },
+  "NY-HM165280-1K": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻",
+    "spec": "黄麻163CM宽 5.03米长（260的克重）",
+    "material": "植物纤维",
+    "usage": "工艺，未纺织",
+    "domesticSource": "邢台"
+  },
+  "NY-60Z151MK-03K": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "家纺棉 150CM*1M 6oz (205gsm) 厚度18 to 25mm",
+    "material": "涤纶纤维",
+    "usage": "家纺",
+    "domesticSource": "东莞"
+  },
+  "NY-BJ153M-505K": {
+    "hsCode": 5602100000,
+    "nameCN": "地毯",
+    "spec": "300克重起绒毛毡 4MM厚度带背胶黑色 1.5宽 3米长",
+    "material": "涤纶纤维",
+    "usage": "家居",
+    "domesticSource": "东莞"
+  },
+  "NY-150695-505K": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "150G过滤棉 69cm x 5m 12-15mm",
+    "material": "涤纶纤维",
+    "usage": "过滤",
+    "domesticSource": "东莞"
+  },
+  "NY-AVC215-03K": {
+    "hsCode": 5602100000,
+    "nameCN": "地毯",
+    "spec": "300克重起绒毛毡无烟煤色 4MM厚度 不带背胶 1.5宽 2米长",
+    "material": "涤纶",
+    "usage": "家居",
+    "domesticSource": "东莞"
+  },
+  "NY-60Z152MK-03K": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "家纺棉 150CM*2M 6oz (205gsm) 厚度18 to 25mm",
+    "material": "涤纶纤维",
+    "usage": "家纺",
+    "domesticSource": "东莞"
+  },
+  "NY-BWM37507-12K": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "保温棉 700G重 7M x 370mm x 50mm 包装尺寸40*30*22CM",
+    "material": "涤纶纤维",
+    "usage": "保温",
+    "domesticSource": "东莞"
+  },
+  "NY-AVC315-03K": {
+    "hsCode": 5602100000,
+    "nameCN": "地毯",
+    "spec": "300克重起绒毛毡无烟煤色 4MM厚度 不带背胶 1.5宽 3米长",
+    "material": "涤纶",
+    "usage": "家居",
+    "domesticSource": "东莞"
+  },
+  "NY-BJ152-505K": {
+    "hsCode": 5602100000,
+    "nameCN": "地毯",
+    "spec": "300克重起绒毛毡 4MM厚度带背胶黑色 1.5宽 2米长",
+    "material": "涤纶",
+    "usage": "家居",
+    "domesticSource": "东莞"
+  },
+  "FD-506-1352X": {
+    "hsCode": 5601229000,
+    "nameCN": "聚脂钎维填充物",
+    "spec": "家纺棉170g 白色1.35*2M*15mm",
+    "material": "涤纶纤维",
+    "usage": "纺织",
+    "domesticSource": "东莞"
+  },
+  "FUK-601-FCDB": {
+    "hsCode": 8302490000,
+    "nameCN": "推拉杆",
+    "spec": "推拉杆 25mm*1.83m",
+    "material": "不锈钢",
+    "usage": "家具",
+    "domesticSource": "南京"
+  },
+  "FUK-502-4INB": {
+    "hsCode": 3917310000,
+    "nameCN": "软管",
+    "spec": "PVC铝箔复合软管4寸5米 白色",
+    "material": "PVC",
+    "usage": "带卡箍2个",
+    "domesticSource": "中山"
+  },
+  "FUK-505-410INH": {
+    "hsCode": 3917310000,
+    "nameCN": "软管",
+    "spec": "PVC铝箔复合软管4寸10米黑色",
+    "material": "PVC",
+    "usage": "带卡箍2个",
+    "domesticSource": "中山"
+  },
+  "FUK-511-RM1M115": {
+    "hsCode": 4002599000,
+    "nameCN": "橡胶垫",
+    "spec": "橡胶板 3mmx1mx1.5m",
+    "material": "橡胶",
+    "usage": "汽配",
+    "domesticSource": "沧州"
+  },
+  "SWFD-506-MCG": {
+    "hsCode": 8302490000,
+    "nameCN": "推拉杆",
+    "spec": "推拉杆【长1.6米】",
+    "material": "塑料+不锈钢",
+    "usage": "家具",
+    "domesticSource": "惠州"
+  },
+  "SWFD-508-3084": {
+    "hsCode": 6702100000,
+    "nameCN": "假草",
+    "spec": "40*60 308款假草 4个一包 40根扎带",
+    "material": "塑料",
+    "usage": "装饰",
+    "domesticSource": "沧州"
+  },
+  "SWD606-PMM2410": {
+    "hsCode": 4008110000,
+    "nameCN": "隔音棉",
+    "spec": "7MM 10米*24CM 隔音棉",
+    "material": "外观：片，材质：海绵橡胶，无硫化",
+    "usage": "隔音",
+    "domesticSource": "广州"
+  },
+  "SWD606-PMM405": {
+    "hsCode": 4008110000,
+    "nameCN": "隔音棉",
+    "spec": "7MM 5米*40CM 隔音棉",
+    "material": "外观：片，材质：海绵橡胶，无硫化",
+    "usage": "隔音",
+    "domesticSource": "广州"
+  },
+  "SWD606-HM2530M": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻布",
+    "spec": "黄麻30CM宽 20米长 260GSM（260的克重）",
+    "material": "植物纤维，未加工",
+    "usage": "工艺",
+    "domesticSource": "邢台"
+  },
+  "SWD606-HM9010": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻布",
+    "spec": "黄麻90CM宽 10米长 260GSM（260的克重）",
+    "material": "植物纤维，未加工",
+    "usage": "工艺",
+    "domesticSource": "邢台"
+  },
+  "SWD606-HM905M": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻布",
+    "spec": "黄麻90CM宽 5米长 260GSM（260的克重）",
+    "material": "植物纤维，未加工",
+    "usage": "工艺",
+    "domesticSource": "邢台"
+  },
+  "SWFD-5415": {
+    "hsCode": 4008110000,
+    "nameCN": "隔音垫",
+    "spec": "纯铝箔菱形压花 5米 * 0.4米 *1.5MM 卷装 配大号滚轴",
+    "material": "外观：片，材质：丁基橡胶，无硫化",
+    "usage": "隔音",
+    "domesticSource": "广州"
+  },
+  "SWK603-3004153J": {
+    "hsCode": 5602100000,
+    "nameCN": "地毯",
+    "spec": "300克重起绒毛毡 4MM厚度带背胶黑色 1.5宽 3米长",
+    "material": "涤纶纤维",
+    "usage": "家居",
+    "domesticSource": "东莞"
+  },
+  "SWK601-8H5": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "pvc铝箔复合软管不包边烟管配2个卡箍 8寸黑色 5米",
+    "material": "PVC",
+    "usage": "排烟",
+    "domesticSource": "中山"
+  },
+  "SWK-5415": {
+    "hsCode": 4008110000,
+    "nameCN": "隔音垫",
+    "spec": "纯铝箔菱形压花减震胶 5米*0.4米*1.5MM卷装配大号滚轴",
+    "material": "外观：片，材质：丁基橡胶，无硫化",
+    "usage": "隔音",
+    "domesticSource": "广州"
+  },
+  "SWK601-5Y5": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "双层铝箔管不包边烟管配2个卡箍 5寸银色 5米",
+    "material": "PVC",
+    "usage": "排烟",
+    "domesticSource": "东莞"
+  },
+  "SWK601-5Y3": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "双层铝箔管不包边烟管配2个卡箍 5寸银色 3米",
+    "material": "PVC",
+    "usage": "排烟",
+    "domesticSource": "东莞"
+  },
+  "SWK601-8W5": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "pvc铝箔复合软管不包边烟管配2个卡箍 8寸白色 5米",
+    "material": "PVC",
+    "usage": "排烟",
+    "domesticSource": "东莞"
+  },
+  "FUK-504-1355": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "1.35m*5m*15mm 家纺棉170g包装尺寸44*33*23",
+    "material": "涤纶纤维",
+    "usage": "家纺",
+    "domesticSource": "东莞"
+  },
+  "FUK-506-TCM": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "填充物填充棉 1KG 抽真空 尺寸37*25*10",
+    "material": "涤纶纤维",
+    "usage": "家纺",
+    "domesticSource": "东莞"
+  },
+  "FUK-505-3086": {
+    "hsCode": 6702100000,
+    "nameCN": "假草",
+    "spec": "40*60 308款假草 6个一包 50根扎带",
+    "material": "塑料",
+    "usage": "装饰",
+    "domesticSource": "沧州"
+  },
+  "F3954-508-46H6": {
+    "hsCode": 6702100000,
+    "nameCN": "假草",
+    "spec": "混花假草墙 40*60 一张配6根扎带 6张",
+    "material": "塑料",
+    "usage": "装饰",
+    "domesticSource": "沧州"
+  },
+  "FUK-509-37353": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "保温棉 400g克 370mm x 35mm *3米",
+    "material": "涤纶纤维",
+    "usage": "保温",
+    "domesticSource": "东莞"
+  },
+  "FUK-507-55H": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "不包边复合PVC烟管2个卡箍P125 5米黑色 5寸",
+    "material": "PVC",
+    "usage": "排烟",
+    "domesticSource": "中山"
+  },
+  "FUK-507-610H": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "不包边复合PVC烟管2个卡箍P150 10米黑色 6寸",
+    "material": "PVC",
+    "usage": "排烟",
+    "domesticSource": "中山"
+  },
+  "FUK-507-85W": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "不包边复合PVC烟管2个卡箍P200 5米白色 8寸",
+    "material": "PVC",
+    "usage": "排烟",
+    "domesticSource": "中山"
+  },
+  "FUK-507-85H": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "不包边复合PVC烟管2个卡箍P200 5米黑色 8寸",
+    "material": "PVC",
+    "usage": "排烟",
+    "domesticSource": "中山"
+  },
+  "FUK-512-C2KG": {
+    "hsCode": 3824999999,
+    "nameCN": "硅胶干燥剂",
+    "spec": "纯黄色干燥剂桶装2kg",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "FUK-602-GY510": {
+    "hsCode": 4008110000,
+    "nameCN": "隔音棉",
+    "spec": "隔音棉 5mm厚度 0.4M*10M",
+    "material": "外观：片，材质：橡胶，无硫化",
+    "usage": "隔音",
+    "domesticSource": "广州"
+  },
+  "FUK-602-GY505": {
+    "hsCode": 4008110000,
+    "nameCN": "隔音棉",
+    "spec": "隔音棉 5mm厚度 0.4M*5M",
+    "material": "外观：片，材质：橡胶，无硫化",
+    "usage": "隔音",
+    "domesticSource": "广州"
+  },
+  "FUK-511-RM1M1": {
+    "hsCode": 4008210000,
+    "nameCN": "橡胶垫",
+    "spec": "黑色柳叶橡胶垫3MM厚度 1*1米",
+    "material": "外观：片 材质：橡胶 ，硫化，无品牌",
+    "usage": "汽配",
+    "domesticSource": "沧州"
+  },
+  "NY-150692-12A505K": {
+    "hsCode": 5601229000,
+    "nameCN": "聚脂钎维填充物",
+    "spec": "150G过滤棉 69cm x 2m 12-15mm",
+    "material": "涤纶纤维",
+    "usage": "过滤",
+    "domesticSource": "东莞"
+  },
+  "NY-16MM2RB-505K": {
+    "hsCode": 3926909090,
+    "nameCN": "硅胶线",
+    "spec": "硅胶线2米红色16mm 200℃ 600V SILICONE RUBBER 有UL CE认证",
+    "material": "硅胶",
+    "usage": "汽配",
+    "domesticSource": "东莞"
+  },
+  "NY-HM1610280-07K": {
+    "hsCode": 5303100000,
+    "nameCN": "黄麻",
+    "spec": "黄麻160CM宽10米长260克重",
+    "material": "黄麻",
+    "usage": "工艺",
+    "domesticSource": "邢台"
+  },
+  "3954-509-612": {
+    "hsCode": 3920109090,
+    "nameCN": "隔热膜",
+    "spec": "反射器铝箔双气泡反光隔热铝箔膜 0.6*1.2米",
+    "material": "塑料",
+    "usage": "隔热",
+    "domesticSource": "中山"
+  },
+  "FUK-506-1352X": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "家纺棉170g 白色1.35*2M*15mm",
+    "material": "涤纶纤维",
+    "usage": "布艺",
+    "domesticSource": "东莞"
+  },
+  "FUK-507-55W": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "不包边复合PVC烟管2个卡箍P125 5米白色 5寸",
+    "material": "PVC",
+    "usage": "排烟",
+    "domesticSource": "中山"
+  },
+  "FUK-503-5016": {
+    "hsCode": 3926909790,
+    "nameCN": "硅胶干燥剂",
+    "spec": "50g干燥剂 16包",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "FUK-502-4INH": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "4寸烟管 5米配2个卡箍 黑色",
+    "material": "PVC",
+    "usage": "排烟",
+    "domesticSource": "中山"
+  },
+  "FUK-507-610W": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "不包边复合PVC烟管2个卡箍P150 10米白色 6寸",
+    "material": "PVC",
+    "usage": "排烟",
+    "domesticSource": "中山"
+  },
+  "FUK-503-1362": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "家纺棉170g 白色1.35*2M*15mm",
+    "material": "涤纶",
+    "usage": "家纺",
+    "domesticSource": "东莞"
+  },
+  "FUK-509-373510": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "保温棉 400gsm克重 370mm x 35mm 长10米",
+    "material": "涤纶",
+    "usage": "保温",
+    "domesticSource": "东莞"
+  },
+  "FUK-503-682": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "过滤棉家纺棉170g 0.68m*2m*15mm",
+    "material": "涤纶",
+    "usage": "家居用品",
+    "domesticSource": "东莞"
+  },
+  "3954-509-BXG262": {
+    "hsCode": 7312900000,
+    "nameCN": "钢丝绳套装",
+    "spec": "3MM",
+    "material": "不锈钢",
+    "usage": "家居用品",
+    "domesticSource": "泰州"
+  },
+  "FUK-507-65H": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "不包边复合PVC烟管2个卡箍P150 5米黑色 6寸",
+    "material": "PVC",
+    "usage": "排烟",
+    "domesticSource": "中山"
+  },
+  "FD-506-685X": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "过滤棉 0.68m*5m*15mm 家纺棉170g",
+    "material": "涤纶纤维棉",
+    "usage": "过滤",
+    "domesticSource": "东莞"
+  },
+  "FUK-509-C1KG": {
+    "hsCode": 3824999999,
+    "nameCN": "硅胶干燥剂",
+    "spec": "桶装1KG 纯黄色干燥剂",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "FUK-506-5375": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "保温棉 厚度50mm 克重800gsm 宽度 370mm x 长度5米",
+    "material": "涤纶纤维",
+    "usage": "保温",
+    "domesticSource": "东莞"
+  },
+  "NY-6CY3-01K": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "双层铝箔管不包边烟管配2个卡箍 6寸银色 3米 烟管",
+    "material": "PVC",
+    "usage": "排烟",
+    "domesticSource": "中山"
+  },
+  "NY-CCJ2035-O1K": {
+    "hsCode": 3824999999,
+    "nameCN": "硅胶干燥剂",
+    "spec": "20G透明硅胶干燥剂掺10%黄色 35包",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "SWK606-PMM405": {
+    "hsCode": 4008110000,
+    "nameCN": "隔音棉",
+    "spec": "隔音棉540 7MM 5米*40CM",
+    "material": "外观：片 材质：海绵橡胶 ，硫化，无品牌",
+    "usage": "隔音",
+    "domesticSource": "广州"
+  },
+  "SWK603-3004152J": {
+    "hsCode": 5602100000,
+    "nameCN": "地毯",
+    "spec": "300克重起绒毛毡 4MM厚度带背胶黑色 1.5宽 2米长",
+    "material": "涤纶纤维棉",
+    "usage": "家居用品",
+    "domesticSource": "东莞"
+  },
+  "SWK603-3004152": {
+    "hsCode": 5602100000,
+    "nameCN": "地毯",
+    "spec": "300克重起绒毛毡 4MM厚度 不带背胶黑色 1.5宽 2米长",
+    "material": "涤纶纤维",
+    "usage": "家居用品",
+    "domesticSource": "东莞"
+  },
+  "SWK-510-80G152": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "家纺棉80gsm 1.5m x 2m *1cm",
+    "material": "涤纶纤维棉",
+    "usage": "家纺",
+    "domesticSource": "东莞"
+  },
+  "SWK603-3004153": {
+    "hsCode": 5602100000,
+    "nameCN": "地毯",
+    "spec": "300克重起绒毛毡 4MM厚度 不带背胶黑色 1.5宽 3米长",
+    "material": "涤纶纤维",
+    "usage": "家居用品",
+    "domesticSource": "东莞"
+  },
+  "SWD603-DZ112": {
+    "hsCode": 4008210000,
+    "nameCN": "平面橡胶垫",
+    "spec": "黑色平面橡胶垫2MM厚度 1M*1.2M 可折叠款",
+    "material": "外观：片 材质：橡胶 ，硫化，无品牌",
+    "usage": "汽配",
+    "domesticSource": "沧州"
+  },
+  "SWFD-508-3082": {
+    "hsCode": 6702100000,
+    "nameCN": "假草",
+    "spec": "40*60 308款假草 2个一包 20根扎带",
+    "material": "塑料",
+    "usage": "装饰",
+    "domesticSource": "沧州"
+  },
+  "FD-511-RM1M1": {
+    "hsCode": 4008210000,
+    "nameCN": "橡胶垫",
+    "spec": "黑色柳叶橡胶垫3MM厚度 1*1米",
+    "material": "外观：片 材质：橡胶 ，硫化，无品牌",
+    "usage": "汽配",
+    "domesticSource": "沧州"
+  },
+  "SWK606-HM9010": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻布",
+    "spec": "黄麻90CM宽 10米长 260GSM（260的克重）",
+    "material": "植物纤维，未加工",
+    "usage": "工艺",
+    "domesticSource": "邢台"
+  },
+  "SWK606-PMM2410": {
+    "hsCode": 4008110000,
+    "nameCN": "隔音棉",
+    "spec": "隔音棉1024 7MM 10米*24CM",
+    "material": "外观：片，材质：海绵橡胶，无硫化",
+    "usage": "隔音",
+    "domesticSource": "广州"
+  },
+  "SWK603-DZ11": {
+    "hsCode": 4008210000,
+    "nameCN": "平面橡胶垫",
+    "spec": "黑色平面橡胶垫2MM厚度 1M*1M 可折叠款",
+    "material": "外观：片 材质：橡胶 ，硫化，无品牌",
+    "usage": "汽配",
+    "domesticSource": "沧州"
+  },
+  "SWK606-HM2530M": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻布",
+    "spec": "黄麻30CM宽 20米长 260GSM（260的克重）",
+    "material": "植物纤维，未加工",
+    "usage": "工艺",
+    "domesticSource": "邢台"
+  },
+  "SWK606-HM905M": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻布",
+    "spec": "黄麻90CM宽 5米长 260GSM（260的克重）",
+    "material": "植物纤维，未加工",
+    "usage": "工艺",
+    "domesticSource": "邢台"
+  },
+  "SWK-373510-400": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "保温棉 400gsm 370mm x 35mm 长10米",
+    "material": "涤纶纤维",
+    "usage": "保温",
+    "domesticSource": "东莞"
+  },
+  "FUK-507-65W": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "不包边复合PVC烟管2个卡箍P150 5米白色 6寸",
+    "material": "PVC",
+    "usage": "排烟",
+    "domesticSource": "肇庆"
+  },
+  "FUK-503-2020": {
+    "hsCode": 3824999999,
+    "nameCN": "硅胶干燥剂",
+    "spec": "20g干燥剂 20包",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "FUK-705-P206": {
+    "hsCode": 4008210000,
+    "nameCN": "橡胶垫",
+    "spec": "橡胶垫",
+    "material": "外观：片 材质：橡胶 ，硫化，无品牌",
+    "usage": "汽配",
+    "domesticSource": "沧州"
+  },
+  "NY-8100XG-12K-1": {
+    "hsCode": 3824999999,
+    "nameCN": "硅胶干燥剂",
+    "spec": "100g 硅胶干燥剂掺10%黄色 8包",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "NY-WF3M15-505K": {
+    "hsCode": 5602100000,
+    "nameCN": "地毯",
+    "spec": "300克重起绒毛毡 4MM厚度 不带背胶黑色 1.5宽 3米长",
+    "material": "涤纶",
+    "usage": "家居用品",
+    "domesticSource": "东莞"
+  },
+  "NY-CCJ3030-01K": {
+    "hsCode": 3824999999,
+    "nameCN": "硅胶干燥剂",
+    "spec": "硅胶干燥剂",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "NY-HM25C25-08D": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻布",
+    "spec": "黄麻布",
+    "material": "植物纤维",
+    "usage": "家居用品",
+    "domesticSource": "邢台"
+  },
+  "NY-H1MA-08D": {
+    "hsCode": 3921121000,
+    "nameCN": "皮革",
+    "spec": "皮革",
+    "material": "人造革",
+    "usage": "家居用品",
+    "domesticSource": "德国"
+  },
+  "NY-705M-07FD": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "涤纶纤维棉",
+    "material": "涤纶纤维",
+    "usage": "家居用品",
+    "domesticSource": "东莞"
+  },
+  "NY-703M-07FD": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "涤纶纤维棉",
+    "material": "涤纶纤维",
+    "usage": "家居用品",
+    "domesticSource": "东莞"
+  },
+  "NY-PM2M-11503FD": {
+    "hsCode": 4008210000,
+    "nameCN": "橡胶垫",
+    "spec": "黑色平面橡胶垫2MM厚度 1M*1.5M 可折叠款",
+    "material": "材质：橡胶 外观：片硫化",
+    "usage": "汽配",
+    "domesticSource": "邢台"
+  },
+  "NY-8100XG-12FD": {
+    "hsCode": 3824999699,
+    "nameCN": "硅胶干燥剂",
+    "spec": "透明掺黄色硅胶干燥剂 8包100G",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "NY-H1MAJ-08D": {
+    "hsCode": 3921121000,
+    "nameCN": "皮革",
+    "spec": "皮革",
+    "material": "人造革带背胶",
+    "usage": "家居用品",
+    "domesticSource": "东莞"
+  },
+  "NY-2X6915-07DE": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "涤纶纤维棉",
+    "material": "涤纶纤维",
+    "usage": "家居用品",
+    "domesticSource": "东莞"
+  },
+  "NY-150695-07FD": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "涤纶纤维棉",
+    "material": "涤纶纤维",
+    "usage": "家居用品",
+    "domesticSource": "东莞"
+  },
+  "NY-CCJ2035-01FD": {
+    "hsCode": 3824999999,
+    "nameCN": "硅胶干燥剂",
+    "spec": "20G 透明硅胶干燥剂掺10%黄色 35包",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "NY-60Z151K-03D": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "家纺棉 150CM*1M 6oz (205gsm) 厚度18 to 25mm",
+    "material": "涤纶纤维",
+    "usage": "家纺",
+    "domesticSource": "东莞"
+  },
+  "NY-8100X-12FD": {
+    "hsCode": 3824999699,
+    "nameCN": "硅胶干燥剂",
+    "spec": "白色透明干燥剂 8包100G",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "NY-KLM125-03DE": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "1.25KG 颗粒棉填充棉",
+    "material": "涤纶纤维",
+    "usage": "填充棉",
+    "domesticSource": "东莞"
+  },
+  "SWK606-HM903M": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻布",
+    "spec": "黄麻90CM宽 3米长 260GSM（260的克重）",
+    "material": "无品牌不享惠/ 材质：植物纤维/工艺：未漂白/幅宽：90CM宽*3米长/织造方法：机织/种类：黄麻",
+    "usage": "工艺",
+    "domesticSource": "邢台"
+  },
+  "FUK-705-P22": {
+    "hsCode": 4008210000,
+    "nameCN": "橡胶垫",
+    "spec": "黑色平面橡胶垫2MM厚度 1M*2M",
+    "material": "无品牌无型号不享惠/外观：片/ 材质：SBR橡胶 /是否硫化：是/ 尺寸：2MM*1M*2M",
+    "usage": "汽配",
+    "domesticSource": "沧州"
+  },
+  "FUK-603-GYD2M": {
+    "hsCode": 3921909000,
+    "nameCN": "隔音垫",
+    "spec": "纯铝箔菱形压花减震胶 5米 * 0.4米 *2MM",
+    "material": "无品牌不享惠/ 外观：片 /材质：丁基橡胶 /是否硫化：硫化/",
+    "usage": "隔音",
+    "domesticSource": "广州"
+  },
+  "NY-6CY10-01K": {
+    "hsCode": 8307900,
+    "nameCN": "软管",
+    "spec": "双层铝箔管不包边烟管配2个卡箍 6寸银色 10米 烟管",
+    "material": "无品牌不享惠/材质：铝箔/种类：软管/",
+    "usage": "排烟",
+    "domesticSource": "中山"
+  },
+  "NY-WF152-505K": {
+    "hsCode": 5602100000,
+    "nameCN": "地毯",
+    "spec": "300克重起绒毛毡 4MM厚度 不带背胶黑色 1.5宽 2米长",
+    "material": "无品牌无享惠/材质：涤纶100%/加工方法：层压/",
+    "usage": "汽配",
+    "domesticSource": "东莞"
+  },
+  "NY-KLM125-03UK": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "1.25KG 颗粒棉填充棉",
+    "material": "无品牌无享惠/材质；涤纶",
+    "usage": "填充",
+    "domesticSource": "东莞"
+  },
+  "FD-507-63H": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "软管6寸3米黑",
+    "material": "无品牌|无型号/用途：排烟|材质：PVC/",
+    "usage": "排烟",
+    "domesticSource": "中山"
+  },
+  "FD-507-63W": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "软管6寸3米白",
+    "material": "无品牌|无型号/用途：排烟|材质：PVC/",
+    "usage": "排烟",
+    "domesticSource": "中山"
+  },
+  "FD-507-65W": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "不包边复合PVC烟管2个卡箍P150 5米白色 6寸",
+    "material": "无品牌|无型号/用途：排烟|材质：PVC/",
+    "usage": "排烟",
+    "domesticSource": "中山"
+  },
+  "FD-504-1352": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "家纺棉170g 白色1.35*2M*15mm",
+    "material": "无品牌无享惠/材质：涤纶纤维",
+    "usage": "家纺",
+    "domesticSource": "东莞"
+  },
+  "FD-507-65H": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "不包边复合PVC烟管2个卡箍P150 5米黑色 6寸",
+    "material": "无品牌|无型号/用途：排烟|材质：PVC/",
+    "usage": "排烟",
+    "domesticSource": "中山"
+  },
+  "NY-12CH5M-07K": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "不包边复合PVC烟管2个卡箍12寸黑色 5米",
+    "material": "无品牌|无型号/用途：排烟|材质：PVC/",
+    "usage": "排烟",
+    "domesticSource": "肇庆"
+  },
+  "NY-12FT818-08K": {
+    "hsCode": 4008190000,
+    "nameCN": "密封条",
+    "spec": "密封条20*18mm",
+    "material": "无品牌|无型号/用途：门体密封|外观：带|材质：PVC橡塑",
+    "usage": "门体密封",
+    "domesticSource": "清河"
+  },
+  "NY-5CH6-07K": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "不包边复合PVC烟管2个卡箍5寸黑色 6米",
+    "material": "无品牌|无型号/用途：排烟|材质：PVC/",
+    "usage": "排烟",
+    "domesticSource": "肇庆"
+  },
+  "NY-H1MA-08K": {
+    "hsCode": 3921121000,
+    "nameCN": "皮革",
+    "spec": "环保黑色超柔荔枝皮革系列137cm*91cm",
+    "material": "无品牌|无型号|用途：包裹|外观:片||材质：人造革|",
+    "usage": "包裹",
+    "domesticSource": "东莞"
+  },
+  "NY-8CH10-07K": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "不包边复合PVC烟管2个卡箍8寸黑色 10米",
+    "material": "无品牌|无型号/用途：排烟|材质：PVC/",
+    "usage": "排烟",
+    "domesticSource": "肇庆"
+  },
+  "NY-H1MAJ-08K": {
+    "hsCode": 3921121000,
+    "nameCN": "皮革",
+    "spec": "环保黑色超柔荔枝皮革+含环保自粘胶 137cm*91cm",
+    "material": "无品牌|无型号|用途：包裹|外观:片||材质：人造革|",
+    "usage": "包裹",
+    "domesticSource": "东莞"
+  },
+  "NY-6CH6M-07K": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "不包边复合PVC烟管2个卡箍6寸黑色 6米",
+    "material": "无品牌|无型号/用途：排烟|材质：PVC/",
+    "usage": "排烟",
+    "domesticSource": "肇庆"
+  },
+  "NY-5CH10-07K": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "不包边复合PVC烟管2个卡箍5寸黑色 10米",
+    "material": "无品牌|无型号/用途：排烟|材质：PVC/",
+    "usage": "排烟",
+    "domesticSource": "肇庆"
+  },
+  "SWD-601-80G152": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "家纺棉80gsm 1.5m x 2m *1cm",
+    "material": "涤纶纤维",
+    "usage": "家纺",
+    "domesticSource": "东莞"
+  },
+  "SWFD-506-GZJ": {
+    "hsCode": 3824999999,
+    "nameCN": "硅胶干燥剂",
+    "spec": "50g干燥剂 16包",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "FD-506-5373": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "保温棉 厚度50mm 克重800gsm 宽度 370mm x 长度3米",
+    "material": "涤纶纤维",
+    "usage": "保温",
+    "domesticSource": "东莞"
+  },
+  "FUK-504-69452": {
+    "hsCode": 5601229000,
+    "nameCN": "家纺棉",
+    "spec": "400克重 45MM 2米 0.69CM",
+    "material": "涤纶纤维",
+    "usage": "家纺",
+    "domesticSource": "东莞"
+  },
+  "FUK-509-5020": {
+    "hsCode": 3824999999,
+    "nameCN": "干燥剂",
+    "spec": "50G干燥剂 20小包",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "NY-6CY5-08FD": {
+    "hsCode": 83079,
+    "nameCN": "软管",
+    "spec": "双层铝箔管不包边烟管配2个卡箍 6寸银色 5米",
+    "material": "PVC",
+    "usage": "排烟",
+    "domesticSource": "中山凌风"
+  },
+  "NY-JFM165100-03DE": {
+    "hsCode": 5601229000,
+    "nameCN": "家纺棉",
+    "spec": "家纺棉 160CM 5米长 10MM厚度，100G重",
+    "material": "涤纶纤维",
+    "usage": "家纺",
+    "domesticSource": "东莞"
+  },
+  "NY-CCJ3030-01FD": {
+    "hsCode": 3824999999,
+    "nameCN": "干燥剂",
+    "spec": "30G 透明硅胶干燥剂掺10%黄色 30包",
+    "material": "硅胶",
+    "usage": "祛湿",
+    "domesticSource": "深圳"
+  },
+  "NY-AVC23J-03D": {
+    "hsCode": 5602100000,
+    "nameCN": "地毯",
+    "spec": "无烟煤色 3米*1.5米起绒毛毡 4.5平方 300GSM 4MM厚",
+    "material": "涤纶纤维",
+    "usage": "家居用品",
+    "domesticSource": "东莞"
+  },
+  "NY-6CY3-08FD": {
+    "hsCode": 83079,
+    "nameCN": "软管",
+    "spec": "双层铝箔管不包边烟管配2个卡箍 6寸银色 3米",
+    "material": "PVC",
+    "usage": "排烟",
+    "domesticSource": "肇庆"
+  },
+  "SWK-510-80G155": {
+    "hsCode": 5601229000,
+    "nameCN": "家纺棉",
+    "spec": "80gsm 1.5m x 5m *1cm",
+    "material": "涤纶纤维",
+    "usage": "家纺",
+    "domesticSource": "东莞"
+  },
+  "NY-HM165280-03FD": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻布",
+    "spec": "163CM宽 5.03米长（260的克重）",
+    "material": "植物纤维，未漂白，未加工，总长201.2米",
+    "usage": "工艺",
+    "domesticSource": "邢台"
+  },
+  "NY-60Z152MK-03D": {
+    "hsCode": 5601229000,
+    "nameCN": "家纺棉",
+    "spec": "150CM*2M 6oz (205gsm) 厚度18 to 25mm",
+    "material": "涤纶纤维棉",
+    "usage": "家纺",
+    "domesticSource": "东莞"
+  },
+  "NY-4CY5-08FD": {
+    "hsCode": 3923400000,
+    "nameCN": "软管",
+    "spec": "4寸银色5米",
+    "material": "PVC",
+    "usage": "排烟",
+    "domesticSource": "肇庆"
+  },
+  "NY-8100X-12K-1": {
+    "hsCode": 3824999999,
+    "nameCN": "硅胶干燥剂",
+    "spec": "100g 透明硅胶干燥剂 8包",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "FUK-506-682X": {
+    "hsCode": 5601229000,
+    "nameCN": "过滤棉",
+    "spec": "0.68m*2m*15mm",
+    "material": "涤纶纤维棉",
+    "usage": "过滤",
+    "domesticSource": "东莞"
+  },
+  "FUK-506-5373": {
+    "hsCode": 5601229000,
+    "nameCN": "保温棉",
+    "spec": "厚度50mm 克重800gsm 宽度 370mm x 长度3米",
+    "material": "涤纶纤维棉",
+    "usage": "保温",
+    "domesticSource": "东莞"
+  },
+  "FD-603-GYD2M": {
+    "hsCode": 4008110000,
+    "nameCN": "隔音垫",
+    "spec": "纯铝箔菱形压花 5米 * 0.4米 *2MM",
+    "material": "外观：片 ，材质：丁基橡胶 ，硫化",
+    "usage": "隔音",
+    "domesticSource": "广州"
+  },
+  "SWFD-512-163": {
+    "hsCode": 5601229000,
+    "nameCN": "家纺棉",
+    "spec": "160CM 3米长 10MM厚度，100G重",
+    "material": "涤纶纤维",
+    "usage": "家纺",
+    "domesticSource": "东莞"
+  },
+  "NY-PMM104-08FD": {
+    "hsCode": 4008110000,
+    "nameCN": "隔音棉",
+    "spec": "10mm*400mm*4m",
+    "material": "外观：片，材质：海绵橡胶，无硫化",
+    "usage": "隔音",
+    "domesticSource": "广州"
+  },
+  "NY-HM162280-03D": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻布",
+    "spec": "160CM宽 2米长 260GSM（260的克重）",
+    "material": "植物纤维，未漂白，未加工，总长86米",
+    "usage": "工艺",
+    "domesticSource": "邢台"
+  },
+  "NY-41310P-01FD": {
+    "hsCode": 3926909790,
+    "nameCN": "硅胶干燥剂",
+    "spec": "100G透明 100G X 4包,30G X 10包",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "NY-PMM103-08FD": {
+    "hsCode": 4008110000,
+    "nameCN": "隔音棉",
+    "spec": "10mm*400mm*3m",
+    "material": "外观：片，材质：海绵橡胶，无硫化",
+    "usage": "隔音",
+    "domesticSource": "广州"
+  },
+  "FD-601-ZJ3025": {
+    "hsCode": 3824999999,
+    "nameCN": "硅胶干燥剂",
+    "spec": "30G 透明 25包",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "FD-504-GZ520": {
+    "hsCode": 3824999999,
+    "nameCN": "硅胶干燥剂",
+    "spec": "透明掺黄色（20%） 50g 20包装",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "FD-506-5375": {
+    "hsCode": 5601229000,
+    "nameCN": "保温棉",
+    "spec": "800g 厚度50mm 宽370mm x 长5米",
+    "material": "涤纶",
+    "usage": "保温",
+    "domesticSource": "东莞"
+  },
+  "FD-506-1355X": {
+    "hsCode": 5601229000,
+    "nameCN": "家纺棉",
+    "spec": "1.35m*5m*15mm 170g",
+    "material": "涤纶",
+    "usage": "过滤",
+    "domesticSource": "东莞"
+  },
+  "FUK-504-685": {
+    "hsCode": 5601229000,
+    "nameCN": "过滤棉",
+    "spec": "0.68m*5m*15mm",
+    "material": "涤纶纤维棉",
+    "usage": "过滤",
+    "domesticSource": "东莞"
+  },
+  "SWFD-512-165": {
+    "hsCode": 5601229000,
+    "nameCN": "家纺棉",
+    "spec": "160CM 5米长 10MM厚度，100G重",
+    "material": "涤纶纤维棉",
+    "usage": "家居用品",
+    "domesticSource": "东莞"
+  },
+  "SWD603-DZ11": {
+    "hsCode": 4008210000,
+    "nameCN": "平面橡胶垫",
+    "spec": "黑色平面橡胶垫2MM厚度 1M*1M 可折叠款",
+    "material": "外观：片 材质：非海绵橡胶 ，硫化，无品牌",
+    "usage": "汽配",
+    "domesticSource": "沧州"
+  },
+  "FUK-506-53710": {
+    "hsCode": 5601229000,
+    "nameCN": "保温棉",
+    "spec": "厚度50mm 克重800gsm 宽度 370mm x 长度10米",
+    "material": "涤纶纤维棉",
+    "usage": "保温",
+    "domesticSource": "东莞"
+  },
+  "NY-705M-07K": {
+    "hsCode": 5601229000,
+    "nameCN": "雪毯",
+    "spec": "140g 雪毯70cm x 5m 10mm",
+    "material": "涤纶纤维棉",
+    "usage": "家纺",
+    "domesticSource": "东莞"
+  },
+  "NY-PM2M-11503K": {
+    "hsCode": 4008210000,
+    "nameCN": "橡胶垫",
+    "spec": "黑色平面橡胶垫2MM厚度 1M*1.5M 可折叠款",
+    "material": "外观：片 材质：非海绵橡胶 ，硫化，无品牌",
+    "usage": "汽配",
+    "domesticSource": "沧州"
+  },
+  "NY-703M-07K": {
+    "hsCode": 5601229000,
+    "nameCN": "雪毯",
+    "spec": "140g 雪毯70cm x 3m 10mm",
+    "material": "涤纶纤维棉",
+    "usage": "家纺",
+    "domesticSource": "东莞"
+  },
+  "NY-HM16K10M-06FD": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻布",
+    "spec": "黄麻160CM宽 10米长 260GSM（260的克重）",
+    "material": "植物纤维",
+    "usage": "植物纤维，未漂白，未加工，总长310米",
+    "domesticSource": "邢台"
+  },
+  "NY-HM25C25-08FD": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻布",
+    "spec": "黄麻25CM宽，长25米",
+    "material": "植物纤维",
+    "usage": "植物纤维，未漂白，未加工，总长750米",
+    "domesticSource": "邢台"
+  },
+  "NY-JFM1610100-03DE": {
+    "hsCode": 5601229000,
+    "nameCN": "家纺棉",
+    "spec": "家纺棉 160CM 10米长 10MM厚度，100G重",
+    "material": "涤纶纤维棉",
+    "usage": "家纺",
+    "domesticSource": "东莞"
+  },
+  "NY-HM25C25-08K": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻布",
+    "spec": "黄麻25CM宽，长25米",
+    "material": "植物纤维，未漂白，未加工，总长750米",
+    "usage": "汽配",
+    "domesticSource": "邢台"
+  },
+  "NY-6CY5-01K": {
+    "hsCode": 7616999099,
+    "nameCN": "软管",
+    "spec": "双层铝箔管不包边烟管配2个卡箍 6寸银色 5米 烟管",
+    "material": "PVC",
+    "usage": "排烟",
+    "domesticSource": "中山"
+  },
+  "FD-601-FCDB": {
+    "hsCode": 8302490000,
+    "nameCN": "推拉杆",
+    "spec": "卷帘门拉杆高空钩管径25MM 5节 1.83M白色",
+    "material": "不锈钢",
+    "usage": "家居",
+    "domesticSource": "南京"
+  },
+  "SWK603-DZ112": {
+    "hsCode": 4008210000,
+    "nameCN": "橡胶垫",
+    "spec": "黑色平面橡胶垫2MM厚度 1M*1.2M 可折叠款",
+    "material": "外观：片 材质：非海绵橡胶 ，硫化，无品牌",
+    "usage": "汽配",
+    "domesticSource": "沧州"
+  },
+  "SWK-37353": {
+    "hsCode": 5601229000,
+    "nameCN": "保温棉",
+    "spec": "保温棉 400gsm 370mm x 35mm 长3米",
+    "material": "涤纶纤维棉",
+    "usage": "保温",
+    "domesticSource": "东莞"
+  },
+  "FUK-509-372510": {
+    "hsCode": 4008110000,
+    "nameCN": "隔音垫-10",
+    "spec": "375*250*1.5MM 隔音丁基胶 10片装",
+    "material": "外观：片 ，材质：丁基橡胶 ，硫化",
+    "usage": "隔音",
+    "domesticSource": "广州"
+  },
+  "FD-601-ZJ5020": {
+    "hsCode": 3824999999,
+    "nameCN": "硅胶干燥剂",
+    "spec": "50G 透明硅胶干燥剂 20包",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "NY-AVC22J-03D": {
+    "hsCode": 5602100000,
+    "nameCN": "地毯",
+    "spec": "地毯无烟煤色 2米*1.5米起绒毛毡 3平方 300GSM 4MM厚",
+    "material": "涤纶纤维",
+    "usage": "家居用品",
+    "domesticSource": "东莞"
+  },
+  "NY-69452-07K": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "涤纶纤维棉400G 69cm*2m 35-45m",
+    "material": "涤纶",
+    "usage": "家纺",
+    "domesticSource": "东莞"
+  },
+  "FD-601-ZJ2035": {
+    "hsCode": 3824999699,
+    "nameCN": "硅胶干燥剂",
+    "spec": "20G 透明硅胶干燥剂 35包",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "NY-AVC215-03D": {
+    "hsCode": 5602100000,
+    "nameCN": "地毯",
+    "spec": "不带背胶 1.5宽 2米长 烟灰色",
+    "material": "涤纶",
+    "usage": "汽配",
+    "domesticSource": "东莞"
+  },
+  "NY-4CY15-08FD": {
+    "hsCode": 7616999099,
+    "nameCN": "软管",
+    "spec": "软管",
+    "material": "PVC",
+    "usage": "排烟",
+    "domesticSource": "中山"
+  },
+  "NY-YTNC4M5-09FD": {
+    "hsCode": 3920109090,
+    "nameCN": "鱼塘内衬",
+    "spec": "鱼塘内衬 0.2MM厚4*5米",
+    "material": "PE",
+    "usage": "防漏水",
+    "domesticSource": "山东"
+  },
+  "NY-YTNC2M2-09FD": {
+    "hsCode": 3920109090,
+    "nameCN": "鱼塘内衬",
+    "spec": "鱼塘内衬 0.2MM厚2*2米",
+    "material": "PE",
+    "usage": "防漏水",
+    "domesticSource": "山东"
+  },
+  "NY-YTNC4M3-09FD": {
+    "hsCode": 3920109090,
+    "nameCN": "鱼塘内衬",
+    "spec": "鱼塘内衬 0.2MM厚4*3米",
+    "material": "PE",
+    "usage": "防漏水",
+    "domesticSource": "山东"
+  },
+  "NY-YTNC4M4-09FD": {
+    "hsCode": 3920109090,
+    "nameCN": "鱼塘内衬",
+    "spec": "鱼塘内衬 0.2MM厚4*4米",
+    "material": "PE",
+    "usage": "防漏水",
+    "domesticSource": "山东"
+  },
+  "NY-PH2510-08K": {
+    "hsCode": 39173900,
+    "nameCN": "水泵管",
+    "spec": "41*30*12 1800克",
+    "material": "ＰＶＣ",
+    "usage": "过水",
+    "domesticSource": "潍坊"
+  },
+  "NY-PH205-08K": {
+    "hsCode": 39173900,
+    "nameCN": "水泵管",
+    "spec": "33*22*6 450克",
+    "material": "ＰＶＣ",
+    "usage": "过水",
+    "domesticSource": "潍坊"
+  },
+  "NY-PH385-08FD": {
+    "hsCode": 39173900,
+    "nameCN": "水泵管",
+    "spec": "38MM 5米 1.3KG",
+    "material": "PVC",
+    "usage": "过水",
+    "domesticSource": "潍坊"
+  },
+  "NY-AVC315-03FD": {
+    "hsCode": 5602100000,
+    "nameCN": "地毯",
+    "spec": "不带背胶 1.5宽 3米长 烟灰色",
+    "material": "涤纶",
+    "usage": "家居用品",
+    "domesticSource": "东莞"
+  },
+  "NY-PH2510-08FD": {
+    "hsCode": 39173900,
+    "nameCN": "水泵管",
+    "spec": "25MM 10米 1.7KG",
+    "material": "PVC",
+    "usage": "过水",
+    "domesticSource": "潍坊"
+  },
+  "NY-PH1910-08FD": {
+    "hsCode": 39173900,
+    "nameCN": "水泵管",
+    "spec": "19MM 10米 1.5KG",
+    "material": "PVC",
+    "usage": "过水",
+    "domesticSource": "潍坊"
+  },
+  "SWK602-CS4010": {
+    "hsCode": 8301300000,
+    "nameCN": "窗户锁",
+    "spec": "白色铝合金窗户把手方轴40mm（2个螺丝，1个钥匙，两个塑料盖）10套装",
+    "material": "塑料+金属",
+    "usage": "家居用品",
+    "domesticSource": "宁波"
+  },
+  "SWK609-387G": {
+    "hsCode": 39173900,
+    "nameCN": "水泵管",
+    "spec": "水泵管38MM 7米",
+    "material": "PVC",
+    "usage": "排水",
+    "domesticSource": "潍坊"
+  },
+  "SWK609-327G": {
+    "hsCode": 39173900,
+    "nameCN": "水泵管",
+    "spec": "水泵管32MM 7米",
+    "material": "PVC",
+    "usage": "排水",
+    "domesticSource": "潍坊"
+  },
+  "SWK609-2510G": {
+    "hsCode": 39173900,
+    "nameCN": "水泵管",
+    "spec": "水泵管25MM 10米",
+    "material": "PVC",
+    "usage": "排水",
+    "domesticSource": "潍坊"
+  },
+  "NY-4158P-01K": {
+    "hsCode": 3824999999,
+    "nameCN": "硅胶干燥剂",
+    "spec": "100G透明干燥剂 100G X 4包,50G X 8包",
+    "material": "硅胶",
+    "usage": "除湿",
+    "domesticSource": "深圳"
+  },
+  "JJUK-69-44B": {
+    "hsCode": 3920109090,
+    "nameCN": "鱼塘内衬",
+    "spec": "鱼塘内衬0.2MM厚4*4米",
+    "material": "PE",
+    "usage": "防漏水",
+    "domesticSource": "德州"
+  },
+  "JJUK-69-22B": {
+    "hsCode": 3920109090,
+    "nameCN": "鱼塘内衬",
+    "spec": "鱼塘内衬0.2MM厚2*2米",
+    "material": "PE",
+    "usage": "防漏水",
+    "domesticSource": "德州"
+  },
+  "JJUK-69-45B": {
+    "hsCode": 3920109090,
+    "nameCN": "鱼塘内衬",
+    "spec": "鱼塘内衬0.2MM厚4*5米",
+    "material": "PE",
+    "usage": "防漏水",
+    "domesticSource": "德州"
+  },
+  "JJUK-69-225120": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻布",
+    "spec": "黄麻布26*26 1米*20米",
+    "material": "植物纤维，机织，未漂白，未加工，总长260米",
+    "usage": "工艺",
+    "domesticSource": "邢台"
+  },
+  "JJUK-68-PM104": {
+    "hsCode": 4008110000,
+    "nameCN": "隔音棉",
+    "spec": "隔音棉3米10MM 40CM",
+    "material": "外观：片，材质：海绵橡胶，无硫化",
+    "usage": "隔音",
+    "domesticSource": "广州"
+  },
+  "JJUK-69-385G": {
+    "hsCode": 3917390000,
+    "nameCN": "水泵管",
+    "spec": "水泵管38MM 5米",
+    "material": "PVC",
+    "usage": "排水",
+    "domesticSource": "潍坊"
+  },
+  "JJUK-69-1910G": {
+    "hsCode": 3917390000,
+    "nameCN": "水泵管",
+    "spec": "水泵管19MM 10米",
+    "material": "PVC",
+    "usage": "排水",
+    "domesticSource": "潍坊"
+  },
+  "JJUK-69-43B": {
+    "hsCode": 3920109090,
+    "nameCN": "鱼塘内衬",
+    "spec": "鱼塘内衬0.2MM厚4*3米",
+    "material": "PE",
+    "usage": "防漏水",
+    "domesticSource": "德州"
+  },
+  "JJUK-69-256G": {
+    "hsCode": 3917390000,
+    "nameCN": "水泵管",
+    "spec": "水泵管25MM 6米",
+    "material": "PVC",
+    "usage": "排水",
+    "domesticSource": "潍坊"
+  },
+  "JJUK-68-PM103": {
+    "hsCode": 4008110000,
+    "nameCN": "隔音棉",
+    "spec": "隔音棉3米10MM 40CM",
+    "material": "外观：片，材质：海绵橡胶，无硫化",
+    "usage": "隔音",
+    "domesticSource": "广州"
+  },
+  "JJUK-69-325G": {
+    "hsCode": 3917390000,
+    "nameCN": "水泵管",
+    "spec": "水泵管32MM 5米",
+    "material": "PVC",
+    "usage": "排水",
+    "domesticSource": "潍坊"
+  },
+  "FUK-510-PP19": {
+    "hsCode": 3902100090,
+    "nameCN": "聚丙烯",
+    "spec": "聚丙烯30*20*10 1.86千克",
+    "material": "塑料",
+    "usage": "填充",
+    "domesticSource": "东莞"
+  },
+  "NY-HM161280-01K": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻布",
+    "spec": "工艺麻布 黄麻163CM宽 1.03米长（260的克重）",
+    "material": "植物纤维",
+    "usage": "工艺",
+    "domesticSource": "邢台"
+  },
+  "JJUK-2LB610": {
+    "hsCode": 3926909090,
+    "nameCN": "记忆海绵",
+    "spec": "记忆海绵2.25KG",
+    "material": "聚氨酯泡沫碎海棉",
+    "usage": "填充",
+    "domesticSource": "惠州"
+  },
+  "JJUK-10215MA": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻布",
+    "spec": "黄麻布密度35*35 1.0*15米 266克",
+    "material": "植物纤维，未漂白，未加工，总长180米",
+    "usage": "工艺",
+    "domesticSource": "邢台"
+  },
+  "JJUK-1025MA": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻布",
+    "spec": "黄麻布密度35*35 1.0*5米 280克",
+    "material": "植物纤维，未漂白，未加工，总长70米",
+    "usage": "工艺",
+    "domesticSource": "邢台"
+  },
+  "JJUK-408LT": {
+    "hsCode": 87169000,
+    "nameCN": "轮胎",
+    "spec": "轮胎4.00-8",
+    "material": "橡胶",
+    "usage": "园艺推车",
+    "domesticSource": "青岛"
+  },
+  "JJKU-610-223M800": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "棉被 2*2.3米 800G/PCS",
+    "material": "涤纶",
+    "usage": "家居用品",
+    "domesticSource": "东莞"
+  },
+  "JJUK-08102": {
+    "hsCode": 5603129000,
+    "nameCN": "防草布",
+    "spec": "防草布2孔0.8*10米，配地丁16套 83G",
+    "material": "聚丙烯",
+    "usage": "防草",
+    "domesticSource": "德州"
+  },
+  "JJUK-1029MA": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻布",
+    "spec": "黄麻布密度35*35 1.0*9.14米 273克",
+    "material": "植物纤维，未漂白，未加工，总长146.2米",
+    "usage": "工艺",
+    "domesticSource": "德州"
+  },
+  "JJUK-110FCB": {
+    "hsCode": 5603129000,
+    "nameCN": "防草布",
+    "spec": "防草布1*10米地丁16套 88G",
+    "material": "聚丙烯",
+    "usage": "防草",
+    "domesticSource": "德州"
+  },
+  "JJUK-1103": {
+    "hsCode": 5603129000,
+    "nameCN": "防草布",
+    "spec": "防草布3孔 1*10米，地丁16套 88G",
+    "material": "聚丙烯",
+    "usage": "防草",
+    "domesticSource": "德州"
+  },
+  "JJUK-81062": {
+    "hsCode": 3824999999,
+    "nameCN": "调湿片",
+    "spec": "调湿片8G*25包",
+    "material": "纤维素",
+    "usage": "祛湿",
+    "domesticSource": "深圳"
+  },
+  "FUK-510-PP30": {
+    "hsCode": 3902100090,
+    "nameCN": "聚丙烯",
+    "spec": "聚丙烯聚丙烯3000G",
+    "material": "聚丙烯",
+    "usage": "填充",
+    "domesticSource": "东莞"
+  },
+  "FUK-510-PP05": {
+    "hsCode": 3902100090,
+    "nameCN": "聚丙烯",
+    "spec": "聚丙烯500G",
+    "material": "聚丙烯",
+    "usage": "填充",
+    "domesticSource": "东莞"
+  },
+  "FD-510-PP30": {
+    "hsCode": 3902100090,
+    "nameCN": "聚丙烯",
+    "spec": "聚丙烯500G",
+    "material": "聚丙烯",
+    "usage": "填充",
+    "domesticSource": "东莞"
+  },
+  "FD-510-PP05": {
+    "hsCode": 3902100090,
+    "nameCN": "聚丙烯",
+    "spec": "聚丙烯500G",
+    "material": "聚丙烯",
+    "usage": "填充",
+    "domesticSource": "东莞"
+  },
+  "SWK609-46810ZJ": {
+    "hsCode": 7326909000,
+    "nameCN": "展示架",
+    "spec": "展示架各2PCs 4寸，6寸，8寸，10寸",
+    "material": "铁",
+    "usage": "支撑",
+    "domesticSource": "东莞"
+  },
+  "FUK-510-MKAN5": {
+    "hsCode": 3926909090,
+    "nameCN": "密封条",
+    "spec": "密封条33*32*9",
+    "material": "PVC",
+    "usage": "密封",
+    "domesticSource": "邢台"
+  },
+  "FD-510-MKAN5": {
+    "hsCode": 3926909090,
+    "nameCN": "密封条",
+    "spec": "密封条33*32*9",
+    "material": "PVC",
+    "usage": "密封",
+    "domesticSource": "邢台"
+  },
+  "FD-105-HM4LB": {
+    "hsCode": 3926909090,
+    "nameCN": "记忆海绵",
+    "spec": "记忆海绵2*2.25KG",
+    "material": "塑料",
+    "usage": "填充",
+    "domesticSource": "惠州"
+  },
+  "NY-BWM37507-10FD": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "保温棉 700G重 7M x 370mm x 50mm",
+    "material": "涤纶纤维",
+    "usage": "保温",
+    "domesticSource": "东莞"
+  },
+  "FUK-610-HM4LB": {
+    "hsCode": 3926909090,
+    "nameCN": "记忆海绵",
+    "spec": "记忆海绵2*2.25KG",
+    "material": "塑料",
+    "usage": "填充",
+    "domesticSource": "惠州"
+  },
+  "NY-KLM2000-09FD": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "2KG颗粒棉",
+    "material": "涤纶纤维",
+    "usage": "填充",
+    "domesticSource": "惠州"
+  },
+  "D11-500KM": {
+    "hsCode": 5601229000,
+    "nameCN": "涤纶纤维棉",
+    "spec": "500G颗粒棉",
+    "material": "涤纶纤维",
+    "usage": "填充",
+    "domesticSource": "惠州"
+  },
+  "D11-408LT": {
+    "hsCode": 87169000,
+    "nameCN": "轮胎",
+    "spec": "轮胎4.00-8",
+    "material": "橡胶",
+    "usage": "汽配",
+    "domesticSource": "青岛"
+  },
+  "D11-110FCB": {
+    "hsCode": 5603129000,
+    "nameCN": "防草布",
+    "spec": "防草布1*10米地丁16套 88G",
+    "material": "聚丙烯",
+    "usage": "防草",
+    "domesticSource": "德州"
+  },
+  "D11-2LB610": {
+    "hsCode": 3926909090,
+    "nameCN": "记忆海绵",
+    "spec": "记忆海绵2.25KG",
+    "material": "聚氨酯泡沫碎海棉",
+    "usage": "填充",
+    "domesticSource": "惠州"
+  },
+  "D11-1029MA": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻布",
+    "spec": "黄麻布密度35*35 1.0*9.14米 273克",
+    "material": "植物纤维，未漂白，未加工，总长146.2米",
+    "usage": "工艺",
+    "domesticSource": "德州"
+  },
+  "D11-1025MA": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻布",
+    "spec": "黄麻布密度35*35 1.0*5米 280克",
+    "material": "植物纤维，未漂白，未加工，总长70米",
+    "usage": "工艺",
+    "domesticSource": "邢台"
+  },
+  "D11-10215MA": {
+    "hsCode": 5310100000,
+    "nameCN": "黄麻布",
+    "spec": "黄麻布密度35*35 1.0*15米 266克",
+    "material": "植物纤维，未漂白，未加工，总长180米",
+    "usage": "工艺",
+    "domesticSource": "邢台"
+  }
+}
